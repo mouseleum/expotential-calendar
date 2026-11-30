@@ -1,27 +1,27 @@
 {
   "venue_id": "eventseye",
-  "scraped_at": "2026-11-23T15:36:06.118Z",
+  "scraped_at": "2026-11-30T16:28:10.857Z",
   "source_url": "https://www.eventseye.com",
   "countries": {
     "United States": 1118,
     "Austria": 88,
-    "Belgium": 101,
+    "Belgium": 103,
     "Denmark": 27,
     "Finland": 58,
-    "France": 931,
-    "Germany": 628,
+    "France": 942,
+    "Germany": 630,
     "Greece": 50,
     "Ireland": 14,
-    "Italy": 337,
+    "Italy": 339,
     "Luxembourg": 7,
     "Malta": 1,
-    "Monaco": 7,
-    "Netherlands": 120,
+    "Monaco": 8,
+    "Netherlands": 122,
     "Norway": 25,
     "Portugal": 43,
-    "Spain": 212,
-    "Sweden": 103,
-    "Switzerland": 100,
+    "Spain": 214,
+    "Sweden": 104,
+    "Switzerland": 101,
     "United Kingdom": 368
   },
   "events": [
@@ -15206,6 +15206,18 @@
       "notes": "frequency: twice a year"
     },
     {
+      "name": "ACCESS MBA - BRUSSELS",
+      "start_date": "2027-03-16",
+      "end_date": "2027-03-16",
+      "city": "Brussels",
+      "country": "Belgium",
+      "venue": "Hilton Brussels Grand Place",
+      "industry": [],
+      "website": "http://www.accessmba.com/events/region/europe",
+      "detail_url": "https://www.eventseye.com/fairs/f-access-mba-brussels-12152-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "M+R ANTWERP",
       "start_date": "2027-03-17",
       "end_date": "2027-03-18",
@@ -15707,6 +15719,18 @@
       "industry": [],
       "website": "http://www.advanced-manufacturing.be/fr",
       "detail_url": "https://www.eventseye.com/fairs/f-advanced-manufacturing-belgium-31833-1.html",
+      "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "DEMPFOREST",
+      "start_date": "2028-08-01",
+      "end_date": "2028-08-02",
+      "city": "Bertrix",
+      "country": "Belgium",
+      "venue": null,
+      "industry": [],
+      "website": "http://www.demoforest.be",
+      "detail_url": "https://www.eventseye.com/fairs/f-dempforest-22535-1.html",
       "notes": "frequency: every 2 years"
     },
     {
@@ -22454,6 +22478,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "AUX VIGNOBLES ! - VINS ET GASTRONOMIE - VERTOU",
+      "start_date": "2027-02-12",
+      "end_date": "2027-02-14",
+      "city": "Vertou",
+      "country": "France",
+      "venue": "Salle Sèvre et Maine",
+      "industry": [],
+      "website": "http://auxvignobles.fr/salon/vertou",
+      "detail_url": "https://www.eventseye.com/fairs/f-aux-vignobles-!-vins-et-gastronomie-vertou-15651-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "MILLE ET UNE IDÉES - BRIVE",
       "start_date": "2027-02-12",
       "end_date": "2027-02-14",
@@ -22754,6 +22790,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "AUX VIGNOBLES ! - VINS ET GASTRONOMIE - LE HAVRE",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-21",
+      "city": "Le Havre",
+      "country": "France",
+      "venue": "Carré des Docks",
+      "industry": [],
+      "website": "http://auxvignobles.fr/salon/le-havre",
+      "detail_url": "https://www.eventseye.com/fairs/f-aux-vignobles-!-vins-et-gastronomie-le-havre-15646-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "DESTINATION HABITAT - SAINT-JEAN-DE-MAURIENNE",
       "start_date": "2027-02-19",
       "end_date": "2027-02-21",
@@ -22883,6 +22931,18 @@
       "industry": [],
       "website": "http://www.art3f.fr/toulouse-fr",
       "detail_url": "https://www.eventseye.com/fairs/f-art3f-toulouse-23367-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "AUX VIGNOBLES ! - VINS ET GASTRONOMIE - ST MALO",
+      "start_date": "2027-02-26",
+      "end_date": "2027-02-28",
+      "city": "Saint-Malo",
+      "country": "France",
+      "venue": "Quai St-Malo",
+      "industry": [],
+      "website": "http://auxvignobles.fr/salon/saint-malo",
+      "detail_url": "https://www.eventseye.com/fairs/f-aux-vignobles-!-vins-et-gastronomie-st-malo-15649-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -23075,6 +23135,18 @@
       "industry": [],
       "website": "http://www.100pour100habitat.com",
       "detail_url": "https://www.eventseye.com/fairs/f-100-habitat-jardin-23228-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "AUX VIGNOBLES ! - VINS ET GASTRONOMIE - VANNES",
+      "start_date": "2027-03-05",
+      "end_date": "2027-03-07",
+      "city": "Vannes",
+      "country": "France",
+      "venue": "Le Chorus, Parc des expositions",
+      "industry": [],
+      "website": "http://auxvignobles.fr/salon/vannes",
+      "detail_url": "https://www.eventseye.com/fairs/f-aux-vignobles-!-vins-et-gastronomie-vannes-15647-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -23510,6 +23582,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "AUX VIGNOBLES ! - VINS ET GASTRONOMIE - LA ROCHELLE",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-14",
+      "city": "La Rochelle",
+      "country": "France",
+      "venue": "Espace Encan",
+      "industry": [],
+      "website": "http://auxvignobles.fr/salon/la-rochelle",
+      "detail_url": "https://www.eventseye.com/fairs/f-aux-vignobles-!-vins-et-gastronomie-la-rochelle-28477-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "BARBECUE EXPO",
       "start_date": "2027-03-12",
       "end_date": "2027-03-14",
@@ -23687,6 +23771,18 @@
       "industry": [],
       "website": "http://www.salonbienetremandelieu.com",
       "detail_url": "https://www.eventseye.com/fairs/f-salon-du-bien-etre-bio-therapies-mandelieu-21776-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SALON EXTÉRIEURS JARDIN",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-14",
+      "city": "Mulhouse",
+      "country": "France",
+      "venue": "Mulhouse - Parc des Expositions",
+      "industry": [],
+      "website": "http://www.exterieursetjardin.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-exterieurs-jardin-23641-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -24143,6 +24239,18 @@
       "industry": [],
       "website": "http://www.art3f.fr/reims-fr",
       "detail_url": "https://www.eventseye.com/fairs/f-art3f-reims-25394-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "AUX VIGNOBLES ! - VINS ET GASTRONOMIE - CAEN",
+      "start_date": "2027-03-19",
+      "end_date": "2027-03-21",
+      "city": "Caen",
+      "country": "France",
+      "venue": "Parc des expositions de Caen",
+      "industry": [],
+      "website": "http://auxvignobles.fr/salon/caen",
+      "detail_url": "https://www.eventseye.com/fairs/f-aux-vignobles-!-vins-et-gastronomie-caen-15642-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -24782,6 +24890,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "AMWC EUROPE - AESTHETIC & ANTI-AGING MEDICINE WORLD CONGRESS",
+      "start_date": "2027-04-01",
+      "end_date": "2027-04-03",
+      "city": "Cannes",
+      "country": "France",
+      "venue": "Palais des Festivals de Cannes",
+      "industry": [],
+      "website": "http://www.euromedicom.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-amwc-europe-aesthetic-anti-aging-medicine-world-congress-30613-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "ART PARIS ART FAIR",
       "start_date": "2027-04-01",
       "end_date": "2027-04-04",
@@ -24851,6 +24971,30 @@
       "industry": [],
       "website": "http://www.art3f.fr/lyon-fr",
       "detail_url": "https://www.eventseye.com/fairs/f-art3f-lyon-21675-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "AUX VIGNOBLES ! - VINS ET GASTRONOMIE - METZ",
+      "start_date": "2027-04-02",
+      "end_date": "2027-04-04",
+      "city": "Metz",
+      "country": "France",
+      "venue": "Metz - Centre International des Congrès et Foires Expositions",
+      "industry": [],
+      "website": "http://auxvignobles.fr/salon/metz",
+      "detail_url": "https://www.eventseye.com/fairs/f-aux-vignobles-!-vins-et-gastronomie-metz-15640-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "AUX VIGNOBLES ! - VINS ET GASTRONOMIE - QUIMPER",
+      "start_date": "2027-04-02",
+      "end_date": "2027-04-04",
+      "city": "Quimper",
+      "country": "France",
+      "venue": "Parc des expositions Quimper Cornouaille",
+      "industry": [],
+      "website": "http://auxvignobles.fr/salon/quimper",
+      "detail_url": "https://www.eventseye.com/fairs/f-aux-vignobles-!-vins-et-gastronomie-quimper-15641-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -27011,6 +27155,18 @@
       "industry": [],
       "website": "http://www.folieflore.fr",
       "detail_url": "https://www.eventseye.com/fairs/f-folie-flore-22419-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "JOURNÉES D'OCTOBRE",
+      "start_date": "2027-10-07",
+      "end_date": "2027-10-17",
+      "city": "Mulhouse",
+      "country": "France",
+      "venue": "Mulhouse - Parc des Expositions",
+      "industry": [],
+      "website": "http://www.journees-octobre.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-journees-d-octobre-22418-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -31070,6 +31226,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "PHILATELIA MÜNCHEN - INTERNATIONALE BRIEFMARKEN-BÖRSE MÜNCHEN",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-07",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "M,O,C,",
+      "industry": [],
+      "website": "http://www.philatelia-muenchen.de",
+      "detail_url": "https://www.eventseye.com/fairs/f-philatelia-munchen-internationale-briefmarken-borse-munchen-11746-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "PROWEIN",
       "start_date": "2027-03-07",
       "end_date": "2027-03-09",
@@ -33671,6 +33839,18 @@
       "industry": [],
       "website": "http://www.kindundjugend.com/for-exhibitors/become-an-exhibitor",
       "detail_url": "https://www.eventseye.com/fairs/f-kind-jugend-1666-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "MELA",
+      "start_date": "2027-09-09",
+      "end_date": "2027-09-12",
+      "city": "Gülzow-Prüzen",
+      "country": "Germany",
+      "venue": "Messe- und Ausstellungszentrum Mühlengeez",
+      "industry": [],
+      "website": "http://www.mela-messe.de",
+      "detail_url": "https://www.eventseye.com/fairs/f-mela-16182-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -38666,6 +38846,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "CEREA BENESSERE",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-04",
+      "city": "Cerea",
+      "country": "Italy",
+      "venue": "Area Exp, Cerea",
+      "industry": [],
+      "website": "http://www.fieredelbenessere.it/visita-cerea-benessere",
+      "detail_url": "https://www.eventseye.com/fairs/f-cerea-benessere-29756-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "GIAPPONE IN FIERA - BUSTO ARSIZIO",
       "start_date": "2027-04-03",
       "end_date": "2027-04-04",
@@ -39638,6 +39830,18 @@
       "notes": "frequency: every 2 years"
     },
     {
+      "name": "MARMOMAC",
+      "start_date": "2027-09-28",
+      "end_date": "2027-10-01",
+      "city": "Verona",
+      "country": "Italy",
+      "venue": "Verona Exhibition Centre",
+      "industry": [],
+      "website": "http://www.marmomacc.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-marmomac-1769-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SALONE NAUTICO INTERNAZIONALE",
       "start_date": "2027-09-30",
       "end_date": "2027-10-05",
@@ -40418,6 +40622,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "MONACO YACHT SHOW",
+      "start_date": "2027-09-22",
+      "end_date": "2027-09-25",
+      "city": "Monaco",
+      "country": "Monaco",
+      "venue": "Grimaldi Forum",
+      "industry": [],
+      "website": "http://www.monacoyachtshow.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-monaco-yacht-show-11069-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SPORTEL MONACO",
       "start_date": "2027-10-25",
       "end_date": "2027-10-27",
@@ -40982,15 +41198,15 @@
       "notes": "frequency: once a year"
     },
     {
-      "name": "E-BIKE EXPERIENCE",
+      "name": "E-BIKE CHALLENGE",
       "start_date": "2027-02-12",
       "end_date": "2027-02-14",
       "city": "Utrecht",
       "country": "Netherlands",
       "venue": "Jaarbeurs Utrecht",
       "industry": [],
-      "website": "http://www.fietsenwandelbeurs.nl",
-      "detail_url": "https://www.eventseye.com/fairs/f-e-bike-experience-29373-1.html",
+      "website": "http://ebikechallenge.nl",
+      "detail_url": "https://www.eventseye.com/fairs/f-e-bike-challenge-29373-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -41282,6 +41498,18 @@
       "notes": "frequency: unknown"
     },
     {
+      "name": "ACCESS MBA - AMSTERDAM",
+      "start_date": "2027-03-23",
+      "end_date": "2027-03-23",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": null,
+      "industry": [],
+      "website": "http://www.accessmba.com/events/region/europe",
+      "detail_url": "https://www.eventseye.com/fairs/f-access-mba-amsterdam-22848-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "VISUALIZE EXPO",
       "start_date": "2027-03-23",
       "end_date": "2027-03-25",
@@ -41531,6 +41759,18 @@
       "industry": [],
       "website": "http://www.awakenings.com/en",
       "detail_url": "https://www.eventseye.com/fairs/f-awakenings-festival-34453-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "AIFW - AMSTERDAM INTERNATIONAL FASHION WEEK",
+      "start_date": "2027-09-01",
+      "end_date": "2027-09-04",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "DeLaMar Theater",
+      "industry": [],
+      "website": "http://amsterdamfashionweek.nl",
+      "detail_url": "https://www.eventseye.com/fairs/f-aifw-amsterdam-international-fashion-week-8113-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -44270,6 +44510,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "MERCEDES-BENZ FASHION WEEK MADRID",
+      "start_date": "2027-03-15",
+      "end_date": "2027-03-18",
+      "city": "Madrid",
+      "country": "Spain",
+      "venue": "Ifema - Parque Ferial Juan Carlos I",
+      "industry": [],
+      "website": "http://www.ifema.es/en/mbfw-madrid",
+      "detail_url": "https://www.eventseye.com/fairs/f-mercedes-benz-fashion-week-madrid-13684-1.html",
+      "notes": "frequency: twice a year"
+    },
+    {
       "name": "FIGAN - FIMA GANADERA",
       "start_date": "2027-03-16",
       "end_date": "2027-03-19",
@@ -44411,6 +44663,18 @@
       "industry": [],
       "website": "http://www.japanweekend.com",
       "detail_url": "https://www.eventseye.com/fairs/f-japan-weekend-alicante-32415-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SALÓN DEL MANGA",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-04",
+      "city": "Alicante",
+      "country": "Spain",
+      "venue": "IFA - Fira Alicant",
+      "industry": [],
+      "website": "http://www.japanweekend.com/alicante",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-del-manga-25464-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -46454,6 +46718,18 @@
       "notes": "frequency: every 2 years"
     },
     {
+      "name": "WOOD PRODUCTS & TECHNOLOGY",
+      "start_date": "2028-08-29",
+      "end_date": "2028-08-31",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "venue": "Svenska Mässan - Swedish Exhibition & Congress Centre",
+      "industry": [],
+      "website": "http://en.traochteknik.se",
+      "detail_url": "https://www.eventseye.com/fairs/f-wood-products-technology-18090-1.html",
+      "notes": "frequency: every 2 years"
+    },
+    {
       "name": "AUTO MÄSSAN",
       "start_date": "2029-01-17",
       "end_date": "2029-01-20",
@@ -47471,6 +47747,18 @@
       "industry": [],
       "website": "http://www.caravansalon.ch",
       "detail_url": "https://www.eventseye.com/fairs/f-suisse-caravan-salon-10376-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "OLDTIMERMESSE ST.GALLEN",
+      "start_date": "2027-10-31",
+      "end_date": "2027-10-31",
+      "city": "St. Gallen",
+      "country": "Switzerland",
+      "venue": "Olma Messen St. Gallen",
+      "industry": [],
+      "website": "http://www.oldtimermesse-ch.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-oldtimermesse-st.gallen-22894-1.html",
       "notes": "frequency: once a year"
     },
     {
