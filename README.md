@@ -95,24 +95,38 @@ read-only `expo-calendar-mcp` server (see exporepoapi's README).
 `src/types/show.ts` is the zod schema for `data/shows.json`. The site
 (`src/App.jsx`) and the import script both use it, so field names can't drift.
 
+**The weekly sync runs inside Supabase. No key is needed anywhere.** Every
+Monday at 07:00 UTC, two hours after this repo's refresh, pg_cron calls the
+`calendar-import` Edge Function (`supabase/functions/calendar-import`). It
+fetches `data/shows.json` from `main`, upserts `calendar_shows`, records a
+`calendar_scrape_runs` row and links exact matches to exhibitor-list `events`.
+It uses the service key from its own environment. It only accepts calls that
+carry the `calendar_import_token` stored in Supabase Vault, which never leaves
+the database. Schedule and helpers: exporepoapi `db/migrations/0013_calendar_import_schedule.sql`.
+
+Run or check it from the Supabase SQL editor:
+
+```sql
+select calendar_import_run(true);   -- dry run; response in net._http_response
+select calendar_import_run();       -- real import
+select * from calendar_scrape_runs order by started_at desc limit 5;
+```
+
+Redeploy the function from this repo's root (it bundles `scripts/lib/` and
+`src/types/`):
+
 ```sh
-npm run import:calendar -- --dry-run  # validate + map, write scripts/out/calendar-import-log.csv
-npm run import:calendar               # upsert into calendar_shows (needs .env, below)
-npm run link:events                   # link shows to exhibitor-list `events`
-npm run link:apply                    # apply hand-confirmed links from the review CSV
+supabase functions deploy --no-verify-jwt --project-ref hihhgpzcklusonxnbfcn calendar-import
 ```
 
-Needs a local `.env` (gitignored; never in Vercel):
+The same code also runs locally:
 
+```sh
+npm run import:calendar -- --dry-run  # validate + map, write scripts/out/calendar-import-log.csv (no key)
+npm run import:calendar               # upsert from this machine (needs .env with an sb_secret_ key)
+npm run link:events                   # write scripts/out/event-link-review.csv (needs .env)
+npm run link:apply                    # apply hand-confirmed links from the review CSV (needs .env)
 ```
-SUPABASE_URL=https://hihhgpzcklusonxnbfcn.supabase.co
-SUPABASE_SERVICE_ROLE_KEY=...
-```
-
-The weekly refresh runs the same two steps after classification when the
-`SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` **repository secrets** are set
-(Settings → Secrets and variables → Actions). Without them the step is skipped
-and only the JSON is updated.
 
 **Keys.** One row per edition, unique on `(series_key, edition_year)`.
 `series_key` is the slugified name with any year removed (`ISE 2027` → `ise`);
@@ -140,8 +154,8 @@ Informa, RX) and `listing_only` otherwise; `frequency` and `organiser` come from
 when a show and an `events` row have the same normalised name (year stripped)
 and the same year, one-to-one. Near matches (trigram similarity ≥ 0.6) go to
 `scripts/out/event-link-review.csv`: put `y` in `confirm` and run
-`npm run link:apply`. The weekly refresh re-runs the matching, so new lists get
-linked as they arrive.
+`npm run link:apply`. The weekly Supabase import re-runs the exact matching, so
+new lists get linked as they arrive.
 
 **Keep-alive.** `.github/workflows/supabase-keep-alive.yml` calls the MCP
 server's `search_shows` (limit 1) every Thursday so the free-plan project
