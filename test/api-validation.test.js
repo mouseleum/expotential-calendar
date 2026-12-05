@@ -111,6 +111,34 @@ describe('requireWriteAuth', () => {
   });
 });
 
+describe('requireWriteAuth mandatory mode', () => {
+  function res() {
+    const r = { code: null, body: null };
+    r.status = (c) => { r.code = c; return r; };
+    r.json = (b) => { r.body = b; return r; };
+    return r;
+  }
+  it('refuses when WRITE_TOKEN is not configured, instead of allowing', () => {
+    delete process.env.WRITE_TOKEN;
+    const r = res();
+    expect(requireWriteAuth({ headers: {} }, r, { mandatory: true })).toBe(false);
+    expect(r.code).toBe(503);
+    // …while the default mode stays permissive for the KV-only endpoints.
+    expect(requireWriteAuth({ headers: {} }, res())).toBe(true);
+  });
+  it('still checks the token when one is configured', () => {
+    process.env.WRITE_TOKEN = 'sesame';
+    try {
+      const r = res();
+      expect(requireWriteAuth({ headers: {} }, r, { mandatory: true })).toBe(false);
+      expect(r.code).toBe(401);
+      expect(requireWriteAuth({ headers: { 'x-write-token': 'sesame' } }, res(), { mandatory: true })).toBe(true);
+    } finally {
+      delete process.env.WRITE_TOKEN;
+    }
+  });
+});
+
 describe('exhibitor-jobs normalizeJobRequest', () => {
   const valid = { showId: 'interpack-2026', showName: 'interpack', year: 2026, url: 'https://www.interpack.com/vis/v1/en/directory/a' };
 
@@ -131,6 +159,28 @@ describe('exhibitor-jobs normalizeJobRequest', () => {
   it('allows a missing year but rejects a bad one', () => {
     expect(normalizeJobRequest({ ...valid, year: null }).input.year).toBe(null);
     expect(normalizeJobRequest({ ...valid, year: 'soon' }).error).toMatch(/year/);
+  });
+  it('rejects show ids that are not calendar slugs', () => {
+    for (const showId of ['a', 'Has Spaces', '../etc', 'x'.repeat(300), 'UPPER-case-id']) {
+      expect(normalizeJobRequest({ ...valid, showId }).error).toBe('showId is not a calendar show id');
+    }
+    expect(normalizeJobRequest({ ...valid, showId: 'manual-cigre-paris-session-technical-exhibition-paris-2026-08' }).error).toBeUndefined();
+  });
+  it('rejects URLs that point at the worker\'s own machine or network', () => {
+    const blocked = [
+      'http://localhost/', 'http://localhost:3000/', 'http://127.0.0.1/', 'http://2130706433/', 'http://0x7f.1/',
+      'http://192.168.1.1/admin', 'http://10.0.0.5/', 'http://169.254.169.254/latest/meta-data/',
+      'http://[::1]/', 'http://[fd00::1]/', 'http://router/', 'http://nas.local/', 'http://db.internal/',
+      'https://printer.lan/', 'https://example.com:8443/list', 'https://user:pw@example.com/list',
+    ];
+    for (const url of blocked) {
+      expect(normalizeJobRequest({ ...valid, url }).error, url).toMatch(/url must/);
+    }
+  });
+  it('accepts ordinary public sites, including a trailing dot and odd TLDs', () => {
+    for (const url of ['https://www.interpack.com/', 'http://tbse26.mapyourshow.com/8_0/explore/exhibitor-gallery.cfm', 'https://messe.example.co.uk./a?b=1#c']) {
+      expect(normalizeJobRequest({ ...valid, url }).error, url).toBeUndefined();
+    }
   });
 });
 

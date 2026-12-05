@@ -73,5 +73,17 @@ export function useExhibitorJobs() {
     alert(`Could not queue the exhibitor run: ${body.error || `HTTP ${res.status}`}`);
   }, [jobs]);
 
-  return { jobs, available, request };
+  // Fetches a short-lived signed link for a finished CSV (token required, so
+  // this can't be a plain <a href>) and hands it to the browser to download.
+  const download = useCallback(async (showId) => {
+    const res = await writeFetch(`/api/exhibitor-jobs?download=${encodeURIComponent(showId)}`);
+    const body = await res.json().catch(() => ({}));
+    if (res.ok && body.url) {
+      window.location.assign(body.url);
+      return;
+    }
+    alert(`Could not download the exhibitor list: ${body.error || `HTTP ${res.status}`}`);
+  }, []);
+
+  return { jobs, available, request, download };
 }
