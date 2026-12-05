@@ -73,6 +73,21 @@ the sidebar's "Major cities only" filter, which cuts the long tail of
 one-off small-town shows. Fully automatic (no curated list to maintain):
 tunable via the `topN`/`minShare` constants in that file.
 
+`industry` holds only the six canonical segments. Category text that a source
+supplies (RX and Expo Stands do) feeds the industry rules and is then kept
+separately in `source_categories`.
+
+City and country values are cleaned as a last step (`scripts/lib/places.js`):
+spelling variants are unified within a country ("Malmo" → "Malmö"), US and
+Canadian cities get one form ("Las Vegas" → "Las Vegas, NV"), scrape debris is
+removed ("Hall B6", leading postcodes), and a show filed under the wrong
+country is moved when the city clearly belongs elsewhere ("Helsinki | United
+States" → Finland). Names that genuinely differ go in
+`scripts/city-aliases.json`. Country moves, removed debris and shows newly
+merged as duplicates are listed in `data/review-needed.json` after each merge.
+Ids are not rebuilt from the cleaned city, so nothing attached to a show is
+lost.
+
 Show ids contain the start month, so a show that is rescheduled into another
 month gets a new id. The merge records each such move in
 `data/id-aliases.json` (`{ oldId: currentId }`, see `scripts/lib/id-aliases.js`).

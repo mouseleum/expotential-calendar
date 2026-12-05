@@ -12,9 +12,11 @@ import { diffShows } from './lib/diff.js';
 import { updateAliases, carryOver } from './lib/id-aliases.js';
 import {
   prepareScan2Lead, matchesScan2Lead,
-  stripDiacritics, normalizeVenue, urlToDomain,
+  normalizeVenue, urlToDomain, splitIndustry,
 } from './lib/normalize.js';
-import { computeMajorCities, isMajorCity } from './lib/major-cities.js';
+import { computeMajorCities, isMajorCity, cityKey as placeKey } from './lib/major-cities.js';
+import { normalizePlaces, sameCity } from './lib/places.js';
+import { INDUSTRY_SEGMENTS } from '../src/utils/industries.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -24,6 +26,7 @@ const VENUE_DIR = resolve(ROOT, 'data/venue-scrapes');
 const VENUES_CONFIG = resolve(ROOT, 'scripts/venues.json');
 const VENUE_DOMAINS = resolve(ROOT, 'scripts/venue-domains.json');
 const INDUSTRY_RULES = resolve(ROOT, 'scripts/industry-rules.json');
+const CITY_ALIASES = resolve(ROOT, 'scripts/city-aliases.json');
 const VENUE_ALIASES = resolve(ROOT, 'scripts/venue-aliases.json');
 const SCAN2LEAD_NAMES = resolve(ROOT, 'scripts/scan2lead-names.json');
 const AUDIENCE_PATH = resolve(ROOT, 'data/audience-classifications.json');
@@ -136,7 +139,7 @@ function normalizeForMatch(name, city) {
 // overlapping start month (allow ±1 month for events that span the boundary).
 function isLikelyDup(a, b) {
   if (!a.city || !b.city) return false;
-  if (stripDiacritics(a.city.toLowerCase()) !== stripDiacritics(b.city.toLowerCase())) return false;
+  if (!sameCity(a.city, b.city)) return false;
   const na = normalizeForMatch(a.name, a.city);
   const nb = normalizeForMatch(b.name, b.city);
   if (!na || !nb) return false;
@@ -238,7 +241,9 @@ async function main() {
   // 2. Venue scrapes — fuzzy-match against existing first to avoid dups.
   // Bucket by normalized city (diacritic-stripped, lowercase) so spellings
   // like "Lillestrom" and "Lillestrøm" share a bucket.
-  const cityKey = (city) => stripDiacritics((city || '').toLowerCase());
+  // Bucket by place key so "Las Vegas" and "Las Vegas, NV" meet; isLikelyDup
+  // still keeps same-named cities in different states apart.
+  const cityKey = (city) => placeKey(city);
   const existingByCity = new Map();
   for (const s of byId.values()) {
     const k = cityKey(s.city);
@@ -248,6 +253,8 @@ async function main() {
 
   let venueAdded = 0;
   let venueMerged = 0;
+  // id a venue show would have had on its own → the show it was folded into.
+  const absorbed = new Map();
   for (const show of venueShows) {
     if (!show.start_date) {
       conflicts.push({ reason: 'venue: missing start_date', show });
@@ -259,7 +266,11 @@ async function main() {
     if (dup) {
       if (!dup.venue) dup.venue = show.venue;
       if (!dup.website) dup.website = show.website;
+      // Keep the other source's category text too: the industry rules below
+      // read it, and it was being thrown away on a merge.
+      if (show.industry?.length) dup.industry = [...new Set([...(dup.industry || []), ...show.industry])];
       if (!dup.source.includes(show.source)) dup.source += `+${show.source}`;
+      if (show.id !== dup.id) absorbed.set(show.id, { into: dup.id, name: show.name, intoName: dup.name });
       venueMerged++;
     } else if (byId.has(show.id)) {
       conflicts.push({ reason: 'venue: id collision, fuzzy missed', id: show.id, existing: byId.get(show.id), incoming: show });
@@ -318,10 +329,12 @@ async function main() {
         `(>30% shrink) — a source scrape probably failed. Set ALLOW_SHRINK=1 to override.`);
       process.exit(1);
     }
-    diff = diffShows(prev.shows || [], [...byId.values()]);
+    diff = diffShows(prev.shows || [], [...byId.values()], {
+      mergedInto: new Map([...absorbed].map(([id, a]) => [id, a.into])),
+    });
   }
   const prevIdAliases = existsSync(ID_ALIASES_PATH) ? JSON.parse(await readFile(ID_ALIASES_PATH, 'utf8')) : {};
-  const idAliases = updateAliases(prevIdAliases, diff?.changed ?? [], new Set(byId.keys()));
+  const idAliases = updateAliases(prevIdAliases, [...(diff?.changed ?? []), ...(diff?.merged ?? [])], new Set(byId.keys()));
   await writeFile(ID_ALIASES_PATH, JSON.stringify(idAliases, null, 2) + '\n');
   let cacheCarried = 0;
 
@@ -389,6 +402,21 @@ async function main() {
     venueFromUrl++;
   }
 
+  // Clean up city and country values (spelling variants, scrape debris,
+  // shows filed under the wrong country). Late on purpose: ids are already
+  // fixed, so this never changes one.
+  const cityAliases = existsSync(CITY_ALIASES) ? JSON.parse(await readFile(CITY_ALIASES, 'utf8')).aliases || {} : {};
+  const placeFixes = normalizePlaces([...byId.values()], cityAliases);
+
+  // `industry` holds only the six canonical segments. Whatever category text
+  // a source supplied (RX and Expo Stands do) has done its job feeding the
+  // rules above; it is kept, separately, in `source_categories`.
+  for (const show of byId.values()) {
+    const { industry, source_categories } = splitIndustry(show.industry, INDUSTRY_SEGMENTS);
+    show.industry = industry;
+    if (source_categories.length) show.source_categories = source_categories;
+  }
+
   const shows = [...byId.values()].sort((a, b) => a.start_date.localeCompare(b.start_date));
 
   // "Major cities only" filter support — see lib/major-cities.js for how
@@ -414,18 +442,28 @@ async function main() {
       log = (JSON.parse(await readFile(CHANGELOG_PATH, 'utf8')).refreshes || [])
         .filter((e) => e.date !== today);
     }
-    log.unshift({ date: today, ...diff });
+    // The merged pairs go to review-needed.json, not into the panel's file.
+    const entry = { ...diff };
+    delete entry.merged;
+    log.unshift({ date: today, ...entry });
     const payload = JSON.stringify({ refreshes: log.slice(0, CHANGELOG_KEEP) }, null, 2);
     await writeFile(CHANGELOG_PATH, payload);
     await writeFile(CHANGELOG_SHIP_PATH, payload);
-    changelogNote = `Changelog: +${diff.counts.added} new, ${diff.counts.changed} date changes, -${diff.counts.removed} dropped while upcoming, ${diff.counts.ended} ended`;
+    changelogNote = `Changelog: +${diff.counts.added} new, ${diff.counts.changed} date changes, -${diff.counts.removed} dropped while upcoming, ${diff.counts.ended} ended, ${diff.counts.merged} merged into a duplicate`;
   }
 
   await mkdir(dirname(FINAL_PATH), { recursive: true });
   await mkdir(dirname(SHIP_PATH), { recursive: true });
   await writeFile(FINAL_PATH, JSON.stringify(final, null, 2));
   await writeFile(SHIP_PATH, JSON.stringify(final, null, 2));
-  await writeFile(REVIEW_PATH, JSON.stringify({ conflicts }, null, 2));
+  await writeFile(REVIEW_PATH, JSON.stringify({
+    conflicts,
+    country_corrections: placeFixes.country,
+    city_debris: placeFixes.debris,
+    // Shows that were separate last run and are one now. Worth a glance: a
+    // wrong merge hides a real show.
+    newly_merged: (diff?.merged ?? []).map((m) => ({ from: absorbed.get(m.previous_id)?.name, from_id: m.previous_id, into: absorbed.get(m.previous_id)?.intoName, into_id: m.id })),
+  }, null, 2));
   if (changelogNote) console.log(changelogNote);
   console.log(`Id aliases: ${Object.keys(idAliases).length} moved shows tracked` + (cacheCarried ? `, ${cacheCarried} cached classifications carried over` : ''));
 
@@ -437,6 +475,7 @@ async function main() {
   console.log(`Haiku industry cache: ${haikuApplied} shows tagged` + (haikuGcd ? `, ${haikuGcd} stale ids GC'd` : ''));
   console.log(`Industry rules: ${segmentsTagged} shows tagged with ≥1 canonical segment`);
   console.log(`Major cities: ${shows.filter((s) => s.major_city).length} / ${shows.length} shows`);
+  console.log(`Places: ${placeFixes.spelling} city spellings unified, ${placeFixes.region} state suffixes set, ${placeFixes.debris.length} debris values cleaned, ${placeFixes.country.length} shows moved to the right country`);
   for (const [seg, n] of Object.entries(perSegment).sort((a, b) => b[1] - a[1])) {
     console.log(`  ${String(n).padStart(5)}  ${seg}`);
   }

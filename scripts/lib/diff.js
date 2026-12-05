@@ -44,8 +44,10 @@ const daysApart = (a, b) =>
   Math.abs(Date.parse(`${a}T00:00:00Z`) - Date.parse(`${b}T00:00:00Z`)) / 86_400_000;
 
 // `today` (YYYY-MM-DD) is the date of the refresh; injectable for tests and
-// for recomputing past entries.
-export function diffShows(prevShows, nextShows, { cap = 200, today = new Date().toISOString().slice(0, 10) } = {}) {
+// for recomputing past entries. `mergedInto` (Map: id → id) names shows that
+// the merge folded into a duplicate this run: those are reported in `merged`
+// (as { previous_id, id }) rather than as dropped or ended.
+export function diffShows(prevShows, nextShows, { cap = 200, today = new Date().toISOString().slice(0, 10), mergedInto } = {}) {
   const prevById = new Map(prevShows.map((s) => [s.id, s]));
   const nextById = new Map(nextShows.map((s) => [s.id, s]));
 
@@ -59,9 +61,12 @@ export function diffShows(prevShows, nextShows, { cap = 200, today = new Date().
 
   // Shows gone from the new dataset: already started, or dropped before starting.
   let ended = 0;
+  const merged = [];
   const droppedByStem = new Map();
   for (const s of prevShows) {
     if (nextById.has(s.id)) continue;
+    const into = mergedInto?.get(s.id);
+    if (into && nextById.has(into)) { merged.push({ previous_id: s.id, id: into }); continue; }
     if (s.start_date <= today) { ended++; continue; } // over, or already under way
     const stem = s.id.replace(ID_MONTH_RE, '');
     if (!droppedByStem.has(stem)) droppedByStem.set(stem, []);
@@ -89,6 +94,7 @@ export function diffShows(prevShows, nextShows, { cap = 200, today = new Date().
     added: added.slice(0, cap),
     removed: removed.slice(0, cap),
     changed: changed.slice(0, cap),
-    counts: { added: added.length, removed: removed.length, changed: changed.length, ended },
+    merged,
+    counts: { added: added.length, removed: removed.length, changed: changed.length, ended, merged: merged.length },
   };
 }

@@ -17,7 +17,7 @@ describe('diffShows', () => {
     expect(d.added.map((s) => s.id)).toEqual(['b-berlin-2026-06']);
     expect(d.removed.map((s) => s.id)).toEqual(['a-berlin-2026-05']);
     expect(d.changed).toHaveLength(0);
-    expect(d.counts).toEqual({ added: 1, removed: 1, changed: 0, ended: 0 });
+    expect(d.counts).toEqual({ added: 1, removed: 1, changed: 0, ended: 0, merged: 0 });
   });
 
   it('reports same-id date changes directly', () => {
@@ -50,7 +50,7 @@ describe('diffShows', () => {
     const prev = [show('a-berlin-2026-05', '2026-05-01', '2026-05-02')];
     const d = diffShows(prev, [], { today: '2026-05-10' });
     expect(d.removed).toHaveLength(0);
-    expect(d.counts).toEqual({ added: 0, removed: 0, changed: 0, ended: 1 });
+    expect(d.counts).toEqual({ added: 0, removed: 0, changed: 0, ended: 1, merged: 0 });
   });
 
   it('counts a show that vanishes while under way as ended', () => {
@@ -102,10 +102,19 @@ describe('diffShows', () => {
     expect(d.added.map((s) => s.id)).toEqual(['running-berlin-2026-05']);
   });
 
+  it('reports a show folded into a duplicate as merged, not dropped, and gives the pair', () => {
+    const prev = [show('woc-las-vegas-2027-01', '2027-01-19'), show('world-of-concrete-las-vegas-nv-2027-01', '2027-01-19')];
+    const next = [show('world-of-concrete-las-vegas-nv-2027-01', '2027-01-19')];
+    const d = diffShows(prev, next, { today: TODAY, mergedInto: new Map([['woc-las-vegas-2027-01', 'world-of-concrete-las-vegas-nv-2027-01']]) });
+    expect(d.removed).toHaveLength(0);
+    expect(d.merged).toEqual([{ previous_id: 'woc-las-vegas-2027-01', id: 'world-of-concrete-las-vegas-nv-2027-01' }]);
+    expect(d.counts.merged).toBe(1);
+  });
+
   it('returns empty diff for identical datasets', () => {
     const shows = [show('a-berlin-2026-05', '2026-05-01', '2026-05-02')];
     const d = diffShows(shows, shows, opts);
-    expect(d.counts).toEqual({ added: 0, removed: 0, changed: 0, ended: 0 });
+    expect(d.counts).toEqual({ added: 0, removed: 0, changed: 0, ended: 0, merged: 0 });
   });
 
   it('caps each list but keeps true counts', () => {

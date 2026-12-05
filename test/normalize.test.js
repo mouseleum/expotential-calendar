@@ -71,3 +71,19 @@ describe('slugify', () => {
     expect(slugify(null)).toBe('');
   });
 });
+
+describe('splitIndustry', () => {
+  const CANON = ['Technology & IT', 'Medical & Pharma', 'Industrial / Manufacturing'];
+  it('separates canonical segments from source category text', async () => {
+    const { splitIndustry } = await import('../scripts/lib/normalize.js');
+    expect(splitIndustry(['Healthcare', 'Medical & Pharma', 'Technology & IT', 'Healthcare'], CANON)).toEqual({
+      industry: ['Technology & IT', 'Medical & Pharma'], // canonical order, not input order
+      source_categories: ['Healthcare'],
+    });
+  });
+  it('copes with missing or junk input', async () => {
+    const { splitIndustry } = await import('../scripts/lib/normalize.js');
+    expect(splitIndustry(undefined, CANON)).toEqual({ industry: [], source_categories: [] });
+    expect(splitIndustry(['', '  ', null, 'Cologne, Germany'], CANON).source_categories).toEqual(['Cologne, Germany']);
+  });
+});
