@@ -93,7 +93,9 @@ export function IndustryEditor({ show, overrides, onChange }) {
         className="industry-cell"
         onClick={toggleOpen}
         data-override={isOverridden}
-        title="Click to edit"
+        title={show.source_categories?.length
+          ? `Click to edit\nSource category: ${show.source_categories.join(', ')}`
+          : 'Click to edit'}
       >
         {effective.length === 0 ? (
           <span className="industry-cell__empty">+ tag</span>

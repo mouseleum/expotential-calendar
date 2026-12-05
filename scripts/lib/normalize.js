@@ -121,3 +121,15 @@ export function urlToDomain(url) {
     return null;
   }
 }
+
+// Splits a show's industry tags into the canonical segments (in canonical
+// order) and whatever category text the source supplied. `canonical` is the
+// ordered list of segment names.
+export function splitIndustry(tags, canonical) {
+  const list = Array.isArray(tags) ? tags : [];
+  const canon = new Set(canonical);
+  return {
+    industry: canonical.filter((seg) => list.includes(seg)),
+    source_categories: [...new Set(list.filter((t) => typeof t === 'string' && t.trim() && !canon.has(t)))],
+  };
+}

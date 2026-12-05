@@ -10,6 +10,7 @@ import { load } from 'cheerio';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { cleanCity } from './lib/places.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -130,7 +131,10 @@ function parseEvents(html) {
     const endDate = parseDate($block.find('.end_date').text().trim());
 
     const pipeIdx = titleRaw.indexOf('|');
-    const industry = pipeIdx >= 0 ? titleRaw.slice(pipeIdx + 1).trim() : null;
+    let industry = pipeIdx >= 0 ? titleRaw.slice(pipeIdx + 1).trim() : null;
+    // Some titles put the location after the pipe ("… | Cologne, Germany").
+    // That is not an industry.
+    if (industry && extractCountry(industry).country) industry = null;
 
     // Try subtitle first, fall back to title, then to class attribute.
     const subtitle = $block.find('.eventdatasubtitle p').text().replace(/\s+/g, ' ').trim();
@@ -138,7 +142,9 @@ function parseEvents(html) {
     const titleLoc = parseTitleLocation(titleRaw);
 
     let country = where.country || titleLoc.country || null;
-    let city = where.city || titleLoc.city || null;
+    // cleanCity drops what isn't a city ("Hall B6") and strips postcodes and
+    // a dangling ", the" left over from "…, the Netherlands".
+    let city = cleanCity(where.city) || cleanCity(titleLoc.city) || null;
     let venue = where.venue || null;
 
     if (!country || !city) {

@@ -25,7 +25,10 @@ export const ShowSchema = z.object({
   /** ISO 3166-1 alpha-2. Often null even when `country` is set. */
   country_code: z.string().regex(/^[A-Z]{2}$/).nullable(),
   venue: z.string().nullable(),
+  /** Canonical segments only (src/utils/industries.js). */
   industry: z.array(z.string()),
+  /** Category text as the source gave it (RX, Expo Stands), when it gave any. */
+  source_categories: z.array(z.string()).optional(),
   attendees: z.number().nullable(),
   exhibitors: z.number().nullable(),
   website: z.string().nullable(),

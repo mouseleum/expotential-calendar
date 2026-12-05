@@ -1,0 +1,9 @@
+{
+  "_comment": "Alternative names for the same city → the name the calendar shows. Spelling variants that differ only by accents, case or punctuation are merged automatically (scripts/lib/places.js); list a pair here only when the names really differ.",
+  "aliases": {
+    "Firenze": "Florence",
+    "Torino": "Turin",
+    "Hanover": "Hannover",
+    "Gent": "Ghent"
+  }
+}
