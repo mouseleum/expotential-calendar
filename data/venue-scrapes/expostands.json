@@ -1,6 +1,6 @@
 {
   "venue_id": "expostands",
-  "scraped_at": "2026-12-05T11:59:23.224Z",
+  "scraped_at": "2026-12-05T15:19:01.891Z",
   "source_url": "https://www.expoexhibitionstands.com/trade-show-calendar/",
   "events": [
     {
@@ -355,7 +355,7 @@
       "name": "Hamburg Open 2027",
       "start_date": "2027-01-20",
       "end_date": "2027-01-21",
-      "city": "Hall B6",
+      "city": null,
       "country": "Germany",
       "venue": "Hamburg Messe",
       "industry": [
@@ -868,10 +868,10 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-ccw-europe/"
     },
     {
-      "name": "Horticontact 2027",
+      "name": "Horticontact 2027 Gorinchem, The",
       "start_date": "2027-02-23",
       "end_date": "2027-02-25",
-      "city": "Gorinchem, The",
+      "city": "Gorinchem",
       "country": "Netherlands",
       "venue": "Evenementenhal Gorinchem",
       "industry": [
@@ -1267,7 +1267,7 @@
       "name": "Rematec Amsterdam 2027 The",
       "start_date": "2027-04-13",
       "end_date": "2027-04-15",
-      "city": "1078 GZ Amsterdam",
+      "city": "Amsterdam",
       "country": "Netherlands",
       "venue": "RAI Amsterdam, Europaplein",
       "industry": [
@@ -1984,10 +1984,10 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-rental-semana-verde-de-galicia/"
     },
     {
-      "name": "HLTH Europe 2027",
+      "name": "HLTH Europe 2027 Amsterdam, the",
       "start_date": "2027-06-14",
       "end_date": "2027-06-17",
-      "city": "Amsterdam, the",
+      "city": "Amsterdam",
       "country": "Netherlands",
       "venue": "RAI Amsterdam",
       "industry": [
@@ -2143,7 +2143,7 @@
       "name": "Tarmstedter Ausstellung 2027",
       "start_date": "2027-07-09",
       "end_date": "2027-07-12",
-      "city": "27412 Tarmstedt",
+      "city": "Tarmstedt",
       "country": "Germany",
       "venue": "Wendohweg",
       "industry": [
@@ -2644,10 +2644,10 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-it-sa/"
     },
     {
-      "name": "European Commodities Exchange 2027",
+      "name": "European Commodities Exchange 2027 Maastricht, the",
       "start_date": "2027-10-14",
       "end_date": "2027-10-15",
-      "city": "Maastricht, the",
+      "city": "Maastricht",
       "country": "Netherlands",
       "venue": "MECC Maastricht",
       "industry": [

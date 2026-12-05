@@ -38,55 +38,467 @@
         ],
         "attendees": null,
         "exhibitors": null,
-        "website": "https://www.expoexhibitionstands.com/exhibition-stands-electric-hybrid-vehicle-technology-expo/",
+        "website": null,
         "source": "venue:expostands",
         "source_url": "https://www.expoexhibitionstands.com/exhibition-stands-electric-hybrid-vehicle-technology-expo/",
         "notes": "",
         "id": "electric-and-hybrid-vehicle-technology-expo-stuttgart-2027-06"
       }
+    }
+  ],
+  "country_corrections": [
+    {
+      "id": "plant-biology-aspb-albuquerque-nm-2027-07",
+      "name": "Plant Biology - ASPB",
+      "city": "Albuquerque, NM",
+      "from": "Canada",
+      "to": "United States"
     },
     {
-      "reason": "venue: id collision, fuzzy missed",
-      "id": "libramont-fair-2027-libramont-2027-07",
-      "existing": {
-        "name": "Libramont Fair 2027",
-        "start_date": "2027-07-23",
-        "end_date": "2027-07-26",
-        "city": "Libramont",
-        "country": "Belgium",
-        "country_code": null,
-        "venue": "Libramont Exhibition & Congress",
-        "industry": [
-          "Agriculture"
-        ],
-        "attendees": null,
-        "exhibitors": null,
-        "website": "https://www.expoexhibitionstands.com/exhibition-stands-foire-de-libramont/",
-        "source": "venue:expostands",
-        "source_url": "https://www.expoexhibitionstands.com/exhibition-stands-foire-de-libramont/",
-        "notes": "",
-        "id": "libramont-fair-2027-libramont-2027-07",
-        "major_city": true
-      },
-      "incoming": {
-        "name": "Libramont Fair 2027",
-        "start_date": "2027-07-23",
-        "end_date": "2027-07-26",
-        "city": "Libramont",
-        "country": "Belgium",
-        "country_code": null,
-        "venue": "Libramont",
-        "industry": [
-          "Agriculture"
-        ],
-        "attendees": null,
-        "exhibitors": null,
-        "website": "https://www.expoexhibitionstands.com/exhibition-stands-libramont-fair/",
-        "source": "venue:expostands",
-        "source_url": "https://www.expoexhibitionstands.com/exhibition-stands-libramont-fair/",
-        "notes": "",
-        "id": "libramont-fair-2027-libramont-2027-07"
-      }
+      "id": "ieee-energy-conversion-congress-and-expo-ecce-providence-ri-2027-09",
+      "name": "IEEE Energy Conversion Congress & Expo - ECCE",
+      "city": "Providence, RI",
+      "from": "Canada",
+      "to": "United States"
+    },
+    {
+      "id": "africa-hpc-manufacturing-lagos-2027-05",
+      "name": "Africa HPC Manufacturing",
+      "city": "Lagos",
+      "from": "Kenya",
+      "to": "Nigeria"
+    },
+    {
+      "id": "hospital-management-asia-hma-kuala-lumpur-2027-08",
+      "name": "Hospital Management Asia - HMA",
+      "city": "Kuala Lumpur",
+      "from": "Thailand",
+      "to": "Malaysia"
+    },
+    {
+      "id": "passenger-terminal-expo-pte-world-amsterdam-2027-04",
+      "name": "Passenger Terminal Expo - PTE World",
+      "city": "Amsterdam",
+      "from": "United Kingdom",
+      "to": "Netherlands"
+    },
+    {
+      "id": "international-trademark-association-inta-annual-meeting-san-diego-ca-2027-05",
+      "name": "International Trademark Association - INTA Annual Meeting+",
+      "city": "San Diego, CA",
+      "from": "United Kingdom",
+      "to": "United States"
+    },
+    {
+      "id": "cyto-international-society-for-the-advancement-of-cytometry-helsinki-2027-06",
+      "name": "CYTO - International Society for the Advancement of Cytometry",
+      "city": "Helsinki",
+      "from": "United States",
+      "to": "Finland"
+    }
+  ],
+  "city_debris": [
+    {
+      "id": "jewellery-and-gem-asia-hong-kong-hksar-hong-kong-s-a-r-2026-06",
+      "from": "HKSAR,Hong Kong, S.A.R.",
+      "to": "Hong Kong"
+    },
+    {
+      "id": "leap-east-hong-kong-hong-kong-s-a-r-2026-07",
+      "from": "Hong Kong,Hong Kong, S.A.R.",
+      "to": "Hong Kong"
+    },
+    {
+      "id": "jewellery-and-gem-world-hong-kong-asiaworld-expo-hksar-hong-kong-s-a-r-2026-09",
+      "from": "HKSAR,Hong Kong, S.A.R.",
+      "to": "Hong Kong"
+    },
+    {
+      "id": "asia-s-fashion-jewellery-and-accessories-fair-seasons-autumn-hong-kong-hong-kong-s-a-r-2026-09",
+      "from": "Hong Kong,Hong Kong, S.A.R.",
+      "to": "Hong Kong"
+    },
+    {
+      "id": "cosmopack-asia-hong-kong-hong-kong-s-a-r-2026-11",
+      "from": "Hong Kong,Hong Kong, S.A.R.",
+      "to": "Hong Kong"
+    },
+    {
+      "id": "cosmoprof-asia-hong-kong-hong-kong-s-a-r-2026-11",
+      "from": "Hong Kong,Hong Kong, S.A.R.",
+      "to": "Hong Kong"
+    },
+    {
+      "id": "materials-hongkong-hong-kong-s-a-r-2027-03",
+      "from": "Hongkong,Hong Kong, S.A.R.",
+      "to": "Hong Kong"
+    },
+    {
+      "id": "leap-east-hong-kong-hong-kong-s-a-r-2027-07",
+      "from": "Hong Kong,Hong Kong, S.A.R.",
+      "to": "Hong Kong"
+    }
+  ],
+  "newly_merged": [
+    {
+      "from": "Idéobain",
+      "from_id": "ideobain-paris-2026-09",
+      "into": "IDEO BAIN",
+      "into_id": "ideo-bain-paris-2026-09"
+    },
+    {
+      "from": "EuroBLECH",
+      "from_id": "euroblech-hanover-2026-10",
+      "into": "EURO-BLECH",
+      "into_id": "euro-blech-hannover-2026-10"
+    },
+    {
+      "from": "Untitled Art Miami",
+      "from_id": "untitled-art-miami-miami-2026-12",
+      "into": "ART MIAMI",
+      "into_id": "art-miami-miami-fl-2026-12"
+    },
+    {
+      "from": "PAX Unplugged",
+      "from_id": "pax-unplugged-philadelphia-2026-12",
+      "into": "PAX UNPLUGGED",
+      "into_id": "pax-unplugged-philadelphia-pa-2026-12"
+    },
+    {
+      "from": "St Petersburg Power & Sailboat Show",
+      "from_id": "st-petersburg-power-and-sailboat-show-st-petersburg-2027-01",
+      "into": "The St. Petersburg Power & Sailboat Show",
+      "into_id": "the-st-petersburg-power-and-sailboat-show-st-petersburg-fl-2027-01"
+    },
+    {
+      "from": "POWER-GEN INTERNATIONAL",
+      "from_id": "power-gen-international-salt-lake-city-ut-2027-01",
+      "into": "POWERGEN International",
+      "into_id": "powergen-international-salt-lake-city-ut-2027-01"
+    },
+    {
+      "from": "World of Concrete",
+      "from_id": "world-of-concrete-las-vegas-2027-01",
+      "into": "World of Concrete",
+      "into_id": "world-of-concrete-las-vegas-nv-2027-01"
+    },
+    {
+      "from": "Cosmoprof North America Miami",
+      "from_id": "cosmoprof-north-america-miami-miami-2027-01",
+      "into": "COSMOPROF NORTH AMERICA",
+      "into_id": "cosmoprof-north-america-miami-fl-2027-01"
+    },
+    {
+      "from": "INTERSOLUTION",
+      "from_id": "intersolution-ghent-2027-01",
+      "into": "interSOLUTION - Solar Energy",
+      "into_id": "intersolution-solar-energy-gent-2027-01"
+    },
+    {
+      "from": "PET FESTIVAL",
+      "from_id": "pet-festival-lisbon-2027-01",
+      "into": "PetFestival",
+      "into_id": "petfestival-lisbon-2027-01"
+    },
+    {
+      "from": "DesignCon",
+      "from_id": "designcon-santa-clara-2027-02",
+      "into": "DesignCon",
+      "into_id": "designcon-santa-clara-ca-2027-02"
+    },
+    {
+      "from": "Premiere Anaheim",
+      "from_id": "premiere-anaheim-anaheim-2027-02",
+      "into": "Premiere Anaheim",
+      "into_id": "premiere-anaheim-anaheim-ca-2027-02"
+    },
+    {
+      "from": "MD&M West",
+      "from_id": "mdandm-west-anaheim-2027-02",
+      "into": "MD&M West",
+      "into_id": "mdandm-west-anaheim-ca-2027-02"
+    },
+    {
+      "from": "Discover Boating Miami International Boat Show",
+      "from_id": "discover-boating-miami-international-boat-show-miami-2027-02",
+      "into": "Miami International Boat Show",
+      "into_id": "miami-international-boat-show-miami-fl-2027-02"
+    },
+    {
+      "from": "EXHIBITOR LIVE",
+      "from_id": "exhibitor-live-denver-co-2027-02",
+      "into": "EXHIBITORLIVE!",
+      "into_id": "exhibitorlive-denver-co-2027-02"
+    },
+    {
+      "from": "International Roofing Expo",
+      "from_id": "international-roofing-expo-las-vegas-2027-02",
+      "into": "International Roofing Expo - IRE",
+      "into_id": "international-roofing-expo-ire-las-vegas-nv-2027-02"
+    },
+    {
+      "from": "AQUAFARM",
+      "from_id": "aquafarm-pordenone-2027-02",
+      "into": "AQUA FARM",
+      "into_id": "aqua-farm-pordenone-2027-02"
+    },
+    {
+      "from": "WWETT Show",
+      "from_id": "wwett-show-indianapolis-2027-02",
+      "into": "WWETT",
+      "into_id": "wwett-indianapolis-in-2027-02"
+    },
+    {
+      "from": "Natural Products Expo West",
+      "from_id": "natural-products-expo-west-anaheim-2027-03",
+      "into": "NATURAL PRODUCTS EXPO WEST",
+      "into_id": "natural-products-expo-west-anaheim-ca-2027-03"
+    },
+    {
+      "from": "ARCO MADRID",
+      "from_id": "arco-madrid-madrid-2027-03",
+      "into": "ARCOmadrid",
+      "into_id": "arcomadrid-madrid-2027-03"
+    },
+    {
+      "from": "Emerald City Comic Con",
+      "from_id": "emerald-city-comic-con-seattle-2027-03",
+      "into": "EMERALD CITY COMICON",
+      "into_id": "emerald-city-comicon-seattle-wa-2027-03"
+    },
+    {
+      "from": "Vision Expo",
+      "from_id": "vision-expo-las-vegas-2027-03",
+      "into": "Vision Expo",
+      "into_id": "vision-expo-las-vegas-nv-2027-03"
+    },
+    {
+      "from": "SETT GHENT",
+      "from_id": "sett-ghent-ghent-2027-03",
+      "into": "SETT - School, Education, Transformation Technology",
+      "into_id": "sett-school-education-transformation-technology-gent-2027-03"
+    },
+    {
+      "from": "CMA Shipping",
+      "from_id": "cma-shipping-houston-2027-03",
+      "into": "CMA Shipping - Annual Shipping Conference and Exhibition",
+      "into_id": "cma-shipping-annual-shipping-conference-and-exhibition-houston-tx-2027-03"
+    },
+    {
+      "from": "JLC LIVE New England",
+      "from_id": "jlc-live-new-england-providence-2027-03",
+      "into": "JLC LIVE NORTHWEST",
+      "into_id": "jlc-live-northwest-providence-ri-2027-03"
+    },
+    {
+      "from": "ISS World Expo",
+      "from_id": "iss-world-expo-las-vegas-2027-03",
+      "into": "INSIDE SELF-STORAGE WORLD EXPO - ISS EXPO",
+      "into_id": "inside-self-storage-world-expo-iss-expo-las-vegas-nv-2027-03"
+    },
+    {
+      "from": "APLF Leather",
+      "from_id": "aplf-leather-hongkong-hong-kong-s-a-r-2027-03",
+      "into": "APLF Hong Kong",
+      "into_id": "aplf-hong-kong-hong-kong-2027-03"
+    },
+    {
+      "from": "DREAM HACK BIRMINGHAM",
+      "from_id": "dream-hack-birmingham-birmingham-2027-04",
+      "into": "DreamHack Birmingham",
+      "into_id": "dreamhack-birmingham-birmingham-2027-04"
+    },
+    {
+      "from": "Seatrade Cruise Global",
+      "from_id": "seatrade-cruise-global-miami-2027-04",
+      "into": "Seatrade Cruise Global",
+      "into_id": "seatrade-cruise-global-miami-fl-2027-04"
+    },
+    {
+      "from": "ISC West",
+      "from_id": "isc-west-las-vegas-2027-04",
+      "into": "ISC",
+      "into_id": "isc-las-vegas-nv-2027-04"
+    },
+    {
+      "from": "F&B at Sea",
+      "from_id": "fandb-at-sea-miami-2027-04",
+      "into": "F&B@Sea",
+      "into_id": "fandb-sea-miami-fl-2027-04"
+    },
+    {
+      "from": "Functional Fabric Fair Spring",
+      "from_id": "functional-fabric-fair-spring-portland-2027-04",
+      "into": "Functional Fabric Fair Spring",
+      "into_id": "functional-fabric-fair-spring-portland-or-2027-04"
+    },
+    {
+      "from": "Energy Storage South",
+      "from_id": "energy-storage-south-atlanta-2027-04",
+      "into": "Energy Storage South",
+      "into_id": "energy-storage-south-atlanta-ga-2027-04"
+    },
+    {
+      "from": "Electric & Hybrid Vehicle Technology Expo South",
+      "from_id": "electric-and-hybrid-vehicle-technology-expo-south-atlanta-2027-04",
+      "into": "Electric & Hybrid Vehicle Technology Expo South",
+      "into_id": "electric-and-hybrid-vehicle-technology-expo-south-atlanta-ga-2027-04"
+    },
+    {
+      "from": "PAX East",
+      "from_id": "pax-east-boston-2027-04",
+      "into": "PAX East",
+      "into_id": "pax-east-boston-ma-2027-04"
+    },
+    {
+      "from": "International Powder & Bulk Solids",
+      "from_id": "international-powder-and-bulk-solids-rosemont-2027-04",
+      "into": "iPBS International Powder & Bulk Solids Conference & Exhibition",
+      "into_id": "ipbs-international-powder-and-bulk-solids-conference-and-exhibition-rosemont-il-2027-04"
+    },
+    {
+      "from": "C2E2",
+      "from_id": "c2e2-chicago-2027-04",
+      "into": "Chicago Comic & Entertainment Expo (C2E2)",
+      "into_id": "chicago-comic-and-entertainment-expo-c2e2-chicago-il-2027-04"
+    },
+    {
+      "from": "WASTE EXPO",
+      "from_id": "waste-expo-las-vegas-nv-2027-05",
+      "into": "WasteExpo",
+      "into_id": "wasteexpo-las-vegas-nv-2027-05"
+    },
+    {
+      "from": "MD&M East",
+      "from_id": "mdandm-east-new-york-2027-05",
+      "into": "MD&M East",
+      "into_id": "mdandm-east-new-york-ny-2027-05"
+    },
+    {
+      "from": "ADVANCED ENGINEERING - BELGIUM",
+      "from_id": "advanced-engineering-belgium-ghent-2027-05",
+      "into": "Advanced Engineering",
+      "into_id": "advanced-engineering-gent-2027-05"
+    },
+    {
+      "from": "Premiere Orlando",
+      "from_id": "premiere-orlando-orlando-2027-06",
+      "into": "Premiere Orlando",
+      "into_id": "premiere-orlando-orlando-fl-2027-06"
+    },
+    {
+      "from": "LabAsia",
+      "from_id": "labasia-kuala-lumpur-2027-06",
+      "into": "Lab Asia",
+      "into_id": "lab-asia-kuala-lumpur-2027-06"
+    },
+    {
+      "from": "WHX Miami",
+      "from_id": "whx-miami-miami-2027-06",
+      "into": "WHX Miami",
+      "into_id": "whx-miami-miami-fl-2027-06"
+    },
+    {
+      "from": "FLORIDA SUPERCON",
+      "from_id": "florida-supercon-miami-fl-2027-07",
+      "into": "Florida Supercon",
+      "into_id": "florida-supercon-miami-2027-07"
+    },
+    {
+      "from": "Premiere San Antonio",
+      "from_id": "premiere-san-antonio-san-antonio-2027-08",
+      "into": "Premiere San Antonio",
+      "into_id": "premiere-san-antonio-san-antonio-tx-2027-08"
+    },
+    {
+      "from": "PACK EXPO LAS VEGAS",
+      "from_id": "pack-expo-las-vegas-las-vegas-nv-2027-09",
+      "into": "PACK EXPO Las Vegas",
+      "into_id": "pack-expo-las-vegas-las-vegas-on-2027-09"
+    },
+    {
+      "from": "International Pool Spa Patio Expo",
+      "from_id": "international-pool-spa-patio-expo-las-vegas-2027-10",
+      "into": "International Pool Spa Patio Expo co-located with Deck Expo",
+      "into_id": "international-pool-spa-patio-expo-co-located-with-deck-expo-las-vegas-nv-2027-10"
+    },
+    {
+      "from": "Build Show LIVE",
+      "from_id": "build-show-live-houston-2027-10",
+      "into": "Build Show LIVE",
+      "into_id": "build-show-live-houston-tx-2027-10"
+    },
+    {
+      "from": "MD&M Midwest",
+      "from_id": "mdandm-midwest-minneapolis-2027-10",
+      "into": "MD&M MIDWEST",
+      "into_id": "mdandm-midwest-minneapolis-mn-2027-10"
+    },
+    {
+      "from": "BrauBeviale 2027",
+      "from_id": "braubeviale-2027-nuremberg-2027-11",
+      "into": "BRAU BEVIALE",
+      "into_id": "brau-beviale-nuremberg-2027-11"
+    },
+    {
+      "from": "Advanced Design & Manufacturing Expo Toronto",
+      "from_id": "advanced-design-and-manufacturing-expo-toronto-toronto-2027-11",
+      "into": "Advanced Design & Manufacturing Expo - ADM Toronto",
+      "into_id": "advanced-design-and-manufacturing-expo-adm-toronto-toronto-on-2027-11"
+    },
+    {
+      "from": "ISSA Show North America",
+      "from_id": "issa-show-north-america-las-vegas-2027-11",
+      "into": "ISSA Show North America",
+      "into_id": "issa-show-north-america-las-vegas-nv-2027-11"
+    },
+    {
+      "from": "ABILMENTE TORINO",
+      "from_id": "abilmente-torino-torino-2027-11",
+      "into": "Abilmente",
+      "into_id": "abilmente-turin-2027-11"
+    },
+    {
+      "from": "Dubai Airshow",
+      "from_id": "dubai-airshow-dubai-2027-11",
+      "into": "Dubai Air Show",
+      "into_id": "dubai-air-show-dubai-2027-11"
+    },
+    {
+      "from": "HORECA EXPO GHENT",
+      "from_id": "horeca-expo-ghent-ghent-2027-11",
+      "into": "Horeca Expo - Hotel/Restaurant/Catering",
+      "into_id": "horeca-expo-hotel-restaurant-catering-gent-2027-11"
+    },
+    {
+      "from": "SupplySide Connect New Jersey",
+      "from_id": "supplyside-connect-new-jersey-secaucus-2028-04",
+      "into": "SupplySide Connect New Jersey",
+      "into_id": "supplyside-connect-new-jersey-secaucus-nj-2028-04"
+    },
+    {
+      "from": "MEDTEC LIVE",
+      "from_id": "medtec-live-stuttgart-2028-05",
+      "into": "MedtecLive",
+      "into_id": "medteclive-stuttgart-2028-05"
+    },
+    {
+      "from": "GRINDING HUB",
+      "from_id": "grinding-hub-stuttgart-2028-05",
+      "into": "GrindingHub",
+      "into_id": "grindinghub-stuttgart-2028-05"
+    },
+    {
+      "from": "ITS World Congress",
+      "from_id": "its-world-congress-orlando-2028-10",
+      "into": "ITS WORLD CONGRESS & EXHIBITION",
+      "into_id": "its-world-congress-and-exhibition-orlando-fl-2028-10"
+    },
+    {
+      "from": "AUTO MÄSSAN",
+      "from_id": "auto-massan-gothenburg-2029-01",
+      "into": "Automassan",
+      "into_id": "automassan-gothenburg-2029-01"
     }
   ]
 }
