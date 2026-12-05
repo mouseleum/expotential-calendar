@@ -18,7 +18,10 @@
     "merge": "node scripts/merge.js",
     "refresh": "npm run scrape && npm run merge",
     "test": "vitest run",
-    "scrape:eventseye:links": "node scripts/enrich-eventseye-links.js"
+    "scrape:eventseye:links": "node scripts/enrich-eventseye-links.js",
+    "import:calendar": "tsx scripts/import-calendar-json.ts",
+    "link:events": "tsx scripts/link-events.ts",
+    "link:apply": "tsx scripts/apply-event-links.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.118.0",
@@ -38,7 +41,9 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
+    "tsx": "^4.20.6",
     "vite": "^8.0.12",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.10",
+    "zod": "^4.6.7"
   }
 }

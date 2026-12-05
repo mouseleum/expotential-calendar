@@ -87,3 +87,97 @@ That is a local worker that uses Claude and a Playwright browser to collect a sh
 - Queueing a run and downloading a CSV both need the team write token, and are refused if `WRITE_TOKEN` isn't set on Vercel: a run spends Claude credits and sends a browser to the URL you give it.
 - The URL must be an ordinary public website (a domain name, default port). IP addresses and local or internal hostnames are rejected, so the worker can't be pointed at its own machine or network.
 - At most 10 runs can be queued or running at once.
+
+## Supabase copy (calendar_shows) and the MCP server
+
+The merged shows are also upserted into the `calendar_shows` table of the
+Supabase project shared with exporepoapi (ref `hihhgpzcklusonxnbfcn`, schema in
+exporepoapi `db/migrations/0012_calendar_shows.sql`). The website still reads
+`/shows.json`; Supabase is the shared copy other tools query, starting with the
+read-only `expo-calendar-mcp` server (see exporepoapi's README).
+
+`src/types/show.ts` is the zod schema for `data/shows.json`. The import
+validates every row against it and logs or stops on a mismatch, so a renamed
+field in the pipeline can't drift in silently. The site itself doesn't load
+the schema (it would add zod to every visitor's download).
+
+**The sync runs inside Supabase. No key is needed anywhere.** Every day at
+20:00 UTC, pg_cron calls the `calendar-import` Edge Function
+(`supabase/functions/calendar-import`). It runs daily, not at a fixed time
+after the Monday refresh, because GitHub starts that scheduled workflow hours
+late (between 09:49 and 16:22 UTC from September to November 2026); an evening
+run picks up Monday's refresh the same day, and any refresh triggered by hand.
+The import only upserts, so repeating it on unchanged data is harmless. It
+fetches `data/shows.json` from `main`, upserts `calendar_shows`, records a
+`calendar_scrape_runs` row and links exact matches to exhibitor-list `events`.
+It uses the service key from its own environment. It only accepts calls that
+carry the `calendar_import_token` stored in Supabase Vault, which never leaves
+the database. Helpers: exporepoapi `db/migrations/0013_calendar_import_schedule.sql`;
+the daily schedule: `0016_calendar_import_daily.sql`.
+
+Run or check it from the Supabase SQL editor:
+
+```sql
+select calendar_import_run(true);   -- dry run; response in net._http_response
+select calendar_import_run();       -- real import
+select * from calendar_scrape_runs order by started_at desc limit 5;
+```
+
+Redeploy the function from this repo's root (it bundles `scripts/lib/` and
+`src/types/`):
+
+```sh
+supabase functions deploy --no-verify-jwt --project-ref hihhgpzcklusonxnbfcn calendar-import
+```
+
+The same code also runs locally:
+
+```sh
+npm run import:calendar -- --dry-run  # validate + map, write scripts/out/calendar-import-log.csv (no key)
+npm run import:calendar               # upsert from this machine (needs .env with an sb_secret_ key)
+npm run link:events                   # write scripts/out/event-link-review.csv (needs .env)
+npm run link:apply                    # apply hand-confirmed links from the review CSV (needs .env)
+```
+
+**Keys.** One row per edition, unique on `(series_key, edition_year)`.
+`series_key` is the slugified name with any year removed (`ISE 2027` → `ise`);
+`edition_year` is the year of `start_date`. Fallbacks, all logged to
+`scripts/out/calendar-import-log.csv`:
+
+| reason | what happens |
+|---|---|
+| `duplicate` | same series + year, start dates ≤ 3 days apart (a dedupe miss) — the richer row is kept, the other skipped |
+| `city_suffixed` | the series has several editions a year in different cities — every edition gets the city: `s-factory-expo-shanghai` |
+| `half_year_suffixed` | twice a year in the same city — `-h1` (Jan–Jun) / `-h2` (Jul–Dec): `formex-stockholm-h2` |
+| `ambiguous`, `no_city` | still can't be told apart — skipped |
+| `invalid_row`, `no_key`, `bad_dates` | the row doesn't fit the schema, its name has no a–z/0–9 to build a key from, or its dates are impossible — skipped, so one bad scrape can't stop the import (it stops only if more than 2% of the file is bad) |
+| `name_year_mismatch` | the year in the name differs from `start_date` — imported with `start_date`'s year |
+
+A show keeps its site slug (`calendar_slug`) when its key changes, for example
+when its series gains a second edition and gets a city suffix. The import then
+renames the existing row in place, so it keeps its `first_seen_at` and
+`event_id` and no copy is left behind.
+
+Names are cleaned on import (HTML entities decoded, zero-width characters
+dropped). `name_normalized` folds accents (`Elmässan` → `elmassan`); the same
+rule in SQL is `calendar_normalize_name()` (exporepoapi migration 0015).
+
+Rows missing from a later run are never deleted: they keep their old
+`last_seen_at` and are counted in `calendar_scrape_runs.rows_missing`.
+
+Derived columns: `country_code` is filled from the country name when the
+scrape has none; `date_status` is `confirmed` when any source is a venue or
+organiser site (Stockholmsmässan, Kistamässan, Malmömässan, Bella Center,
+Informa, RX) and `listing_only` otherwise; `frequency` and `organiser` come from
+`notes` and the sources.
+
+**Linking to exhibitor lists.** `link:events` sets `calendar_shows.event_id`
+when a show and an `events` row have the same normalised name (year stripped)
+and the same year, one-to-one. Near matches (trigram similarity ≥ 0.6) go to
+`scripts/out/event-link-review.csv`: put `y` in `confirm` and run
+`npm run link:apply`. The daily Supabase import re-runs the exact matching, so
+new lists get linked as they arrive.
+
+**Keep-alive.** `.github/workflows/supabase-keep-alive.yml` calls the MCP
+server's `search_shows` (limit 1) every Thursday so the free-plan project
+isn't paused for inactivity. Remove it after moving to Pro.
