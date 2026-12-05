@@ -24,13 +24,14 @@
 import { createClient } from '@supabase/supabase-js';
 import { createHashStore } from './_lib/kv-hash-store.js';
 import { requireWriteAuth } from './_lib/auth.js';
+import idAliases from '../data/id-aliases.json' with { type: 'json' };
 import { slugify } from '../scripts/lib/slugify.js';
 
 export const EVENT_SOURCE = 'browser-agent';
 export const AGENT_KIND = 'browser';
 const ACTIVE = new Set(['pending', 'claimed']);
 
-const store = createHashStore({ hashKey: 'exhibitor-jobs' });
+const store = createHashStore({ hashKey: 'exhibitor-jobs', aliases: idAliases });
 
 let supabase = null;
 function db() {

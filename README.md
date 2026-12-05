@@ -73,6 +73,15 @@ the sidebar's "Major cities only" filter, which cuts the long tail of
 one-off small-town shows. Fully automatic (no curated list to maintain):
 tunable via the `topN`/`minShare` constants in that file.
 
+Show ids contain the start month, so a show that is rescheduled into another
+month gets a new id. The merge records each such move in
+`data/id-aliases.json` (`{ oldId: currentId }`, see `scripts/lib/id-aliases.js`).
+The API moves flags, industry edits and exhibitor-list jobs stored under the
+old id to the current one the next time they are read, and the merge carries
+the cached audience and industry classifications across. A show whose name or
+city changes at its source is not recognised as the same show and still gets a
+fresh id.
+
 ## Exhibitor lists (List column)
 
 The **List** column queues a run of

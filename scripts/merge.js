@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { existsSync } from 'node:fs';
 import { slugify } from './lib/slugify.js';
 import { diffShows } from './lib/diff.js';
+import { updateAliases, carryOver } from './lib/id-aliases.js';
 import {
   prepareScan2Lead, matchesScan2Lead,
   stripDiacritics, normalizeVenue, urlToDomain,
@@ -46,6 +47,7 @@ const REVIEW_PATH = resolve(ROOT, 'data/review-needed.json');
 const CHANGELOG_PATH = resolve(ROOT, 'data/changelog.json');
 const CHANGELOG_SHIP_PATH = resolve(ROOT, 'public/changelog.json');
 const CHANGELOG_KEEP = 8;
+const ID_ALIASES_PATH = resolve(ROOT, 'data/id-aliases.json');
 
 async function loadIndustryRules() {
   if (!existsSync(INDUSTRY_RULES)) return null;
@@ -298,6 +300,31 @@ async function main() {
     }
   }
 
+  // Diff against the previous merged dataset (before it is overwritten).
+  // Done here, ahead of the caches below, because a show that moved to
+  // another month has a new id: the diff tells us which old id it had, so its
+  // cached classifications — and, through data/id-aliases.json, the team's
+  // flags and edits — follow it instead of being dropped as stale.
+  let diff = null;
+  if (existsSync(FINAL_PATH)) {
+    const prev = JSON.parse(await readFile(FINAL_PATH, 'utf8'));
+    // Guard against a silently failed source gutting the dataset (this
+    // happened: TTC returned 0 shows to a GitHub Actions runner and the
+    // merge shrank 8,066 → 4,890). Abort instead of overwriting good data.
+    const prevCount = (prev.shows || []).length;
+    if (prevCount > 0 && byId.size < prevCount * 0.7 && !process.env.ALLOW_SHRINK) {
+      console.error(
+        `ABORT: merged only ${byId.size} shows but the previous dataset had ${prevCount} ` +
+        `(>30% shrink) — a source scrape probably failed. Set ALLOW_SHRINK=1 to override.`);
+      process.exit(1);
+    }
+    diff = diffShows(prev.shows || [], [...byId.values()]);
+  }
+  const prevIdAliases = existsSync(ID_ALIASES_PATH) ? JSON.parse(await readFile(ID_ALIASES_PATH, 'utf8')) : {};
+  const idAliases = updateAliases(prevIdAliases, diff?.changed ?? [], new Set(byId.keys()));
+  await writeFile(ID_ALIASES_PATH, JSON.stringify(idAliases, null, 2) + '\n');
+  let cacheCarried = 0;
+
   // Apply persisted Haiku industry classifications (empty arrays mean the
   // show was judged out-of-segment — kept so classify-with-haiku.js doesn't
   // re-send it). GC entries whose show id no longer exists.
@@ -305,6 +332,8 @@ async function main() {
   let haikuGcd = 0;
   if (existsSync(HAIKU_INDUSTRY_PATH)) {
     const haiku = JSON.parse(await readFile(HAIKU_INDUSTRY_PATH, 'utf8'));
+    const carriedH = carryOver(haiku, idAliases);
+    cacheCarried += carriedH;
     const liveIdsH = new Set(byId.keys());
     for (const show of byId.values()) {
       const segs = haiku[show.id];
@@ -318,7 +347,7 @@ async function main() {
     for (const id of Object.keys(haiku)) {
       if (!liveIdsH.has(id)) { delete haiku[id]; haikuGcd++; }
     }
-    if (haikuGcd > 0) {
+    if (haikuGcd > 0 || carriedH > 0) {
       await writeFile(HAIKU_INDUSTRY_PATH, JSON.stringify(haiku, null, 2));
     }
   }
@@ -330,6 +359,8 @@ async function main() {
   let audienceGcd = 0;
   if (existsSync(AUDIENCE_PATH)) {
     const audiences = JSON.parse(await readFile(AUDIENCE_PATH, 'utf8'));
+    const carriedA = carryOver(audiences, idAliases);
+    cacheCarried += carriedA;
     const liveIds = new Set([...byId.values()].map((s) => s.id));
     for (const show of byId.values()) {
       if (audiences[show.id]) { show.audience = audiences[show.id]; audienceApplied++; }
@@ -337,7 +368,7 @@ async function main() {
     for (const id of Object.keys(audiences)) {
       if (!liveIds.has(id)) { delete audiences[id]; audienceGcd++; }
     }
-    if (audienceGcd > 0) {
+    if (audienceGcd > 0 || carriedA > 0) {
       await writeFile(AUDIENCE_PATH, JSON.stringify(audiences, null, 2));
     }
   }
@@ -373,23 +404,10 @@ async function main() {
     shows,
   };
 
-  // "What's new" changelog: diff against the previous merged dataset before
-  // overwriting it. Same-day re-runs replace that day's entry so a manual
-  // re-merge doesn't stack duplicates.
+  // "What's new" changelog, from the diff computed above. Same-day re-runs
+  // replace that day's entry so a manual re-merge doesn't stack duplicates.
   let changelogNote = '';
-  if (existsSync(FINAL_PATH)) {
-    const prev = JSON.parse(await readFile(FINAL_PATH, 'utf8'));
-    // Guard against a silently failed source gutting the dataset (this
-    // happened: TTC returned 0 shows to a GitHub Actions runner and the
-    // merge shrank 8,066 → 4,890). Abort instead of overwriting good data.
-    const prevCount = (prev.shows || []).length;
-    if (prevCount > 0 && shows.length < prevCount * 0.7 && !process.env.ALLOW_SHRINK) {
-      console.error(
-        `ABORT: merged only ${shows.length} shows but the previous dataset had ${prevCount} ` +
-        `(>30% shrink) — a source scrape probably failed. Set ALLOW_SHRINK=1 to override.`);
-      process.exit(1);
-    }
-    const diff = diffShows(prev.shows || [], shows);
+  if (diff) {
     const today = new Date().toISOString().slice(0, 10);
     let log = [];
     if (existsSync(CHANGELOG_PATH)) {
@@ -409,6 +427,7 @@ async function main() {
   await writeFile(SHIP_PATH, JSON.stringify(final, null, 2));
   await writeFile(REVIEW_PATH, JSON.stringify({ conflicts }, null, 2));
   if (changelogNote) console.log(changelogNote);
+  console.log(`Id aliases: ${Object.keys(idAliases).length} moved shows tracked` + (cacheCarried ? `, ${cacheCarried} cached classifications carried over` : ''));
 
   console.log(`TTC: ${ttc.shows.length} shows`);
   console.log(`Venues: ${venueShows.length} events (added ${venueAdded}, merged ${venueMerged})`);
