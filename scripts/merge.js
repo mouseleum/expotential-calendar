@@ -17,7 +17,7 @@ import {
 import { computeMajorCities, isMajorCity, cityKey as placeKey } from './lib/major-cities.js';
 import { normalizePlaces } from './lib/places.js';
 import { isLikelyDup } from './lib/dedup.js';
-import { cleanName, cleanWebsite, endedBefore, isoDaysAgo } from './lib/cleanup.js';
+import { cleanName, cleanWebsite } from './lib/cleanup.js';
 import { INDUSTRY_SEGMENTS } from '../src/utils/industries.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -53,9 +53,6 @@ const CHANGELOG_PATH = resolve(ROOT, 'data/changelog.json');
 const CHANGELOG_SHIP_PATH = resolve(ROOT, 'public/changelog.json');
 const CHANGELOG_KEEP = 8;
 const ID_ALIASES_PATH = resolve(ROOT, 'data/id-aliases.json');
-// Shows that ended longer ago than this are left out of the dataset. The
-// recent ones stay so a show the team has just been to can still be found.
-const PAST_KEEP_DAYS = 30;
 
 async function loadIndustryRules() {
   if (!existsSync(INDUSTRY_RULES)) return null;
@@ -170,7 +167,7 @@ async function main() {
   // Normalize any TTC venues too (rare today — TTC doesn't provide venue —
   // but cheap to run, and future-proofs if TTC ever exposes venue).
   for (const s of ttc.shows) if (s.venue) s.venue = normalizeVenue(s.venue, s.city, aliases);
-  const allVenueShows = await loadVenueScrapes(aliases);
+  const venueShows = await loadVenueScrapes(aliases);
 
   // Tidy every listing before the sources are matched against each other, so
   // the matching sees the cleaned values. Ids were built on load from the
@@ -178,7 +175,7 @@ async function main() {
   let namesCleaned = 0;
   let websitesFixed = 0;
   let websitesDropped = 0;
-  for (const s of [...ttc.shows, ...allVenueShows]) {
+  for (const s of [...ttc.shows, ...venueShows]) {
     const name = cleanName(s.name);
     if (name !== s.name) { s.name = name; namesCleaned++; }
     const website = cleanWebsite(s.website);
@@ -186,18 +183,9 @@ async function main() {
     s.website = website;
   }
   // City and country values: spelling variants, scrape debris, shows filed
-  // under the wrong country (see lib/places.js). Past listings still count
-  // here: they are evidence for how a city is spelled and where it is.
+  // under the wrong country (see lib/places.js).
   const cityAliases = existsSync(CITY_ALIASES) ? JSON.parse(await readFile(CITY_ALIASES, 'utf8')).aliases || {} : {};
-  const placeFixes = normalizePlaces([...ttc.shows, ...allVenueShows], cityAliases);
-
-  // Leave out shows that are long over. Six of the sources are not re-scraped
-  // on every refresh, so without this their past shows would stay forever.
-  const cutoff = isoDaysAgo(PAST_KEEP_DAYS);
-  const ttcLoaded = ttc.shows.length;
-  ttc.shows = ttc.shows.filter((s) => !endedBefore(s, cutoff));
-  const venueShows = allVenueShows.filter((s) => !endedBefore(s, cutoff));
-  const pastDropped = ttcLoaded - ttc.shows.length + allVenueShows.length - venueShows.length;
+  const placeFixes = normalizePlaces([...ttc.shows, ...venueShows], cityAliases);
 
   const domainMap = await loadDomainMap();
   const byId = new Map();
@@ -449,7 +437,6 @@ async function main() {
   if (changelogNote) console.log(changelogNote);
   console.log(`Id aliases: ${Object.keys(idAliases).length} moved shows tracked` + (cacheCarried ? `, ${cacheCarried} cached classifications carried over` : ''));
 
-  console.log(`Past shows left out: ${pastDropped} (ended before ${cutoff})`);
   console.log(`Names cleaned: ${namesCleaned}; websites: ${websitesFixed} fixed, ${websitesDropped} dropped (not the show's own site, or not a URL)`);
   console.log(`TTC: ${ttc.shows.length} shows`);
   console.log(`Venues: ${venueShows.length} events (added ${venueAdded}, merged ${venueMerged})`);

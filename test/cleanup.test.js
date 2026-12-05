@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { cleanName, cleanWebsite, endedBefore, isoDaysAgo } from '../scripts/lib/cleanup.js';
+import { cleanName, cleanWebsite } from '../scripts/lib/cleanup.js';
 
 describe('cleanName', () => {
   it('removes zero-width entities a scrape left behind', () => {
@@ -42,27 +42,5 @@ describe('cleanWebsite', () => {
   });
   it('drops links to a listing site rather than the show itself', () => {
     expect(cleanWebsite('https://www.expoexhibitionstands.com/exhibition-stand-rental-wine-professional/')).toBe(null);
-  });
-});
-
-describe('endedBefore', () => {
-  it('judges by end date, falling back to start date', () => {
-    expect(endedBefore({ start_date: '2026-10-01', end_date: '2026-11-10' }, '2026-11-05')).toBe(false);
-    expect(endedBefore({ start_date: '2026-10-01', end_date: '2026-10-03' }, '2026-11-05')).toBe(true);
-    expect(endedBefore({ start_date: '2026-10-01' }, '2026-11-05')).toBe(true);
-  });
-  it('ignores an end date that is earlier than the start', () => {
-    expect(endedBefore({ start_date: '2027-01-12', end_date: '2025-01-13' }, '2026-11-05')).toBe(false);
-  });
-  it('keeps a show that ends on the cutoff day, and one with no dates', () => {
-    expect(endedBefore({ start_date: '2026-11-03', end_date: '2026-11-05' }, '2026-11-05')).toBe(false);
-    expect(endedBefore({}, '2026-11-05')).toBe(false);
-  });
-});
-
-describe('isoDaysAgo', () => {
-  it('counts back in whole UTC days', () => {
-    expect(isoDaysAgo(30, new Date('2026-12-05T12:00:00Z'))).toBe('2026-11-05');
-    expect(isoDaysAgo(0, new Date('2026-12-05T23:59:00Z'))).toBe('2026-12-05');
   });
 });

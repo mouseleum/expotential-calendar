@@ -92,9 +92,6 @@ matched against each other (`scripts/lib/cleanup.js`, `scripts/lib/places.js`):
   country is moved when the city clearly belongs elsewhere ("Helsinki | United
   States" → Finland). Names that genuinely differ go in
   `scripts/city-aliases.json`.
-- Last, shows that ended more than 30 days ago are left out (`PAST_KEEP_DAYS`
-  in `scripts/merge.js`). Sources that are not re-scraped every week would
-  otherwise keep their past shows forever.
 
 Duplicate matching (`scripts/lib/dedup.js`) then compares the cleaned values:
 same city, start dates within two weeks, and either shared name tokens or the
@@ -103,6 +100,9 @@ EXPO"). Country moves, removed debris and shows newly merged as duplicates are
 listed in `data/review-needed.json` after each merge. Ids are built from the
 original name and city and are never rebuilt, so nothing attached to a show is
 lost.
+
+Past shows are kept on purpose. Tradeshow Calendar only lists upcoming shows,
+so its past shows drop out by themselves; the other sources' stay.
 
 Show ids contain the start month, so a show that is rescheduled into another
 month gets a new id. The merge records each such move in

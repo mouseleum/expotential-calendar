@@ -42,18 +42,3 @@ export function cleanWebsite(url) {
   if (LISTING_HOSTS.has(host)) return null;
   return u;
 }
-
-// 'YYYY-MM-DD' for `days` days before `today` (a Date; UTC).
-export function isoDaysAgo(days, today = new Date()) {
-  return new Date(today.getTime() - days * 86400000).toISOString().slice(0, 10);
-}
-
-// True when the show finished before `cutoff` ('YYYY-MM-DD'). A show with no
-// end date, or with one that is earlier than its start (a scrape error: Expo
-// Stands has "2027-01-12 → 2025-01-13"), is judged by its start date; one
-// with no dates at all is never "ended".
-export function endedBefore(show, cutoff) {
-  const { start_date: start, end_date: end } = show;
-  const last = end && (!start || end >= start) ? end : start;
-  return Boolean(last) && last < cutoff;
-}
