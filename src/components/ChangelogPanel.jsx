@@ -63,7 +63,8 @@ export function ChangelogPanel({ onShowClick }) {
                   <div className="changelog__date">
                     {entry.date} — +{entry.counts.added} new
                     · {entry.counts.changed} date change{entry.counts.changed === 1 ? '' : 's'}
-                    · {entry.counts.removed} gone
+                    · {entry.counts.removed} dropped
+                    {entry.counts.ended > 0 && <span className="changelog__meta"> · {entry.counts.ended} ended</span>}
                   </div>
                   {entry.changed.length > 0 && (
                     <div className="changelog__section">
@@ -89,7 +90,7 @@ export function ChangelogPanel({ onShowClick }) {
                   )}
                   {entry.removed.length > 0 && (
                     <div className="changelog__section">
-                      <div className="changelog__section-title">No longer listed</div>
+                      <div className="changelog__section-title" title="Disappeared from every source before taking place — possibly cancelled">Dropped before taking place</div>
                       {entry.removed.map((s) => (
                         <ShowLine key={s.id} s={s} onShowClick={pick}>
                           <span className="changelog__meta">{formatDateRange(s.start_date, s.end_date)}</span>

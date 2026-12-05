@@ -1,8 +1,12 @@
 // Exhibitor-list extraction jobs, run by exhibitor-browser-agent on a local machine.
 //
 // GET  /api/exhibitor-jobs                              → { jobs: { [showId]: JobView } }
-// GET  /api/exhibitor-jobs?download=<showId>            → 302 to a 5-minute signed CSV link
+// GET  /api/exhibitor-jobs?download=<showId>            → { url }: a 5-minute signed CSV link
 // POST /api/exhibitor-jobs {showId, showName, year, url} → { ok, showId, job: JobView }
+//
+// Queueing a run and downloading a CSV both need the write token, and are
+// refused outright if WRITE_TOKEN isn't configured: a run spends Claude credits
+// and sends a browser to the given URL. Listing job status stays open.
 //
 // The queue lives in the Supabase project shared with exporepoapi:
 //   events            one row per exhibitor-list URL (source='browser-agent')
@@ -15,7 +19,7 @@
 // Vercel KV hash 'exhibitor-jobs' maps calendar show id → latest job id + URL,
 // so the calendar can show one status per show.
 //
-// Env: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY (server-side only).
+// Env: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY (server-side only), WRITE_TOKEN.
 
 import { createClient } from '@supabase/supabase-js';
 import { createHashStore } from './_lib/kv-hash-store.js';
@@ -50,10 +54,39 @@ export function parseStoragePath(outputPath) {
 
 const SIGNED_URL_SECONDS = 300;
 
+// The most runs that may be queued or running at once, across all shows. Each
+// run can spend up to the agent's budget cap, so this bounds what one burst of
+// requests can cost.
+export const MAX_ACTIVE_JOBS = 10;
+
+// Calendar show ids are slugs (see rebuildId in scripts/merge.js); the longest
+// today is ~150 characters.
+const SHOW_ID_RE = /^[a-z0-9][a-z0-9-]{2,199}$/;
+
+const PRIVATE_SUFFIXES = ['.localhost', '.local', '.internal', '.lan', '.home.arpa', '.intranet', '.corp'];
+
+// The agent opens this URL in a real browser on the worker's machine, so it
+// must be an ordinary public website: a domain name on the default port, with
+// no credentials. IP addresses (the URL parser also turns forms like
+// http://2130706433/ into one), single-label hosts and private suffixes are
+// refused, which keeps the worker away from its own machine and network.
+export function publicUrlError(parsed) {
+  if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return 'url must be a valid http(s) URL';
+  if (parsed.username || parsed.password) return 'url must not contain a username or password';
+  if (parsed.port) return 'url must use the default port';
+  const host = parsed.hostname.toLowerCase().replace(/\.$/, '');
+  const isIp = host.startsWith('[') || host.includes(':') || /^\d+(\.\d+){3}$/.test(host);
+  if (isIp || !host.includes('.') || host === 'localhost' || PRIVATE_SUFFIXES.some((s) => host.endsWith(s))) {
+    return 'url must be a public website address';
+  }
+  return null;
+}
+
 // Validates a POST body → { input } or { error }.
 export function normalizeJobRequest(body) {
   const { showId, showName, year, url } = body || {};
   if (!showId || typeof showId !== 'string') return { error: 'showId required' };
+  if (!SHOW_ID_RE.test(showId)) return { error: 'showId is not a calendar show id' };
   if (!showName || typeof showName !== 'string' || !showName.trim()) return { error: 'showName required' };
   let parsed;
   try {
@@ -61,9 +94,8 @@ export function normalizeJobRequest(body) {
   } catch {
     return { error: 'url must be a valid http(s) URL' };
   }
-  if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
-    return { error: 'url must be a valid http(s) URL' };
-  }
+  const urlError = publicUrlError(parsed);
+  if (urlError) return { error: urlError };
   const y = year == null || year === '' ? null : Number(year);
   if (y !== null && !(Number.isInteger(y) && y >= 1990 && y <= 2100)) {
     return { error: 'year must be a 4-digit year' };
@@ -141,6 +173,8 @@ export default async function handler(req, res) {
       ? (req.query?.download || new URL(req.url, 'http://x').searchParams.get('download'))
       : null;
     if (downloadId) {
+      // The CSVs are paid-for work product: same token as queueing a run.
+      if (!requireWriteAuth(req, res, { mandatory: true })) return;
       const entry = (await store.all())[downloadId];
       if (!entry?.jobId) return res.status(404).json({ error: 'No exhibitor run for this show' });
       const { data: job, error } = await client.from('extraction_jobs').select('output_path').eq('id', entry.jobId).maybeSingle();
@@ -151,9 +185,11 @@ export default async function handler(req, res) {
         .from(loc.bucket)
         .createSignedUrl(loc.path, SIGNED_URL_SECONDS, { download: loc.path.split('/').pop() });
       if (signErr || !signed?.signedUrl) throw new Error(`signed url: ${signErr?.message ?? 'none returned'}`);
+      // JSON instead of a redirect: the browser has to send the token in a
+      // header, which a plain link can't do, so the page fetches this and then
+      // opens the short-lived link.
       res.setHeader('Cache-Control', 'no-store');
-      res.setHeader('Location', signed.signedUrl);
-      return res.status(302).end();
+      return res.status(200).json({ url: signed.signedUrl });
     }
 
     if (req.method === 'GET') {
@@ -173,9 +209,19 @@ export default async function handler(req, res) {
     }
 
     if (req.method === 'POST') {
-      if (!requireWriteAuth(req, res)) return;
+      if (!requireWriteAuth(req, res, { mandatory: true })) return;
       const { input, error } = normalizeJobRequest(req.body);
       if (error) return res.status(400).json({ error });
+
+      const { count: active, error: countErr } = await client
+        .from('extraction_jobs')
+        .select('id', { count: 'exact', head: true })
+        .eq('agent', AGENT_KIND)
+        .in('status', [...ACTIVE]);
+      if (countErr) throw new Error(`count active jobs: ${countErr.message}`);
+      if ((active ?? 0) >= MAX_ACTIVE_JOBS) {
+        return res.status(429).json({ error: `${active} exhibitor runs are already queued or running (limit ${MAX_ACTIVE_JOBS}). Try again when some have finished.` });
+      }
 
       // Don't queue a second run while one is still waiting or running.
       const current = (await store.all())[input.showId];

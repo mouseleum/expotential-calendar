@@ -400,7 +400,7 @@ async function main() {
     const payload = JSON.stringify({ refreshes: log.slice(0, CHANGELOG_KEEP) }, null, 2);
     await writeFile(CHANGELOG_PATH, payload);
     await writeFile(CHANGELOG_SHIP_PATH, payload);
-    changelogNote = `Changelog: +${diff.counts.added} new, ${diff.counts.changed} date changes, -${diff.counts.removed} gone`;
+    changelogNote = `Changelog: +${diff.counts.added} new, ${diff.counts.changed} date changes, -${diff.counts.removed} dropped while upcoming, ${diff.counts.ended} ended`;
   }
 
   await mkdir(dirname(FINAL_PATH), { recursive: true });

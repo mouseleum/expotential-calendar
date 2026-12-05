@@ -19,7 +19,7 @@ const DEFAULT_COL_WIDTHS = {
 
 export function ShowTable({
   shows, sort, setSort, flags, onFlag, industryOverrides, onIndustryChange,
-  exhibitorJobs, exhibitorJobsAvailable, onRequestExhibitors,
+  exhibitorJobs, exhibitorJobsAvailable, onRequestExhibitors, onDownloadExhibitors,
 }) {
   const { widths, startResize } = useColumnWidths(DEFAULT_COL_WIDTHS);
 
@@ -81,7 +81,11 @@ export function ShowTable({
                 </td>
                 {exhibitorJobsAvailable && (
                   <td className="col-exh-list">
-                    <ExhibitorJobButton showId={s.id} job={exhibitorJobs?.[s.id]} onRequest={() => onRequestExhibitors(s)} />
+                    <ExhibitorJobButton
+                      job={exhibitorJobs?.[s.id]}
+                      onRequest={() => onRequestExhibitors(s)}
+                      onDownload={() => onDownloadExhibitors(s.id)}
+                    />
                   </td>
                 )}
                 <td className="col-dates">{formatDateRange(s.start_date, s.end_date)}</td>
