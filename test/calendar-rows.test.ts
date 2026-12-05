@@ -1,8 +1,9 @@
 import { describe, it, expect } from 'vitest';
 import {
-  normalizeName, countryCodeFor, parseSources, dateStatusFor, frequencyFor, organiserFor,
+  normalizeName, cleanName, isRealDate, countryCodeFor, parseSources, dateStatusFor, frequencyFor, organiserFor,
   baseSeriesKey, assignSeriesKeys, toCalendarRow,
 } from '../scripts/lib/calendar-rows.ts';
+import { prepareImport, planKeyMoves } from '../scripts/lib/calendar-sync.ts';
 import { ShowSchema, type Show } from '../src/types/show.ts';
 
 const show = (over: Partial<Show>): Show => ShowSchema.parse({
@@ -13,10 +14,88 @@ const show = (over: Partial<Show>): Show => ShowSchema.parse({
 });
 
 describe('normalizeName', () => {
-  // Must stay identical to exporepoapi lib/normalize.ts.
-  it('lowercases and drops everything but a-z0-9', () => {
+  // Must stay identical to calendar_normalize_name() in exporepoapi migration 0015.
+  it('lowercases, folds accents and drops everything but a-z0-9', () => {
     expect(normalizeName('CPHI Frankfurt 2027')).toBe('cphifrankfurt2027');
-    expect(normalizeName('Elmia Subcontractor — Jönköping')).toBe('elmiasubcontractorjnkping');
+    expect(normalizeName('Elmia Subcontractor — Jönköping')).toBe('elmiasubcontractorjonkoping');
+    expect(normalizeName('Elmässan')).toBe(normalizeName('Elmassan'));
+    expect(normalizeName('Smør & Brød Straße')).toBe('smorbrodstrasse');
+  });
+});
+
+describe('cleanName', () => {
+  it('decodes HTML entities and drops zero-width characters', () => {
+    expect(cleanName('CLOUD &amp; CYBER &#8203;&#8203;SECURITY EXPO')).toBe('CLOUD & CYBER SECURITY EXPO');
+    expect(cleanName('  Salon&#x20;du  Livre\u200B ')).toBe('Salon du Livre');
+    expect(cleanName('Plain Name 2027')).toBe('Plain Name 2027');
+  });
+});
+
+describe('prepareImport', () => {
+  const base = {
+    id: 'a', name: 'Good Expo', start_date: '2027-04-01', end_date: '2027-04-03', city: 'Oslo', country: 'Norway',
+    country_code: 'NO', venue: null, industry: [], attendees: null, exhibitors: null, website: null,
+    source: 'tradeshow_calendar', source_url: '', notes: '',
+  };
+  const file = (shows: unknown[]) => ({ generated_at: 'x', count: shows.length, countries: 1, shows });
+
+  it('skips and logs bad rows instead of failing the import', () => {
+    const prep = prepareImport(file([
+      base,
+      { ...base, id: 'b', name: '展览会' },                              // no a-z0-9 → no series_key
+      { ...base, id: 'c', name: 'Backwards', end_date: '2027-03-01' },  // ends before it starts
+      { ...base, id: 'd', name: 'Feb 30', start_date: '2027-02-30', end_date: '2027-02-30' },
+      { ...base, id: 'e', name: 'No notes', notes: undefined },         // schema mismatch
+      'not an object',
+    ]));
+    expect(prep.rows.map((r) => r.calendar_slug)).toEqual(['a']);
+    expect(prep.byReason).toEqual({ no_key: 1, bad_dates: 2, invalid_row: 2 });
+    expect(prep.skipped).toBe(5);
+  });
+
+  it('cleans names before building keys', () => {
+    const prep = prepareImport(file([{ ...base, name: 'CLOUD &amp; CYBER &#8203;SECURITY EXPO' }]));
+    expect(prep.rows[0]).toMatchObject({ name: 'CLOUD & CYBER SECURITY EXPO', series_key: 'cloud-and-cyber-security-expo', name_normalized: 'cloudcybersecurityexpo' });
+  });
+
+  it('stops when a large share of the file is invalid', () => {
+    const bad = Array.from({ length: 30 }, (_, i) => ({ ...base, id: `x${i}`, notes: 5 }));
+    expect(() => prepareImport(file([base, ...bad]))).toThrow(/changed shape/);
+  });
+
+  it('knows a real date from an impossible one', () => {
+    expect(isRealDate('2028-02-29')).toBe(true);
+    expect(isRealDate('2027-02-29')).toBe(false);
+  });
+});
+
+describe('planKeyMoves', () => {
+  const row = (calendar_slug: string, series_key: string, edition_year = 2027) => ({ calendar_slug, series_key, edition_year });
+  const ex = (id: string, calendar_slug: string | null, series_key: string, edition_year = 2027) => ({ id, calendar_slug, series_key, edition_year });
+
+  it('renames a row in place when its series gets a suffix', () => {
+    const m = planKeyMoves([ex('1', 'formex-jan', 'formex')], [row('formex-jan', 'formex-stockholm-h1'), row('formex-aug', 'formex-stockholm-h2')]);
+    expect(m.rename).toEqual([{ id: '1', from: 'formex|2027', series_key: 'formex-stockholm-h1', edition_year: 2027 }]);
+    expect(m.release).toEqual([]);
+    expect(m.keysAfter.has('formex|2027')).toBe(false);
+  });
+
+  it('orders chained renames so each target is free', () => {
+    const m = planKeyMoves([ex('1', 's1', 'a'), ex('2', 's2', 'b')], [row('s1', 'b'), row('s2', 'c')]);
+    expect(m.rename.map((r) => r.id)).toEqual(['2', '1']);
+    expect(m.release).toEqual([]);
+  });
+
+  it('releases slugs when two rows swap keys', () => {
+    const m = planKeyMoves([ex('1', 's1', 'a'), ex('2', 's2', 'b')], [row('s1', 'b'), row('s2', 'a')]);
+    expect(m.rename).toEqual([]);
+    expect(m.release.sort()).toEqual(['1', '2']);
+  });
+
+  it('leaves unchanged rows alone', () => {
+    const m = planKeyMoves([ex('1', 's1', 'a'), ex('2', null, 'b')], [row('s1', 'a')]);
+    expect(m.rename).toEqual([]);
+    expect(m.release).toEqual([]);
   });
 });
 

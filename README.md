@@ -139,7 +139,17 @@ npm run link:apply                    # apply hand-confirmed links from the revi
 | `city_suffixed` | the series has several editions a year in different cities — every edition gets the city: `s-factory-expo-shanghai` |
 | `half_year_suffixed` | twice a year in the same city — `-h1` (Jan–Jun) / `-h2` (Jul–Dec): `formex-stockholm-h2` |
 | `ambiguous`, `no_city` | still can't be told apart — skipped |
+| `invalid_row`, `no_key`, `bad_dates` | the row doesn't fit the schema, its name has no a–z/0–9 to build a key from, or its dates are impossible — skipped, so one bad scrape can't stop the import (it stops only if more than 2% of the file is bad) |
 | `name_year_mismatch` | the year in the name differs from `start_date` — imported with `start_date`'s year |
+
+A show keeps its site slug (`calendar_slug`) when its key changes, for example
+when its series gains a second edition and gets a city suffix. The import then
+renames the existing row in place, so it keeps its `first_seen_at` and
+`event_id` and no copy is left behind.
+
+Names are cleaned on import (HTML entities decoded, zero-width characters
+dropped). `name_normalized` folds accents (`Elmässan` → `elmassan`); the same
+rule in SQL is `calendar_normalize_name()` (exporepoapi migration 0015).
 
 Rows missing from a later run are never deleted: they keep their old
 `last_seen_at` and are counted in `calendar_scrape_runs.rows_missing`.

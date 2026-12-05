@@ -5,13 +5,43 @@ import type { Show } from '../../src/types/show.ts';
 import { slugify } from './slugify.js';
 
 // ---------------------------------------------------------------------------
-// Name normalisation. Deliberately identical to exporepoapi lib/normalize.ts
-// (the rule behind companies.name_normalized and
-// event_exhibitors.name_normalized). The repos can't import from each other;
+// Name clean-up and normalisation.
+// name_normalized folds accents to their base letter ("Elmässan" →
+// "elmassan") so a search works with or without them. The same rule exists in
+// SQL as calendar_normalize_name() (exporepoapi migration 0015), which the
+// search and the event linking apply to the other side of each comparison.
 // test/calendar-rows.test.ts pins the behaviour so the two stay in step.
 // ---------------------------------------------------------------------------
+const ENTITIES: Record<string, string> = { amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ' };
+const codePoint = (n: number) => (Number.isInteger(n) && n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : '');
+
+/** Decodes HTML entities the scrapes leave behind and drops zero-width characters. */
+export function cleanName(name: string): string {
+  return name
+    .replace(/&#(\d+);/g, (_, n: string) => codePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, h: string) => codePoint(parseInt(h, 16)))
+    .replace(/&(amp|quot|apos|lt|gt|nbsp);/gi, (_, k: string) => ENTITIES[k.toLowerCase()])
+    .replace(/[\u200B-\u200D\u2060\uFEFF]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+// Letters that NFD doesn't split into base letter + accent.
+const FOLD: Record<string, string> = { ø: 'o', æ: 'ae', œ: 'oe', ß: 'ss', ł: 'l', đ: 'd' };
+
 export function normalizeName(name: string): string {
-  return name.toLowerCase().replace(/[^a-z0-9]/g, '');
+  return name
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[øæœßłđ]/g, (c) => FOLD[c])
+    .replace(/[^a-z0-9]/g, '');
+}
+
+/** True for a YYYY-MM-DD string that is a real calendar date. */
+export function isRealDate(d: string): boolean {
+  const t = Date.parse(`${d}T00:00:00Z`);
+  return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === d;
 }
 
 // ---------------------------------------------------------------------------
@@ -120,7 +150,10 @@ export type LogReason =
   | 'half_year_suffixed'   // several editions a year in the same city: -h1 (Jan–Jun) / -h2 (Jul–Dec)
   | 'ambiguous'            // still collides after the city and half-year suffixes: skipped
   | 'name_year_mismatch'   // year in the name ≠ year of start_date (imported with start_date's year)
-  | 'no_city';             // needed a city suffix but has no city
+  | 'no_city'              // needed a city suffix but has no city
+  | 'invalid_row'          // doesn't match ShowSchema: skipped
+  | 'no_key'               // name has no a-z / 0-9 left to build a series_key from: skipped
+  | 'bad_dates';           // not a real date, or end_date before start_date: skipped
 
 export interface LogEntry {
   reason: LogReason;

@@ -4,11 +4,17 @@
 // runs it weekly inside Supabase. No file system, no env: callers pass a
 // service-role client and the parsed shows.json.
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { ShowsFileSchema, SHOW_FIELDS } from '../../src/types/show.ts';
-import { assignSeriesKeys, toCalendarRow, type LogEntry } from './calendar-rows.ts';
+import { z } from 'zod';
+import { ShowSchema, SHOW_FIELDS, type Show } from '../../src/types/show.ts';
+import { assignSeriesKeys, toCalendarRow, baseSeriesKey, cleanName, isRealDate, type LogEntry } from './calendar-rows.ts';
 
 const BATCH = 500;
-export const SKIPPED_REASONS = new Set<LogEntry['reason']>(['duplicate', 'ambiguous', 'no_city']);
+export const SKIPPED_REASONS = new Set<LogEntry['reason']>(['duplicate', 'ambiguous', 'no_city', 'invalid_row', 'no_key', 'bad_dates']);
+// A few broken rows are skipped and logged. More than this share of the file
+// means the pipeline itself changed shape, and the import stops instead.
+const MAX_REJECTED_SHARE = 0.02;
+const MIN_REJECTED_ALLOWED = 20;
+const FileEnvelope = z.object({ shows: z.array(z.unknown()) });
 
 export interface PreparedImport {
   showsInFile: number;
@@ -20,15 +26,45 @@ export interface PreparedImport {
   missingCountryCodes: string[];
 }
 
-/** Validates shows.json and maps it to calendar_shows rows. Pure. */
+/**
+ * Validates shows.json and maps it to calendar_shows rows. Pure.
+ * Each show is checked on its own: one that doesn't fit the schema, has no
+ * usable name or has impossible dates is skipped and logged, so a single bad
+ * scrape can't stop the whole import.
+ */
 export function prepareImport(raw: unknown): PreparedImport {
-  const file = ShowsFileSchema.parse(raw);
+  const file = FileEnvelope.parse(raw);
   const known = new Set<string>(SHOW_FIELDS);
   const unknown = new Set<string>();
-  for (const s of (raw as { shows: Record<string, unknown>[] }).shows) {
-    for (const k of Object.keys(s)) if (!known.has(k)) unknown.add(k);
+  const shows: Show[] = [];
+  const rejected: LogEntry[] = [];
+  const str = (v: unknown) => (typeof v === 'string' ? v : '');
+  for (const item of file.shows) {
+    const o = (item && typeof item === 'object' ? item : {}) as Record<string, unknown>;
+    for (const k of Object.keys(o)) if (!known.has(k)) unknown.add(k);
+    const reject = (reason: LogEntry['reason'], detail: string) => rejected.push({
+      reason, calendar_slug: str(o.id), name: str(o.name), start_date: str(o.start_date),
+      city: str(o.city) || null, source: str(o.source), series_key: null,
+      edition_year: Number(str(o.start_date).slice(0, 4)) || 0, detail,
+    });
+    const parsed = ShowSchema.safeParse(item);
+    if (!parsed.success) {
+      reject('invalid_row', parsed.error.issues.slice(0, 3).map((i) => `${i.path.join('.')}: ${i.message}`).join('; '));
+      continue;
+    }
+    const show = { ...parsed.data, name: cleanName(parsed.data.name) };
+    if (!isRealDate(show.start_date) || !isRealDate(show.end_date) || show.end_date < show.start_date) {
+      reject('bad_dates', `start ${show.start_date}, end ${show.end_date}`);
+      continue;
+    }
+    if (!baseSeriesKey(show.name)) { reject('no_key', 'name has no a-z or 0-9 characters'); continue; }
+    shows.push(show);
   }
-  const { keyed, log } = assignSeriesKeys(file.shows);
+  if (rejected.length > Math.max(MIN_REJECTED_ALLOWED, file.shows.length * MAX_REJECTED_SHARE)) {
+    throw new Error(`${rejected.length} of ${file.shows.length} shows are invalid (first: ${rejected[0].detail}); shows.json has probably changed shape`);
+  }
+  const { keyed, log: keyLog } = assignSeriesKeys(shows);
+  const log = [...rejected, ...keyLog];
   const rows = keyed.map(toCalendarRow);
   const byReason: Record<string, number> = {};
   for (const l of log) byReason[l.reason] = (byReason[l.reason] ?? 0) + 1;
@@ -63,6 +99,47 @@ async function selectAll<T>(
   }
 }
 
+const keyOf = (r: { series_key: string; edition_year: number }) => `${r.series_key}|${r.edition_year}`;
+
+export interface ExistingRow { id: string; series_key: string; edition_year: number; calendar_slug: string | null }
+export interface KeyMoves {
+  /** Existing rows whose key changes, in an order that is safe to apply one by one. */
+  rename: { id: string; from: string; series_key: string; edition_year: number }[];
+  /** Ids of existing rows that must give up their calendar_slug before the upsert. */
+  release: string[];
+  /** The (series_key|edition_year) keys in the table once the renames are applied. */
+  keysAfter: Set<string>;
+}
+
+/**
+ * A show keeps its calendar_slug when its key changes, for example when its
+ * series gains a second edition and every edition gets a city suffix. Such a
+ * row is renamed in place, so it keeps its id, first_seen_at and event_id
+ * instead of being left behind next to a newly inserted copy. Where the new
+ * key is already taken by another row, the old row only gives up its slug
+ * (calendar_slug is unique) and the upsert writes the show to that other row.
+ */
+export function planKeyMoves(existing: ExistingRow[], rows: { calendar_slug: string; series_key: string; edition_year: number }[]): KeyMoves {
+  const target = new Map(rows.map((r) => [r.calendar_slug, r]));
+  const keysAfter = new Set(existing.map(keyOf));
+  let pending = existing.filter((e) => e.calendar_slug && target.has(e.calendar_slug) && keyOf(target.get(e.calendar_slug)!) !== keyOf(e));
+  const rename: KeyMoves['rename'] = [];
+  for (let progress = true; progress && pending.length;) {
+    progress = false;
+    const blocked: ExistingRow[] = [];
+    for (const e of pending) {
+      const t = target.get(e.calendar_slug!)!;
+      if (keysAfter.has(keyOf(t))) { blocked.push(e); continue; }
+      keysAfter.delete(keyOf(e));
+      keysAfter.add(keyOf(t));
+      rename.push({ id: e.id, from: keyOf(e), series_key: t.series_key, edition_year: t.edition_year });
+      progress = true;
+    }
+    pending = blocked;
+  }
+  return { rename, release: pending.map((e) => e.id), keysAfter };
+}
+
 /**
  * Upserts prepared rows into calendar_shows on (series_key, edition_year) and
  * records a calendar_scrape_runs row. Never deletes: rows not in this run keep
@@ -80,19 +157,19 @@ export async function syncCalendar(
   if (runErr) throw new Error(`create run: ${runErr.message}`);
 
   try {
-    const existing = await selectAll<{ id: string; series_key: string; edition_year: number; calendar_slug: string | null }>(
+    const existing = await selectAll<ExistingRow>(
       (from, to) => db.from('calendar_shows').select('id, series_key, edition_year, calendar_slug').order('id').range(from, to));
-    const keyOf = (r: { series_key: string; edition_year: number }) => `${r.series_key}|${r.edition_year}`;
-    const existingKeys = new Set(existing.map(keyOf));
-
-    // calendar_slug is unique. If a slug now maps to a different
-    // (series_key, edition_year) than last run, release it from the old row first.
-    const newKeyBySlug = new Map(rows.map((r) => [r.calendar_slug, keyOf(r)]));
-    const release = existing.filter((e) => e.calendar_slug && newKeyBySlug.has(e.calendar_slug) && newKeyBySlug.get(e.calendar_slug) !== keyOf(e));
-    for (let i = 0; i < release.length; i += BATCH) {
-      const { error } = await db.from('calendar_shows').update({ calendar_slug: null }).in('id', release.slice(i, i + BATCH).map((e) => e.id));
+    const moves = planKeyMoves(existing, rows);
+    for (const m of moves.rename) {
+      const { error } = await db.from('calendar_shows')
+        .update({ series_key: m.series_key, edition_year: m.edition_year }).eq('id', m.id);
+      if (error) throw new Error(`rename ${m.from} → ${m.series_key}|${m.edition_year}: ${error.message}`);
+    }
+    for (let i = 0; i < moves.release.length; i += BATCH) {
+      const { error } = await db.from('calendar_shows').update({ calendar_slug: null }).in('id', moves.release.slice(i, i + BATCH));
       if (error) throw new Error(`release slugs: ${error.message}`);
     }
+    const existingKeys = moves.keysAfter;
 
     const payload = rows.map((r) => ({ ...r, last_seen_at: startedAt, scrape_run_id: run.id }));
     for (let i = 0; i < payload.length; i += BATCH) {
@@ -111,7 +188,7 @@ export async function syncCalendar(
       run_id: run.id, rows_seen: rows.length, rows_inserted: inserted,
       rows_updated: rows.length - inserted, rows_missing: missing ?? 0,
     };
-    const notes = `source: ${opts.source}; skipped ${prep.skipped}; log ${JSON.stringify(prep.byReason)}${release.length ? `; ${release.length} slugs moved` : ''}`;
+    const notes = `source: ${opts.source}; skipped ${prep.skipped}; log ${JSON.stringify(prep.byReason)}${moves.rename.length ? `; ${moves.rename.length} keys renamed` : ''}${moves.release.length ? `; ${moves.release.length} slugs moved` : ''}`;
     const { error: finErr } = await db.from('calendar_scrape_runs').update({
       finished_at: new Date().toISOString(), status: 'succeeded',
       rows_inserted: result.rows_inserted, rows_updated: result.rows_updated, rows_missing: result.rows_missing, notes,
