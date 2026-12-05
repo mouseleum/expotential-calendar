@@ -40,6 +40,7 @@ function regionCountry(region) {
 export function cleanCity(city) {
   if (!city) return null;
   let c = String(city).replace(/\s+/g, ' ').trim();
+  if (/\bhong\s?kong\b|\bhksar\b/i.test(c)) return 'Hong Kong'; // "HKSAR,Hong Kong, S.A.R.", "Hongkong,Hong Kong, S.A.R."
   c = c.replace(/,\s*the$/i, '');                           // "Amsterdam, the" (from "…, the Netherlands")
   c = c.replace(/^\d{4,5}(?:\s?[A-Z]{2})?\s+(?=\p{L})/u, ''); // leading postcode: "1078 GZ Amsterdam", "27412 Tarmstedt"
   if (/^(halls?|halle|booth|stand|pavilion|level|floor)\s*[a-z]?\d/i.test(c)) return null; // "Hall B6"

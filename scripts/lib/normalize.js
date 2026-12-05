@@ -122,6 +122,15 @@ export function urlToDomain(url) {
   }
 }
 
+// Regex that finds an industry-rule tag in a source's category text as a
+// whole word (optionally plural), case-insensitively. A plain substring test
+// tagged "Food & Beverage" as Automotive (via "EV"), "Hospitality" as Medical
+// (via "Hospital") and "Security" as IT.
+export function rawTagRegex(tag) {
+  const escaped = String(tag).trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(^|[^a-z0-9])${escaped}s?([^a-z0-9]|$)`, 'i');
+}
+
 // Splits a show's industry tags into the canonical segments (in canonical
 // order) and whatever category text the source supplied. `canonical` is the
 // ordered list of segment names.

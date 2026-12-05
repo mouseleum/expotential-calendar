@@ -75,18 +75,34 @@ tunable via the `topN`/`minShare` constants in that file.
 
 `industry` holds only the six canonical segments. Category text that a source
 supplies (RX and Expo Stands do) feeds the industry rules and is then kept
-separately in `source_categories`.
+separately in `source_categories`. A rule tag has to appear in that text as a
+whole word: "EV" matches "EV & Charging", not "Food & Beverage".
 
-City and country values are cleaned as a last step (`scripts/lib/places.js`):
-spelling variants are unified within a country ("Malmo" → "Malmö"), US and
-Canadian cities get one form ("Las Vegas" → "Las Vegas, NV"), scrape debris is
-removed ("Hall B6", leading postcodes), and a show filed under the wrong
-country is moved when the city clearly belongs elsewhere ("Helsinki | United
-States" → Finland). Names that genuinely differ go in
-`scripts/city-aliases.json`. Country moves, removed debris and shows newly
-merged as duplicates are listed in `data/review-needed.json` after each merge.
-Ids are not rebuilt from the cleaned city, so nothing attached to a show is
+Each listing is tidied right after the sources are loaded, before they are
+matched against each other (`scripts/lib/cleanup.js`, `scripts/lib/places.js`):
+
+- Names lose HTML entities and invisible characters ("&#8203;").
+- Websites get a scheme ("//host" → "https://host"); a value that is not a
+  web address, or that points at a listing site instead of the show (Expo
+  Stands' stand-builder pages), is dropped. `source_url` still has the link.
+- City and country values are cleaned: spelling variants are unified within a
+  country ("Malmo" → "Malmö"), US and Canadian cities get one form ("Las
+  Vegas" → "Las Vegas, NV"), scrape debris is removed ("Hall B6", leading
+  postcodes, "HKSAR,Hong Kong, S.A.R."), and a show filed under the wrong
+  country is moved when the city clearly belongs elsewhere ("Helsinki | United
+  States" → Finland). Names that genuinely differ go in
+  `scripts/city-aliases.json`.
+
+Duplicate matching (`scripts/lib/dedup.js`) then compares the cleaned values:
+same city, start dates within two weeks, and either shared name tokens or the
+same name once spaces and punctuation are removed ("WasteExpo" / "WASTE
+EXPO"). Country moves, removed debris and shows newly merged as duplicates are
+listed in `data/review-needed.json` after each merge. Ids are built from the
+original name and city and are never rebuilt, so nothing attached to a show is
 lost.
+
+Past shows are kept on purpose. Tradeshow Calendar only lists upcoming shows,
+so its past shows drop out by themselves; the other sources' stay.
 
 Show ids contain the start month, so a show that is rescheduled into another
 month gets a new id. The merge records each such move in

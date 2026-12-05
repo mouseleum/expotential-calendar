@@ -1,5 +1,5 @@
 {
-  "_comment": "Rules-based classifier. Two layers: raw_tag_map maps raw industry strings (case-insensitive substring) to canonical segments; name_keywords maps show-name regex patterns to canonical segments. A show may be tagged with multiple segments. Tune by editing this file then re-running scripts/classify-industries.js.",
+  "_comment": "Rules-based classifier. Two layers: raw_tag_map maps raw industry strings (case-insensitive, whole word, plural allowed) to canonical segments; name_keywords maps show-name regex patterns to canonical segments. A show may be tagged with multiple segments. Tune by editing this file then re-running scripts/classify-industries.js.",
 
   "segments": [
     "Technology & IT",
@@ -15,7 +15,7 @@
       "IT", "Technology", "Information Technology", "Digital", "Software", "Cyber",
       "Cybersecurity", "Cyber Security", "Data", "AI", "Artificial Intelligence",
       "Cloud", "Fintech", "Gaming", "Audio", "Audiovisual", "Audio Technology",
-      "Electronics", "Embedded Systems", "Semiconductors", "Telecom", "Broadband",
+      "Electronics", "Embedded Systems", "Semiconductors", "Telecom", "Telecommunications", "Broadband",
       "Communications", "Mobile", "Photonics", "Geospatial", "Robotics",
       "Automation", "Smart Automation", "Data Centre", "Education Technology",
       "Edtech", "Digital Health", "Digital Security", "Critical Communications",
@@ -42,7 +42,7 @@
       "3D Printing", "Smart Manufacturing", "Advanced Manufacturing",
       "Pump", "Pumps", "Valves", "Electronics Manufacturing",
       "Renewable Energy", "Energy", "Solar", "Hydrogen", "Bioenergy",
-      "Oil", "Gas", "Mining", "Steel", "Woodworking", "Paper", "Forest",
+      "Oil", "Gas", "Mining", "Steel", "Woodworking", "Paper", "Forest", "Forestry",
       "Aerospace", "Defence", "Defense", "Military", "Maintenance",
       "Quality Assurance", "Process", "Precision", "Packaging", "Printing"
     ],
