@@ -4214,6 +4214,7 @@
         },
         {
           "id": "rax-international-exhibition-for-electrical-engineering-tel-aviv-2027-02",
+          "previous_id": "rax-international-exhibition-for-electrical-engineering-tel-aviv-2027-03",
           "name": "RAX - International Exhibition for Electrical Engineering",
           "city": "Tel Aviv",
           "country": "Israel",
@@ -4228,6 +4229,7 @@
         },
         {
           "id": "ecotech-environmental-protection-and-waste-management-expo-kielce-2027-03",
+          "previous_id": "ecotech-environmental-protection-and-waste-management-expo-kielce-2027-04",
           "name": "ECOTECH - Environmental Protection and Waste Management Expo",
           "city": "Kielce",
           "country": "Poland",
@@ -4242,6 +4244,7 @@
         },
         {
           "id": "pharmacy-expo-warsaw-2027-05",
+          "previous_id": "pharmacy-expo-warsaw-2027-04",
           "name": "Pharmacy Expo",
           "city": "Warsaw",
           "country": "Poland",
@@ -4256,6 +4259,7 @@
         },
         {
           "id": "labtech-warsaw-2027-05",
+          "previous_id": "labtech-warsaw-2027-04",
           "name": "LABTECH",
           "city": "Warsaw",
           "country": "Poland",
@@ -4270,6 +4274,7 @@
         },
         {
           "id": "india-process-expo-new-delhi-2027-08",
+          "previous_id": "india-process-expo-new-delhi-2027-04",
           "name": "India Process Expo",
           "city": "New Delhi",
           "country": "India",
@@ -6215,6 +6220,7 @@
         },
         {
           "id": "uzbekistan-textile-uztextileexpo-tashkent-2027-04",
+          "previous_id": "uzbekistan-textile-uztextileexpo-tashkent-2027-05",
           "name": "Uzbekistan Textile - UzTextileExpo",
           "city": "Tashkent",
           "country": "Uzbekistan",
@@ -6229,6 +6235,7 @@
         },
         {
           "id": "dairy-expo-bengaluru-2027-06",
+          "previous_id": "dairy-expo-bengaluru-2027-05",
           "name": "Dairy Expo",
           "city": "Bengaluru",
           "country": "India",
@@ -6243,6 +6250,7 @@
         },
         {
           "id": "food-expo-bengaluru-2027-06",
+          "previous_id": "food-expo-bengaluru-2027-05",
           "name": "Food Expo",
           "city": "Bengaluru",
           "country": "India",
@@ -6257,6 +6265,7 @@
         },
         {
           "id": "india-tea-and-coffee-expo-bengaluru-2027-06",
+          "previous_id": "india-tea-and-coffee-expo-bengaluru-2027-05",
           "name": "India Tea & Coffee Expo",
           "city": "Bengaluru",
           "country": "India",
@@ -6271,6 +6280,7 @@
         },
         {
           "id": "the-poultry-expo-bengaluru-2027-06",
+          "previous_id": "the-poultry-expo-bengaluru-2027-05",
           "name": "The Poultry Expo",
           "city": "Bengaluru",
           "country": "India",
@@ -6285,6 +6295,7 @@
         },
         {
           "id": "west-africa-water-expo-wawe-lagos-2027-07",
+          "previous_id": "west-africa-water-expo-wawe-lagos-2027-05",
           "name": "WEST AFRICA WATER EXPO - WAWE",
           "city": "Lagos",
           "country": "Nigeria",
@@ -6299,6 +6310,7 @@
         },
         {
           "id": "mega-clima-nigeria-lagos-2027-07",
+          "previous_id": "mega-clima-nigeria-lagos-2027-05",
           "name": "MEGA CLIMA NIGERIA",
           "city": "Lagos",
           "country": "Nigeria",
@@ -6313,6 +6325,7 @@
         },
         {
           "id": "digitalbau-digital-solutions-in-the-construction-industry-cologne-2028-04",
+          "previous_id": "digitalbau-digital-solutions-in-the-construction-industry-cologne-2028-03",
           "name": "digitalBAU - Digital Solutions in the Construction Industry",
           "city": "Cologne",
           "country": "Germany",
@@ -8408,6 +8421,7 @@
         },
         {
           "id": "advanced-therapies-week-san-diego-ca-2027-01",
+          "previous_id": "advanced-therapies-week-san-diego-ca-2027-02",
           "name": "Advanced Therapies Week",
           "city": "San Diego, CA",
           "country": "United States",
@@ -8422,6 +8436,7 @@
         },
         {
           "id": "africa-automation-technologies-fair-johannesburg-2027-07",
+          "previous_id": "africa-automation-technologies-fair-johannesburg-2027-05",
           "name": "Africa Automation Technologies Fair",
           "city": "Johannesburg",
           "country": "South Africa",
@@ -11960,6 +11975,7 @@
         },
         {
           "id": "academy-of-criminal-justice-sciences-acjs-annual-meeting-orlando-fl-2027-03",
+          "previous_id": "academy-of-criminal-justice-sciences-acjs-annual-meeting-orlando-fl-2027-04",
           "name": "Academy of Criminal Justice Sciences - ACJS Annual Meeting",
           "city": "Orlando, FL",
           "country": "United States",
@@ -11974,6 +11990,7 @@
         },
         {
           "id": "american-accounting-association-aaa-global-connect-orlando-fl-2027-07",
+          "previous_id": "american-accounting-association-aaa-global-connect-orlando-fl-2027-08",
           "name": "American Accounting Association - AAA Global Connect",
           "city": "Orlando, FL",
           "country": "United States",
@@ -15524,6 +15541,7 @@
         },
         {
           "id": "world-of-hydrogen-expo-warsaw-2027-01",
+          "previous_id": "world-of-hydrogen-expo-warsaw-2027-04",
           "name": "World of Hydrogen Expo",
           "city": "Warsaw",
           "country": "Poland",
@@ -15538,6 +15556,7 @@
         },
         {
           "id": "food-confluence-bengaluru-2027-04",
+          "previous_id": "food-confluence-bengaluru-2027-01",
           "name": "Food Confluence",
           "city": "Bengaluru",
           "country": "India",
@@ -15552,6 +15571,7 @@
         },
         {
           "id": "auto-ev-show-pune-2027-05",
+          "previous_id": "auto-ev-show-pune-2027-04",
           "name": "Auto EV Show",
           "city": "Pune",
           "country": "India",
@@ -15566,6 +15586,7 @@
         },
         {
           "id": "pneumatics-warsaw-warsaw-2027-05",
+          "previous_id": "pneumatics-warsaw-warsaw-2027-04",
           "name": "Pneumatics Warsaw",
           "city": "Warsaw",
           "country": "Poland",
@@ -15580,6 +15601,7 @@
         },
         {
           "id": "recycling-and-waste-management-exhibition-and-conference-rawmec-beirut-2027-07",
+          "previous_id": "recycling-and-waste-management-exhibition-and-conference-rawmec-beirut-2027-10",
           "name": "Recycling & Waste Management Exhibition & Conference - RAWMEC",
           "city": "Beirut",
           "country": "Lebanon",

@@ -8,10 +8,11 @@
 
 import { createHashStore, getQueryId } from './_lib/kv-hash-store.js';
 import { requireWriteAuth } from './_lib/auth.js';
+import idAliases from '../data/id-aliases.json' with { type: 'json' };
 
 export const FLAG_STATES = new Set(['interested', 'attending', 'skip']);
 
-const store = createHashStore({ hashKey: 'flags' });
+const store = createHashStore({ hashKey: 'flags', aliases: idAliases });
 
 // Validates a POST body → { id, flag } where flag=null means "clear".
 // Returns { error } on invalid input.

@@ -12,9 +12,11 @@
 
 import { createHashStore, getQueryId } from './_lib/kv-hash-store.js';
 import { requireWriteAuth } from './_lib/auth.js';
+import idAliases from '../data/id-aliases.json' with { type: 'json' };
 
 const store = createHashStore({
   hashKey: 'industry-overrides',
+  aliases: idAliases,
   legacyKey: 'industry-overrides:v1',
   legacyToFields(legacy) {
     if (!legacy || typeof legacy !== 'object' || Array.isArray(legacy)) return {};

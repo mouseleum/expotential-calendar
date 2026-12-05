@@ -29,6 +29,9 @@ function pick(s) {
 function dateChange(oldShow, newShow) {
   return {
     id: newShow.id,
+    // Set only when the move changed the show's id (it crossed a month
+    // boundary); scripts/lib/id-aliases.js turns these into old → new aliases.
+    ...(oldShow.id !== newShow.id ? { previous_id: oldShow.id } : {}),
     name: newShow.name,
     city: newShow.city,
     country: newShow.country,

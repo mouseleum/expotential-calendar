@@ -16,8 +16,29 @@ export function getQueryId(req) {
   return req.query?.id || new URL(req.url, 'http://x').searchParams.get('id');
 }
 
-export function createHashStore({ hashKey, legacyKey, legacyToFields }) {
+// `aliases` ({ [oldShowId]: currentShowId }, from data/id-aliases.json) is for
+// stores keyed by calendar show id. A show that moves to another month gets a
+// new id; on read, a record still stored under the old id is moved to the
+// current one, so flags, industry edits and list jobs follow the show. If the
+// current id already has a record, that one wins and the old one is dropped.
+// The move is idempotent, so two instances doing it at once is harmless.
+export function createHashStore({ hashKey, legacyKey, legacyToFields, aliases }) {
   let legacyMigrated = !legacyKey;
+
+  async function followAliases(all) {
+    if (!aliases) return all;
+    for (const from of Object.keys(all)) {
+      const to = aliases[from];
+      if (!to || to === from) continue;
+      if (!(to in all)) {
+        await kv.hset(hashKey, { [to]: all[from] });
+        all[to] = all[from];
+      }
+      await kv.hdel(hashKey, from);
+      delete all[from];
+    }
+    return all;
+  }
 
   async function migrateLegacyIfPresent() {
     if (legacyMigrated) return;
@@ -36,7 +57,7 @@ export function createHashStore({ hashKey, legacyKey, legacyToFields }) {
   return {
     async all() {
       await migrateLegacyIfPresent();
-      return (await kv.hgetall(hashKey)) || {};
+      return followAliases((await kv.hgetall(hashKey)) || {});
     },
     async set(id, value) {
       await migrateLegacyIfPresent();
