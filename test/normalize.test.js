@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import {
   stripDiacritics, normalizeVenue, urlToDomain,
-  s2lTokens, prepareScan2Lead, matchesScan2Lead,
+  s2lTokens, prepareScan2Lead, matchesScan2Lead, rawTagRegex,
 } from '../scripts/lib/normalize.js';
 import { slugify } from '../scripts/lib/slugify.js';
 
@@ -85,5 +85,29 @@ describe('splitIndustry', () => {
     const { splitIndustry } = await import('../scripts/lib/normalize.js');
     expect(splitIndustry(undefined, CANON)).toEqual({ industry: [], source_categories: [] });
     expect(splitIndustry(['', '  ', null, 'Cologne, Germany'], CANON).source_categories).toEqual(['Cologne, Germany']);
+  });
+});
+
+describe('rawTagRegex', () => {
+  const hit = (tag, text) => rawTagRegex(tag).test(text);
+  it('matches a tag as a whole word, case-insensitively, plural allowed', () => {
+    expect(hit('EV', 'EV & Charging')).toBe(true);
+    expect(hit('IT', 'Technology, IT and Telecom')).toBe(true);
+    expect(hit('Truck', 'Trucks & Trailers')).toBe(true);
+    expect(hit('Oil', 'oil/gas')).toBe(true);
+    expect(hit('Food & Beverage', 'Food & Beverage')).toBe(true);
+  });
+  it('does not match inside a longer word', () => {
+    expect(hit('EV', 'Food & Beverage')).toBe(false);
+    expect(hit('EV', 'Event Technology')).toBe(false);
+    expect(hit('Hospital', 'Food & Hospitality')).toBe(false);
+    expect(hit('IT', 'Safety & Security')).toBe(false);
+    expect(hit('AI', 'Retail')).toBe(false);
+    expect(hit('Bus', 'Business Services')).toBe(false);
+    expect(hit('Mobile', 'Automobile')).toBe(false);
+  });
+  it('treats punctuation in a tag literally', () => {
+    expect(hit('H/EV', 'H/EV Powertrain')).toBe(true);
+    expect(hit('A.I', 'ABI')).toBe(false);
   });
 });

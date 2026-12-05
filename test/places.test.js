@@ -20,6 +20,12 @@ describe('cleanCity', () => {
     expect(cleanCity('27412 Tarmstedt')).toBe('Tarmstedt');
     expect(cleanCity('Amsterdam, the')).toBe('Amsterdam');
   });
+  it('reduces the Hong Kong variants to one name', () => {
+    expect(cleanCity('HKSAR,Hong Kong, S.A.R.')).toBe('Hong Kong');
+    expect(cleanCity('Hongkong,Hong Kong, S.A.R.')).toBe('Hong Kong');
+    expect(cleanCity('Hong Kong,Hong Kong, S.A.R.')).toBe('Hong Kong');
+    expect(cleanCity('Hong Kong')).toBe('Hong Kong');
+  });
   it('leaves ordinary values alone', () => {
     expect(cleanCity('Las Vegas, NV')).toBe('Las Vegas, NV');
     expect(cleanCity('São Paulo')).toBe('São Paulo');

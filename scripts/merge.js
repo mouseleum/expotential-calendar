@@ -12,10 +12,12 @@ import { diffShows } from './lib/diff.js';
 import { updateAliases, carryOver } from './lib/id-aliases.js';
 import {
   prepareScan2Lead, matchesScan2Lead,
-  normalizeVenue, urlToDomain, splitIndustry,
+  normalizeVenue, urlToDomain, splitIndustry, rawTagRegex,
 } from './lib/normalize.js';
 import { computeMajorCities, isMajorCity, cityKey as placeKey } from './lib/major-cities.js';
-import { normalizePlaces, sameCity } from './lib/places.js';
+import { normalizePlaces } from './lib/places.js';
+import { isLikelyDup } from './lib/dedup.js';
+import { cleanName, cleanWebsite, endedBefore, isoDaysAgo } from './lib/cleanup.js';
 import { INDUSTRY_SEGMENTS } from '../src/utils/industries.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -51,6 +53,9 @@ const CHANGELOG_PATH = resolve(ROOT, 'data/changelog.json');
 const CHANGELOG_SHIP_PATH = resolve(ROOT, 'public/changelog.json');
 const CHANGELOG_KEEP = 8;
 const ID_ALIASES_PATH = resolve(ROOT, 'data/id-aliases.json');
+// Shows that ended longer ago than this are left out of the dataset. The
+// recent ones stay so a show the team has just been to can still be found.
+const PAST_KEEP_DAYS = 30;
 
 async function loadIndustryRules() {
   if (!existsSync(INDUSTRY_RULES)) return null;
@@ -60,23 +65,23 @@ async function loadIndustryRules() {
   for (const [seg, patterns] of Object.entries(data.name_keywords || {})) {
     compiled.name_regex[seg] = patterns.map((p) => new RegExp(p, 'i'));
   }
-  // Lowercased raw-tag substrings for fast matching
-  compiled.raw_tag_lower = {};
+  // Whole-word matchers for the source-category tags
+  compiled.raw_tag_regex = {};
   for (const [seg, tags] of Object.entries(data.raw_tag_map || {})) {
-    compiled.raw_tag_lower[seg] = tags.map((t) => t.toLowerCase());
+    compiled.raw_tag_regex[seg] = tags.map(rawTagRegex);
   }
   return compiled;
 }
 
 // Returns the set of canonical segments for a show. Combines raw_tag matches
-// (substring in the show's existing industry array) and name_keyword matches
-// (regex against show.name).
+// (a rule tag found as a whole word in the show's source category text) and
+// name_keyword matches (regex against show.name).
 function classifySegments(show, rules) {
   if (!rules) return new Set();
   const out = new Set();
-  const rawTags = (show.industry || []).map((t) => String(t).toLowerCase());
-  for (const [seg, lowerTags] of Object.entries(rules.raw_tag_lower)) {
-    if (lowerTags.some((t) => rawTags.some((rt) => rt.includes(t)))) {
+  const rawTags = (show.industry || []).map(String);
+  for (const [seg, regexes] of Object.entries(rules.raw_tag_regex)) {
+    if (regexes.some((re) => rawTags.some((rt) => re.test(rt)))) {
       out.add(seg);
     }
   }
@@ -104,62 +109,6 @@ function rebuildId(show) {
   const city = slugify(show.city);
   const ym = show.start_date ? show.start_date.slice(0, 7) : 'unknown';
   return city ? `${name}-${city}-${ym}` : `${name}-${ym}`;
-}
-
-// Words that don't carry identity — strip them so token-set comparison
-// works across naming-convention differences across sources.
-const STOP_TOKENS = new Set([
-  'the', 'a', 'an', 'of', 'and', 'for', 'on', 'in', 'at', 'by', 'to',
-  'annual', 'conference', 'congress', 'meeting', 'expo', 'exposition',
-  'summit', 'symposium', 'forum', 'fair', 'exhibition', 'show', 'event',
-  'days', 'week', 'trade',
-  'international', 'global', 'world', 'european', 'europe', 'asian', 'asia',
-  'american', 'america', 'north', 'south', 'east', 'west',
-]);
-
-function normalizeForMatch(name, city) {
-  const cityTokens = (city || '')
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .split(/[^a-z0-9]+/)
-    .filter(Boolean);
-  const tokens = (name || '')
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .replace(/&amp;|&/g, 'and')
-    .replace(/\b20\d{2}\b/g, '')
-    .split(/[^a-z0-9]+/)
-    .filter((w) => w && !STOP_TOKENS.has(w) && !cityTokens.includes(w));
-  return [...new Set(tokens)].sort().join(' ');
-}
-
-// True if two shows are likely the same: similar normalized name + same city +
-// overlapping start month (allow ±1 month for events that span the boundary).
-function isLikelyDup(a, b) {
-  if (!a.city || !b.city) return false;
-  if (!sameCity(a.city, b.city)) return false;
-  const na = normalizeForMatch(a.name, a.city);
-  const nb = normalizeForMatch(b.name, b.city);
-  if (!na || !nb) return false;
-  if (na !== nb) {
-    const setA = new Set(na.split(' ').filter(Boolean));
-    const setB = new Set(nb.split(' ').filter(Boolean));
-    if (setA.size === 0 || setB.size === 0) return false;
-    const [small, big] = setA.size <= setB.size ? [setA, setB] : [setB, setA];
-    let overlap = 0;
-    for (const t of small) if (big.has(t)) overlap++;
-    // Require at least 1 shared identity token; allow up to 1 missing if the
-    // smaller set has ≥2 tokens (so initialisms and acronym variants still merge).
-    const allowedMisses = small.size >= 2 ? 1 : 0;
-    if (small.size - overlap > allowedMisses) return false;
-  }
-  if (!a.start_date || !b.start_date) return false;
-  const monthsApart = Math.abs(
-    (new Date(a.start_date + 'T00:00:00Z') - new Date(b.start_date + 'T00:00:00Z')) / (1000 * 60 * 60 * 24)
-  );
-  return monthsApart <= 14; // within ~2 weeks → same edition
 }
 
 async function loadTradeshowCalendar() {
@@ -221,7 +170,35 @@ async function main() {
   // Normalize any TTC venues too (rare today — TTC doesn't provide venue —
   // but cheap to run, and future-proofs if TTC ever exposes venue).
   for (const s of ttc.shows) if (s.venue) s.venue = normalizeVenue(s.venue, s.city, aliases);
-  const venueShows = await loadVenueScrapes(aliases);
+  const allVenueShows = await loadVenueScrapes(aliases);
+
+  // Tidy every listing before the sources are matched against each other, so
+  // the matching sees the cleaned values. Ids were built on load from the
+  // original name and city and are not rebuilt, so none of this changes one.
+  let namesCleaned = 0;
+  let websitesFixed = 0;
+  let websitesDropped = 0;
+  for (const s of [...ttc.shows, ...allVenueShows]) {
+    const name = cleanName(s.name);
+    if (name !== s.name) { s.name = name; namesCleaned++; }
+    const website = cleanWebsite(s.website);
+    if (website !== (s.website || null)) { if (website) websitesFixed++; else websitesDropped++; }
+    s.website = website;
+  }
+  // City and country values: spelling variants, scrape debris, shows filed
+  // under the wrong country (see lib/places.js). Past listings still count
+  // here: they are evidence for how a city is spelled and where it is.
+  const cityAliases = existsSync(CITY_ALIASES) ? JSON.parse(await readFile(CITY_ALIASES, 'utf8')).aliases || {} : {};
+  const placeFixes = normalizePlaces([...ttc.shows, ...allVenueShows], cityAliases);
+
+  // Leave out shows that are long over. Six of the sources are not re-scraped
+  // on every refresh, so without this their past shows would stay forever.
+  const cutoff = isoDaysAgo(PAST_KEEP_DAYS);
+  const ttcLoaded = ttc.shows.length;
+  ttc.shows = ttc.shows.filter((s) => !endedBefore(s, cutoff));
+  const venueShows = allVenueShows.filter((s) => !endedBefore(s, cutoff));
+  const pastDropped = ttcLoaded - ttc.shows.length + allVenueShows.length - venueShows.length;
+
   const domainMap = await loadDomainMap();
   const byId = new Map();
   const conflicts = [];
@@ -395,18 +372,23 @@ async function main() {
     if (!dom) continue;
     const v = domainMap[dom];
     if (!v) continue;
-    if (show.city && v.city && show.city.toLowerCase() !== v.city.toLowerCase()) continue;
+    if (show.city && v.city && placeKey(show.city) !== placeKey(v.city)) continue;
     show.venue = v.venue;
     if (!show.city && v.city) show.city = v.city;
     if (!show.country && v.country) show.country = v.country;
     venueFromUrl++;
   }
 
-  // Clean up city and country values (spelling variants, scrape debris,
-  // shows filed under the wrong country). Late on purpose: ids are already
-  // fixed, so this never changes one.
-  const cityAliases = existsSync(CITY_ALIASES) ? JSON.parse(await readFile(CITY_ALIASES, 'utf8')).aliases || {} : {};
-  const placeFixes = normalizePlaces([...byId.values()], cityAliases);
+  // Second place pass over the merged set: the step above can give a show a
+  // city it did not have, and spellings are settled again now that
+  // duplicates are folded together. Then keep only fixes for shows that are
+  // still in the dataset (some were merged into another listing).
+  const lateFixes = normalizePlaces([...byId.values()], cityAliases);
+  placeFixes.spelling += lateFixes.spelling;
+  placeFixes.region += lateFixes.region;
+  for (const key of ['debris', 'country']) {
+    placeFixes[key] = [...placeFixes[key], ...lateFixes[key]].filter((f) => byId.has(f.id));
+  }
 
   // `industry` holds only the six canonical segments. Whatever category text
   // a source supplied (RX and Expo Stands do) has done its job feeding the
@@ -467,6 +449,8 @@ async function main() {
   if (changelogNote) console.log(changelogNote);
   console.log(`Id aliases: ${Object.keys(idAliases).length} moved shows tracked` + (cacheCarried ? `, ${cacheCarried} cached classifications carried over` : ''));
 
+  console.log(`Past shows left out: ${pastDropped} (ended before ${cutoff})`);
+  console.log(`Names cleaned: ${namesCleaned}; websites: ${websitesFixed} fixed, ${websitesDropped} dropped (not the show's own site, or not a URL)`);
   console.log(`TTC: ${ttc.shows.length} shows`);
   console.log(`Venues: ${venueShows.length} events (added ${venueAdded}, merged ${venueMerged})`);
   console.log(`Scan2Lead matches: ${s2lTagged} shows tagged`);
