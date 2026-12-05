@@ -1,236 +1,8 @@
 {
   "venue_id": "expostands",
-  "scraped_at": "2026-11-23T15:36:05.799Z",
+  "scraped_at": "2026-12-05T11:59:23.224Z",
   "source_url": "https://www.expoexhibitionstands.com/trade-show-calendar/",
   "events": [
-    {
-      "name": "IP Service World 2026",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-24",
-      "city": "Munich",
-      "country": "Germany",
-      "venue": "Holiday Inn Munich City Centre",
-      "industry": [
-        "IT"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-ip-service-world/"
-    },
-    {
-      "name": "IME 2026",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-24",
-      "city": "Frankfurt",
-      "country": "Germany",
-      "venue": "Frankfurt Marriott Hotel",
-      "industry": [
-        "Investment and Economic Development"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-international-management-exhibition/"
-    },
-    {
-      "name": "All4Pack 2026",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-26",
-      "city": "Paris",
-      "country": "France",
-      "venue": "Paris Nord Villepinte, Paris",
-      "industry": [
-        "Packaging and Logistics"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-all4pack-emballage-paris/"
-    },
-    {
-      "name": "Future Battery Forum 2026",
-      "start_date": "2026-11-24",
-      "end_date": "2026-11-25",
-      "city": "Berlin",
-      "country": "Germany",
-      "venue": "ECC Berlin",
-      "industry": [
-        "Energy"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-future-battery-forum/"
-    },
-    {
-      "name": "OEEC 2026 Amsterdam, The",
-      "start_date": "2026-11-24",
-      "end_date": "2026-11-25",
-      "city": "Amsterdam",
-      "country": "Netherlands",
-      "venue": "RAI Amsterdam Convention Centre",
-      "industry": [
-        "Energy"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-offshore-energy-exhibition-conference/"
-    },
-    {
-      "name": "HEATEXPO 2026",
-      "start_date": "2026-11-24",
-      "end_date": "2026-11-26",
-      "city": "Dortmund",
-      "country": "Germany",
-      "venue": "Messe Dortmund",
-      "industry": [
-        "Energy"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-heat-expo/"
-    },
-    {
-      "name": "PMRExpo 2026",
-      "start_date": "2026-11-24",
-      "end_date": "2026-11-26",
-      "city": "Cologne",
-      "country": "Germany",
-      "venue": "Koelnmesse",
-      "industry": [
-        "IT"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-pmr-expo-cologne/"
-    },
-    {
-      "name": "MATELEC 2026",
-      "start_date": "2026-11-24",
-      "end_date": "2026-11-26",
-      "city": "IFEMA MADRID",
-      "country": "Spain",
-      "venue": "IFEMA MADRID",
-      "industry": [
-        "Electronics"
-      ],
-      "website": "https://www.expoexhibitionstands.com/matelec/"
-    },
-    {
-      "name": "SPS 2026",
-      "start_date": "2026-11-24",
-      "end_date": "2026-11-26",
-      "city": "Nuremberg",
-      "country": "Germany",
-      "venue": "Exhibition Centre Nuremberg",
-      "industry": [
-        "Automation"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-sps/"
-    },
-    {
-      "name": "Essen Motor Show 2026",
-      "start_date": "2026-11-28",
-      "end_date": "2026-12-07",
-      "city": null,
-      "country": "Germany",
-      "venue": "Messe Essen, Essen",
-      "industry": [
-        "Automotive"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-essen-motor-show/"
-    },
-    {
-      "name": "ILTM Cannes 2026",
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-03",
-      "city": "Cannes",
-      "country": "France",
-      "venue": "Palais des Festivals et des Congres",
-      "industry": [
-        "Travel"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-iltm-cannes/"
-    },
-    {
-      "name": "European Rotors 2026",
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-03",
-      "city": "Lyon",
-      "country": "France",
-      "venue": "EUREXPO",
-      "industry": [
-        "Aviation & Rotorcraft"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-european-rotors/"
-    },
-    {
-      "name": "Valve World Expo 2026",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-03",
-      "city": "Düsseldorf",
-      "country": "Germany",
-      "venue": "Messe Düsseldorf",
-      "industry": [
-        "Manufacturing"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-valve-world-expo/"
-    },
-    {
-      "name": "TRUSTECH 2026",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-03",
-      "city": "Paris",
-      "country": "France",
-      "venue": "Paris Expo Porte de Versailles",
-      "industry": [
-        "Technology and Security"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-trustech-paris/"
-    },
-    {
-      "name": "VdS-FireSafety Cologne 2026",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-03",
-      "city": "Cologne",
-      "country": "Germany",
-      "venue": "Koelnmesse",
-      "industry": [
-        "Cologne, Germany"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-vds-firesafety/"
-    },
-    {
-      "name": "EACVI 2026",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-05",
-      "city": "Milan",
-      "country": "Italy",
-      "venue": "Allianz MiCo",
-      "industry": [
-        "Healthcare"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-eacvi/"
-    },
-    {
-      "name": "AUSA LANDEURO 2026",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-04",
-      "city": "Wiesbaden",
-      "country": "Germany",
-      "venue": "RheinMain CongressCenter (RMCC)",
-      "industry": [
-        "Defence and Military"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-ausa-landeuro/"
-    },
-    {
-      "name": "PASSION PFERD 2026",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-06",
-      "city": "Hannover",
-      "country": "Germany",
-      "venue": "Hannover Fairground",
-      "industry": [
-        "Equestrian Sports"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-passion-pferd/"
-    },
-    {
-      "name": "Minerale Hamburg-Schnelsen 2026",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-06",
-      "city": null,
-      "country": "Germany",
-      "venue": "MesseHalle Hamburg-Schnelsen",
-      "industry": [
-        "Jewellery & Gemstones"
-      ],
-      "website": "https://www.expoexhibitionstands.com/exhibition-stands-minerale-hamburg-schnelsen/"
-    },
     {
       "name": "Salon SIMI 2026",
       "start_date": "2026-12-08",
@@ -952,6 +724,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-mido-eye-wear-show/"
     },
     {
+      "name": "ManuSec Europe 2027",
+      "start_date": "2027-02-09",
+      "end_date": "2027-02-10",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "Munich Marriott Hotel City West",
+      "industry": [
+        "IT"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-manusec-europe/"
+    },
+    {
       "name": "B.I.G. 2027",
       "start_date": "2027-02-10",
       "end_date": "2027-02-14",
@@ -1072,6 +856,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-addit3d-barakaldo/"
     },
     {
+      "name": "CCW Europe 2027",
+      "start_date": "2027-02-23",
+      "end_date": "2027-02-25",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Estrel Congress Center, Berlin",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-ccw-europe/"
+    },
+    {
       "name": "Horticontact 2027",
       "start_date": "2027-02-23",
       "end_date": "2027-02-25",
@@ -1118,6 +914,18 @@
         "Agriculture"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-paris-international-agricultural-show/"
+    },
+    {
+      "name": "Mobile World Congress 2027",
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-04",
+      "city": "Barcelona",
+      "country": "Spain",
+      "venue": "Fira Gran Via",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-mobile-world-congress-barcelona/"
     },
     {
       "name": "World EPA Congress 2027",
@@ -1384,6 +1192,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-wtce/"
     },
     {
+      "name": "InCyber Forum 2027",
+      "start_date": "2027-04-06",
+      "end_date": "2027-04-08",
+      "city": "Lille Grand Palais",
+      "country": "France",
+      "venue": "Lille Grand Palais",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-incyber-forum-europe/"
+    },
+    {
       "name": "Motortec Madrid 2027",
       "start_date": "2027-04-07",
       "end_date": "2027-04-10",
@@ -1526,6 +1346,18 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-pharmaceutical-manufacturing-packaging-congress/"
+    },
+    {
+      "name": "Geospatial World Forum 2027",
+      "start_date": "2027-04-20",
+      "end_date": "2027-04-22",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "RAI Congress Centre, Amsterdam",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-geospatial-world-forum/"
     },
     {
       "name": "Seafood Processing Global 2027",
@@ -1696,6 +1528,66 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-biocultura/"
     },
     {
+      "name": "ESTRO 2027",
+      "start_date": "2027-05-07",
+      "end_date": "2027-05-11",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Palais des Congrès de Paris",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-estro/"
+    },
+    {
+      "name": "Future Labs Live 2027, Basel",
+      "start_date": "2027-05-11",
+      "end_date": "2027-05-12",
+      "city": null,
+      "country": "Switzerland",
+      "venue": "Congress Center Basel",
+      "industry": [
+        "Pharmaceutical"
+      ],
+      "website": "https://www.expoexhibitionstands.com/future-labs-live/"
+    },
+    {
+      "name": "IOTSWC 2027",
+      "start_date": "2027-05-11",
+      "end_date": "2027-05-13",
+      "city": "Barcelona",
+      "country": "Spain",
+      "venue": "Gran Via Venue",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/iot-solutions-world-congress/"
+    },
+    {
+      "name": "PharmaTalk 2027",
+      "start_date": "2027-05-12",
+      "end_date": "2027-05-13",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "CBerlin",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-pharmatalk/"
+    },
+    {
+      "name": "ESMO Breast Cancer 2027",
+      "start_date": "2027-05-12",
+      "end_date": "2027-05-14",
+      "city": "Milan",
+      "country": "Italy",
+      "venue": "Allianz MiCo (Milano Convention Centre)",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-esmo-breast-cancer/"
+    },
+    {
       "name": "REHAB 2027",
       "start_date": "2027-05-13",
       "end_date": "2027-05-15",
@@ -1744,6 +1636,42 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-vitafoods-europe/"
     },
     {
+      "name": "Cloud & AI Infrastructure 2027",
+      "start_date": "2027-05-19",
+      "end_date": "2027-05-20",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "industry": [
+        "IT"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-cloud-ai-infrastructure/"
+    },
+    {
+      "name": "ESOC 2027",
+      "start_date": "2027-05-19",
+      "end_date": "2027-05-21",
+      "city": "Vienna",
+      "country": "Austria",
+      "venue": "Messe Wien Exhibition & Congress Center",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-european-stroke-conference-esoc/"
+    },
+    {
+      "name": "Big Data and AI World 2027",
+      "start_date": "2027-05-19",
+      "end_date": "2027-05-20",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-big-data-ai-world-frankfurt/"
+    },
+    {
       "name": "SANTEXPO 2027",
       "start_date": "2027-05-25",
       "end_date": "2027-05-27",
@@ -1754,6 +1682,18 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-santexpo/"
+    },
+    {
+      "name": "Cybersec Europe 2027",
+      "start_date": "2027-05-26",
+      "end_date": "2027-05-27",
+      "city": "Brussels",
+      "country": "Belgium",
+      "venue": "Brussels Expo",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-cybersec-europe/"
     },
     {
       "name": "SFCO 2027",
@@ -1804,6 +1744,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-aabc-europe/"
     },
     {
+      "name": "ANGA COM 2027",
+      "start_date": "2027-06-01",
+      "end_date": "2027-06-03",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "Koelnmesse",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-anga-com/"
+    },
+    {
       "name": "Autonomic Paris 2027",
       "start_date": "2027-06-01",
       "end_date": "2027-06-03",
@@ -1826,6 +1778,18 @@
         "Automotive"
       ],
       "website": "https://www.expoexhibitionstands.com/automotive-testing-expo-europe/"
+    },
+    {
+      "name": "Datacloud Global Congress 2027",
+      "start_date": "2027-06-02",
+      "end_date": "2027-06-04",
+      "city": "Cannes",
+      "country": "France",
+      "venue": "Palais des Festivals et des Congrès",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-datacloud-global-congress/"
     },
     {
       "name": "med.Logistica 2027",
@@ -1876,6 +1840,30 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-salimat-abanca/"
     },
     {
+      "name": "Euroanaesthesia 2027",
+      "start_date": "2027-06-05",
+      "end_date": "2027-06-07",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "venue": "Bella Center",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-rental-euroanaesthesia/"
+    },
+    {
+      "name": "London Tech Week 2027 London, UK",
+      "start_date": "2027-06-07",
+      "end_date": "2027-06-11",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Olympia London",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-london-tech-week/"
+    },
+    {
       "name": "BCS Annual Conference 2027",
       "start_date": "2027-06-07",
       "end_date": "2027-06-09",
@@ -1886,6 +1874,54 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-bcs-annual-conference/"
+    },
+    {
+      "name": "SERVIEW27",
+      "start_date": "2027-06-08",
+      "end_date": "2027-06-10",
+      "city": "Seeheim-Jugenheim",
+      "country": "Germany",
+      "venue": "Lufthansa Conference Center",
+      "industry": [
+        "IT"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-serview-summit/"
+    },
+    {
+      "name": "DES 2027",
+      "start_date": "2027-06-08",
+      "end_date": "2027-06-10",
+      "city": "Malaga",
+      "country": "Spain",
+      "venue": "Málaga FYCMA",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/digital-enterprise-show-des/"
+    },
+    {
+      "name": "Identity Week Europe 2027",
+      "start_date": "2027-06-08",
+      "end_date": "2027-06-09",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "RAI Exhibition Centre",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-identity-week-europe-amsterdam/"
+    },
+    {
+      "name": "Infosecurity Europe 2027",
+      "start_date": "2027-06-08",
+      "end_date": "2027-06-10",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Excel London",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-infosecurity-europe/"
     },
     {
       "name": "EULAR 2027",
@@ -1922,6 +1958,18 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-esh/"
+    },
+    {
+      "name": "ISC 2027",
+      "start_date": "2027-06-13",
+      "end_date": "2027-06-17",
+      "city": "Hamburg",
+      "country": "Germany",
+      "venue": "Congress Center Hamburg (CCH)",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-isc-high-performance/"
     },
     {
       "name": "Semana Verde de Galicia 2027",
@@ -1982,6 +2030,30 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-scve/"
+    },
+    {
+      "name": "VivaTech 2027",
+      "start_date": "2027-06-16",
+      "end_date": "2027-06-17",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Paris Expo Porte de Versailles",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-vivatech/"
+    },
+    {
+      "name": "TNW Conference",
+      "start_date": "2027-06-16",
+      "end_date": "2027-06-17",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "Westergasfabriek",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-tnw-conference-amsterdam/"
     },
     {
       "name": "World of Coffee",
@@ -2116,6 +2188,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-internationale-forstmesse/"
     },
     {
+      "name": "ESC Congress 2027",
+      "start_date": "2027-08-27",
+      "end_date": "2027-08-30",
+      "city": "Milan",
+      "country": "Italy",
+      "venue": "Fiera Milano (Rho) / Allianz MiCo",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-esc-congress/"
+    },
+    {
       "name": "Foire de Châlons 2027",
       "start_date": "2027-08-27",
       "end_date": "2027-09-05",
@@ -2188,6 +2272,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-potatoeurope/"
     },
     {
+      "name": "ERS Congress 2027",
+      "start_date": "2027-09-11",
+      "end_date": "2027-09-15",
+      "city": "Milan",
+      "country": "Italy",
+      "venue": "Allianz MiCo – Milano Convention Centre",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-ers-congress/"
+    },
+    {
       "name": "Festival of Biologics 2027",
       "start_date": "2027-09-13",
       "end_date": "2027-09-15",
@@ -2248,6 +2344,30 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-rehacare-international-dusseldorf/"
     },
     {
+      "name": "EURETINA 2027",
+      "start_date": "2027-09-16",
+      "end_date": "2027-09-19",
+      "city": "Madrid",
+      "country": "Spain",
+      "venue": "IFEMA Madrid",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-euretina/"
+    },
+    {
+      "name": "TECHSPO 2027",
+      "start_date": "2027-09-16",
+      "end_date": "2027-09-17",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "Johan Cruijff ArenA Stadium, Amsterdam",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-techspo-amsterdam/"
+    },
+    {
       "name": "ESMO Congress 2027",
       "start_date": "2027-09-17",
       "end_date": "2027-09-21",
@@ -2296,6 +2416,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-intrafood-kortrijk/"
     },
     {
+      "name": "EADV Congress 2027",
+      "start_date": "2027-09-22",
+      "end_date": "2027-09-25",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "RAI Amsterdam Convention Centre",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-eadv-congress/"
+    },
+    {
       "name": "SILMO 2027",
       "start_date": "2027-09-24",
       "end_date": "2027-09-27",
@@ -2308,6 +2440,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-silmo-paris-france/"
     },
     {
+      "name": "CIRSE 2027",
+      "start_date": "2027-09-25",
+      "end_date": "2027-09-29",
+      "city": "Milan",
+      "country": "Italy",
+      "venue": "Milan",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-cirse/"
+    },
+    {
       "name": "Natexpo 2027",
       "start_date": "2027-09-26",
       "end_date": "2027-09-28",
@@ -2318,6 +2462,18 @@
         "Food & Beverage"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-natexpo-lyon/"
+    },
+    {
+      "name": "Big Data & AI 2027",
+      "start_date": "2027-09-29",
+      "end_date": "2027-09-30",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Paris Expo Porte de Versailles",
+      "industry": [
+        "IT"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-big-data-ai-paris/"
     },
     {
       "name": "Reeduca 2027",
@@ -2368,6 +2524,18 @@
       "website": "https://www.expoexhibitionstands.com/conxemar/"
     },
     {
+      "name": "ECTRIMS 2027",
+      "start_date": "2027-10-05",
+      "end_date": "2027-10-08",
+      "city": "Vienna",
+      "country": "Austria",
+      "venue": "Austria Center Vienna",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-ectrims/"
+    },
+    {
       "name": "Bioprocessing Summit Europe 2027",
       "start_date": "2027-10-05",
       "end_date": "2027-10-07",
@@ -2378,6 +2546,42 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-bioprocessing-summit-europe/"
+    },
+    {
+      "name": "World Summit AI 2027 Amsterdam, The",
+      "start_date": "2027-10-06",
+      "end_date": "2027-10-07",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "Taets Art & Event Park",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-world-summit-ai-amsterdam/"
+    },
+    {
+      "name": "infotage FACHDENTAL 2027",
+      "start_date": "2027-10-08",
+      "end_date": "2027-10-09",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "venue": "Messe Stuttgart",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-infotage-fachdental/"
+    },
+    {
+      "name": "EANM’27 Hamburg",
+      "start_date": "2027-10-09",
+      "end_date": "2027-10-13",
+      "city": null,
+      "country": "Germany",
+      "venue": "Congress Center Hamburg",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-eanm/"
     },
     {
       "name": "BioTechX Europe 2027",
@@ -2414,6 +2618,30 @@
         "Automotive"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-emove360/"
+    },
+    {
+      "name": "INTERGEO 2027",
+      "start_date": "2027-10-12",
+      "end_date": "2027-10-14",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-intergeo/"
+    },
+    {
+      "name": "it-sa Expo&Congress 2027",
+      "start_date": "2027-10-12",
+      "end_date": "2027-10-14",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "venue": "Exhibition Centre Nuremberg",
+      "industry": [
+        "IT"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-it-sa/"
     },
     {
       "name": "European Commodities Exchange 2027",
@@ -2464,6 +2692,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-iba/"
     },
     {
+      "name": "Web Summit Lisbon 2027",
+      "start_date": "2027-11-01",
+      "end_date": "2027-11-04",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "venue": "MEO Arena and Lisbon Exhibition & Congress Centre, Lisbon",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-web-summit-lisbon/"
+    },
+    {
       "name": "IFTF Expo 2027",
       "start_date": "2027-11-03",
       "end_date": "2027-11-05",
@@ -2488,6 +2728,30 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-agroalpin/"
     },
     {
+      "name": "Data Centre World 2027",
+      "start_date": "2027-11-04",
+      "end_date": "2027-11-05",
+      "city": "Madrid",
+      "country": "Spain",
+      "venue": "IFEMA Madrid",
+      "industry": [
+        "IT"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-data-center-world-madrid/"
+    },
+    {
+      "name": "Madrid Tech Show 2027",
+      "start_date": "2027-11-04",
+      "end_date": "2027-11-05",
+      "city": "Madrid",
+      "country": "Spain",
+      "venue": "IFEMA MADRID",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-madrid-tech-show/"
+    },
+    {
       "name": "EICMA Milan 2027",
       "start_date": "2027-11-09",
       "end_date": "2027-11-14",
@@ -2510,6 +2774,30 @@
         "Food & Beverage"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-braubeviale-nuremberg/"
+    },
+    {
+      "name": "Cloud Expo Europe 2027",
+      "start_date": "2027-11-09",
+      "end_date": "2027-11-10",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Paris Porte de Versailles",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-cloud-expo-europe-paris/"
+    },
+    {
+      "name": "CPHI Worldwide 2027",
+      "start_date": "2027-11-09",
+      "end_date": "2027-11-11",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-cphi-worldwide/"
     },
     {
       "name": "PMW Expo 2027",
@@ -2572,6 +2860,30 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-medica-dusseldorf/"
     },
     {
+      "name": "Ilmac 2027",
+      "start_date": "2027-11-22",
+      "end_date": "2027-11-23",
+      "city": "Basel",
+      "country": "Switzerland",
+      "venue": "Messe Basel",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-ilmac-switzerland/"
+    },
+    {
+      "name": "PMRExpo 2027",
+      "start_date": "2027-11-23",
+      "end_date": "2027-11-25",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "Koelnmesse",
+      "industry": [
+        "IT"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-pmr-expo-cologne/"
+    },
+    {
       "name": "Food & Life 2027",
       "start_date": "2027-11-24",
       "end_date": "2027-11-28",
@@ -2582,6 +2894,18 @@
         "F&B"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-food-life/"
+    },
+    {
+      "name": "Intranet Reloaded 2027",
+      "start_date": "2027-11-28",
+      "end_date": "2027-11-29",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Maritim proArte Hotel Berlin",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-intranet-reloaded-berlin/"
     },
     {
       "name": "World Drug Safety Congress Europe 2027",
@@ -2642,6 +2966,18 @@
         "Spirits & Wine"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-bottle-market/"
+    },
+    {
+      "name": "Black Hat Europe 2027 London, UK",
+      "start_date": "2027-12-07",
+      "end_date": "2027-12-10",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "ExCel London",
+      "industry": [
+        "Information Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-black-hat-europe/"
     },
     {
       "name": "Agribex 2027",

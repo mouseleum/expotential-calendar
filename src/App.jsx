@@ -230,6 +230,7 @@ function App() {
               exhibitorJobs={exhibitorJobs.jobs}
               exhibitorJobsAvailable={exhibitorJobs.available}
               onRequestExhibitors={exhibitorJobs.request}
+              onDownloadExhibitors={exhibitorJobs.download}
             />
           )}
         </main>

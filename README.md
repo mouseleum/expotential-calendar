@@ -24,7 +24,8 @@ sets edge caching for `/shows.json`. The table has a calendar-view toggle,
 and every view is shareable — filters serialize into the URL (`?f=…`), with a
 "Copy link" button in the stats bar. Filtered shows export as CSV or as
 all-day `.ics` calendar events. A "what's new" panel in the header shows what
-each data refresh added, changed, or dropped. Team-shared state (manual shows, industry
+each data refresh added, which shows moved dates, and which disappeared before
+taking place (shows that are simply over are counted, not listed). Team-shared state (manual shows, industry
 overrides, filter presets, show flags) lives in Vercel KV. If the `WRITE_TOKEN`
 env var is set on Vercel, mutating API calls require it (`x-write-token`
 header); the UI prompts for it once and remembers it in localStorage.
@@ -83,6 +84,9 @@ That is a local worker that uses Claude and a Playwright browser to collect a sh
 - It remembers the latest job per show in KV hash `exhibitor-jobs`.
 - The cell polls until the job finishes: `…` queued → `⟳` running → `✓ N` / `! N` (partial) / `✕` (failed). The tooltip shows the CSV path or the error.
 - Needs `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` on Vercel, plus exporepoapi migration `0010_extraction_jobs_agent.sql`. Without them the column stays hidden.
+- Queueing a run and downloading a CSV both need the team write token, and are refused if `WRITE_TOKEN` isn't set on Vercel: a run spends Claude credits and sends a browser to the URL you give it.
+- The URL must be an ordinary public website (a domain name, default port). IP addresses and local or internal hostnames are rejected, so the worker can't be pointed at its own machine or network.
+- At most 10 runs can be queued or running at once.
 
 ## Supabase copy (calendar_shows) and the MCP server
 
