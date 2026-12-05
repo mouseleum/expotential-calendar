@@ -5,7 +5,7 @@
 //   npm run link:events   (needs .env)
 //
 // - Exact one-to-one match (same normalised name with the year stripped, same
-//   year): event_id is set automatically. The weekly calendar-import Edge
+//   year): event_id is set automatically. The daily calendar-import Edge
 //   Function does this step too.
 // - Near match (trigram similarity ≥ 0.6, same year), or an exact match that
 //   isn't one-to-one: not set; written to scripts/out/event-link-review.csv.

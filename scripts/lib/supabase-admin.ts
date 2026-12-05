@@ -1,6 +1,6 @@
 // Service-role Supabase client for running the sync scripts from a local
 // machine. The key comes from a local .env (gitignored). Never ship it to
-// Vercel, GitHub or the browser. The weekly sync doesn't need this: it runs
+// Vercel, GitHub or the browser. The daily sync doesn't need this: it runs
 // inside Supabase (supabase/functions/calendar-import).
 import 'dotenv/config';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';

@@ -99,14 +99,19 @@ read-only `expo-calendar-mcp` server (see exporepoapi's README).
 `src/types/show.ts` is the zod schema for `data/shows.json`. The site
 (`src/App.jsx`) and the import script both use it, so field names can't drift.
 
-**The weekly sync runs inside Supabase. No key is needed anywhere.** Every
-Monday at 07:00 UTC, two hours after this repo's refresh, pg_cron calls the
-`calendar-import` Edge Function (`supabase/functions/calendar-import`). It
+**The sync runs inside Supabase. No key is needed anywhere.** Every day at
+20:00 UTC, pg_cron calls the `calendar-import` Edge Function
+(`supabase/functions/calendar-import`). It runs daily, not at a fixed time
+after the Monday refresh, because GitHub starts that scheduled workflow hours
+late (between 09:49 and 16:22 UTC from September to November 2026); an evening
+run picks up Monday's refresh the same day, and any refresh triggered by hand.
+The import only upserts, so repeating it on unchanged data is harmless. It
 fetches `data/shows.json` from `main`, upserts `calendar_shows`, records a
 `calendar_scrape_runs` row and links exact matches to exhibitor-list `events`.
 It uses the service key from its own environment. It only accepts calls that
 carry the `calendar_import_token` stored in Supabase Vault, which never leaves
-the database. Schedule and helpers: exporepoapi `db/migrations/0013_calendar_import_schedule.sql`.
+the database. Helpers: exporepoapi `db/migrations/0013_calendar_import_schedule.sql`;
+the daily schedule: `0016_calendar_import_daily.sql`.
 
 Run or check it from the Supabase SQL editor:
 
@@ -168,7 +173,7 @@ Informa, RX) and `listing_only` otherwise; `frequency` and `organiser` come from
 when a show and an `events` row have the same normalised name (year stripped)
 and the same year, one-to-one. Near matches (trigram similarity ≥ 0.6) go to
 `scripts/out/event-link-review.csv`: put `y` in `confirm` and run
-`npm run link:apply`. The weekly Supabase import re-runs the exact matching, so
+`npm run link:apply`. The daily Supabase import re-runs the exact matching, so
 new lists get linked as they arrive.
 
 **Keep-alive.** `.github/workflows/supabase-keep-alive.yml` calls the MCP

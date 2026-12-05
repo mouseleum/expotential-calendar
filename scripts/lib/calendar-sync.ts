@@ -1,7 +1,7 @@
 // The calendar → Supabase sync, shared by the Node scripts
 // (scripts/import-calendar-json.ts, scripts/link-events.ts) and the
 // calendar-import Edge Function (supabase/functions/calendar-import), which
-// runs it weekly inside Supabase. No file system, no env: callers pass a
+// runs it daily inside Supabase. No file system, no env: callers pass a
 // service-role client and the parsed shows.json.
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { z } from 'zod';

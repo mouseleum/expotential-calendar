@@ -1,8 +1,8 @@
-// calendar-import — weekly sync of the Expotential calendar into
+// calendar-import — daily sync of the Expotential calendar into
 // calendar_shows, run inside Supabase so no service key ever leaves it.
 //
-// Called by pg_cron every Monday (exporepoapi migration 0013) after the
-// GitHub refresh has committed a new data/shows.json. It:
+// Called by pg_cron every day at 20:00 UTC (exporepoapi migrations 0013 and
+// 0016), so it picks up the Monday GitHub refresh whenever that lands. It:
 //   1. fetches data/shows.json from this repo's main branch (fixed URL),
 //   2. validates and maps it with the same code as scripts/import-calendar-json.ts,
 //   3. upserts calendar_shows and records a calendar_scrape_runs row,

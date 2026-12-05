@@ -1,6 +1,6 @@
 #!/usr/bin/env -S npx tsx
 // Upserts data/shows.json into exporepoapi's calendar_shows table from this
-// machine. The weekly sync normally runs inside Supabase instead (Edge
+// machine. The daily sync normally runs inside Supabase instead (Edge
 // Function calendar-import, scheduled by pg_cron), with no key to manage;
 // this script is for dry runs and one-off runs with a local key.
 //

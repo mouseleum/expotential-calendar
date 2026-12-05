@@ -47,7 +47,7 @@ jobs:
             echo "ANTHROPIC_API_KEY secret not set — skipping classification"
           fi
       # No Supabase step here: Supabase pulls the committed data/shows.json
-      # itself every Monday 07:00 UTC (supabase/functions/calendar-import,
+      # itself every day at 20:00 UTC (supabase/functions/calendar-import,
       # scheduled by pg_cron), so this workflow needs no Supabase key.
       - name: Commit refreshed data
         run: |
