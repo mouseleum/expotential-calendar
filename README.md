@@ -96,8 +96,10 @@ exporepoapi `db/migrations/0012_calendar_shows.sql`). The website still reads
 `/shows.json`; Supabase is the shared copy other tools query, starting with the
 read-only `expo-calendar-mcp` server (see exporepoapi's README).
 
-`src/types/show.ts` is the zod schema for `data/shows.json`. The site
-(`src/App.jsx`) and the import script both use it, so field names can't drift.
+`src/types/show.ts` is the zod schema for `data/shows.json`. The import
+validates every row against it and logs or stops on a mismatch, so a renamed
+field in the pipeline can't drift in silently. The site itself doesn't load
+the schema (it would add zod to every visitor's download).
 
 **The sync runs inside Supabase. No key is needed anywhere.** Every day at
 20:00 UTC, pg_cron calls the `calendar-import` Edge Function

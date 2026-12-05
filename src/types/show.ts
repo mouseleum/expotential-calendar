@@ -1,10 +1,14 @@
 // The shape of data/shows.json (served as /shows.json), written by
-// scripts/merge.js and read by the site (src/App.jsx) and by
-// scripts/import-calendar-json.ts. Both import this schema, so a field rename
-// in the pipeline shows up as a validation failure instead of silent drift.
+// scripts/merge.js. The Supabase import (scripts/lib/calendar-sync.ts, run by
+// the calendar-import Edge Function and scripts/import-calendar-json.ts)
+// validates every row against it, so a field rename in the pipeline shows up
+// as a failed or logged import instead of silent drift.
+//
+// The site does not import this file: validating 8,000 rows in the browser
+// only produced a console warning, and cost every visitor the zod bundle.
 //
 // Schemas are non-strict on purpose: an extra field added by the pipeline must
-// not break the live site. The import script reports unknown fields.
+// not break the import. The import reports unknown fields.
 import { z } from 'zod';
 
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'expected YYYY-MM-DD');
