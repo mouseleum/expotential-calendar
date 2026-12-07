@@ -1,6 +1,6 @@
 {
   "venue_id": "expostands",
-  "scraped_at": "2026-12-05T15:19:01.891Z",
+  "scraped_at": "2026-12-07T16:36:15.647Z",
   "source_url": "https://www.expoexhibitionstands.com/trade-show-calendar/",
   "events": [
     {
@@ -38,6 +38,18 @@
         "Tourism and Leisure Fair"
       ],
       "website": "https://www.expoexhibitionstands.com/booth-builder-vakantiebeurs/"
+    },
+    {
+      "name": "Nordstil 2027",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-11",
+      "city": "Hamburg",
+      "country": "Germany",
+      "venue": "Hamburg Messe und Congress",
+      "industry": [
+        "Retail"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-nordstil/"
     },
     {
       "name": "Horecava 2027",
@@ -86,6 +98,18 @@
         "Textiles"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-heimtextil-frankfurt/"
+    },
+    {
+      "name": "Senioren Expo 2027",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-17",
+      "city": "Veldhoven",
+      "country": "Netherlands",
+      "venue": "NH Conference Centre Koningshof",
+      "industry": [
+        "Healthcare"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-senioren-expo/"
     },
     {
       "name": "SIVAL 2027",
@@ -184,6 +208,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-maison-objet-paris/"
     },
     {
+      "name": "HausBau + EnergieSparen",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-17",
+      "city": "Tulln",
+      "country": "Austria",
+      "venue": "Exhibition Centre Tulln",
+      "industry": [
+        "House Building & Energy Saving"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-hausbau-energiesparen-tulln/"
+    },
+    {
       "name": "Agrarmesse Alpen-Adria 2027",
       "start_date": "2027-01-15",
       "end_date": "2027-01-17",
@@ -194,6 +230,18 @@
         "Agriculture"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-agrarmesse-alpen-adria/"
+    },
+    {
+      "name": "Salon des Vacances 2027",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-17",
+      "city": "Mons",
+      "country": "Belgium",
+      "venue": "Lotto Mons Expo",
+      "industry": [
+        "Travel & Tourism"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-salon-des-vacances/"
     },
     {
       "name": "Grüne Woche 2027",
@@ -378,7 +426,7 @@
     {
       "name": "Baumag Lucerne 2027",
       "start_date": "2027-01-21",
-      "end_date": "2027-01-24",
+      "end_date": "2027-01-23",
       "city": "Lucerne",
       "country": "Switzerland",
       "venue": "Messe Luzern",
@@ -410,6 +458,18 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/anim-berlin/"
+    },
+    {
+      "name": "VELOFOLLIES 2027",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-24",
+      "city": "Kortrijk",
+      "country": "Belgium",
+      "venue": "Kortrijk Xpo",
+      "industry": [
+        "Sports"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-velofollies/"
     },
     {
       "name": "hanseBAU + Bremer Altbautage 2027",
@@ -446,6 +506,18 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/symposium-intensivmedizin-intensivpflege/"
+    },
+    {
+      "name": "MODEFABRIEK 2027",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-25",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "EXPO Greater Amsterdam",
+      "industry": [
+        "Fashion"
+      ],
+      "website": "https://www.expoexhibitionstands.com/booth-builder-modefabriek/"
     },
     {
       "name": "ICT&health World Conference 2027",
@@ -520,6 +592,18 @@
       "website": "https://www.expoexhibitionstands.com/booth-builder-caravana/"
     },
     {
+      "name": "FESPO 2027",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-31",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "venue": "Messe Zurich",
+      "industry": [
+        "Travel & Tourism"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-fespo/"
+    },
+    {
       "name": "IMCAS World Congress 2027",
       "start_date": "2027-01-28",
       "end_date": "2027-01-30",
@@ -530,6 +614,30 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-imcas-world-congress/"
+    },
+    {
+      "name": "Ferienmesse Bern 2027",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-31",
+      "city": "Bern",
+      "country": "Switzerland",
+      "venue": "BERNEXPO",
+      "industry": [
+        "Travel & Tourism"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-builders-ferienmesse-bern/"
+    },
+    {
+      "name": "World Money Fair 2027",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-30",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Estrel Congress Center",
+      "industry": [
+        "Finance & Investment"
+      ],
+      "website": "https://www.expoexhibitionstands.com/world-money-fair/"
     },
     {
       "name": "Ambiente 2027",
@@ -566,6 +674,18 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-medizin/"
+    },
+    {
+      "name": "Bouwplan 2027",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-31",
+      "city": "Assen",
+      "country": "Netherlands",
+      "venue": "De Bonte Wever Assen",
+      "industry": [
+        "Construction"
+      ],
+      "website": "https://www.expoexhibitionstands.com/booth-builder-bouwplan/"
     },
     {
       "name": "MOTORRADWELT BODENSEE 2027",
@@ -652,6 +772,30 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-bouwbeurs/"
     },
     {
+      "name": "ISE 2027",
+      "start_date": "2027-02-02",
+      "end_date": "2027-02-05",
+      "city": "Barcelona",
+      "country": "Spain",
+      "venue": "Fira Barcelona Gran Via",
+      "industry": [
+        "Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-integrated-systems-europe-ise/"
+    },
+    {
+      "name": "JAGD & HUND Messe Dortmund",
+      "start_date": "2027-02-02",
+      "end_date": "2027-02-07",
+      "city": null,
+      "country": "Germany",
+      "venue": "Messe Dortmund",
+      "industry": [
+        "Hunting"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-jagd-hund/"
+    },
+    {
       "name": "Retromobile 2027",
       "start_date": "2027-02-03",
       "end_date": "2027-02-07",
@@ -724,6 +868,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-mido-eye-wear-show/"
     },
     {
+      "name": "Nord Gastro & Hotel 2027",
+      "start_date": "2027-02-08",
+      "end_date": "2027-02-09",
+      "city": "Husum",
+      "country": "Germany",
+      "venue": "Messe Husum & Congress GmbH",
+      "industry": [
+        "Hospitality"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-nord-gastro-hotel/"
+    },
+    {
       "name": "ManuSec Europe 2027",
       "start_date": "2027-02-09",
       "end_date": "2027-02-10",
@@ -784,6 +940,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-batibouw/"
     },
     {
+      "name": "ILM 2027",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-15",
+      "city": "Offenbach",
+      "country": "Germany",
+      "venue": "Messe Offenbach",
+      "industry": [
+        "Fashion"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-ilm/"
+    },
+    {
       "name": "Horeca Professional Expo 2027",
       "start_date": "2027-02-15",
       "end_date": "2027-02-17",
@@ -808,6 +976,42 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-wine-paris/"
     },
     {
+      "name": "EuroCIS 2027",
+      "start_date": "2027-02-16",
+      "end_date": "2027-02-18",
+      "city": "Dusseldorf",
+      "country": "Germany",
+      "venue": "Messe Dusseldorf",
+      "industry": [
+        "Retail Technology"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-eurocis/"
+    },
+    {
+      "name": "Inolope Expo 2027",
+      "start_date": "2027-02-16",
+      "end_date": "2027-02-17",
+      "city": "Dortmund",
+      "country": "Germany",
+      "venue": "Messe Dortmund",
+      "industry": [
+        "Construction"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-inolope-expo/"
+    },
+    {
+      "name": "elektrotechnik 2027",
+      "start_date": "2027-02-16",
+      "end_date": "2027-02-18",
+      "city": "Dortmund",
+      "country": "Germany",
+      "venue": "Messe Dortmund",
+      "industry": [
+        "Engineering"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-elektrotechnik/"
+    },
+    {
       "name": "BIOFACH 2027",
       "start_date": "2027-02-16",
       "end_date": "2027-02-19",
@@ -818,6 +1022,30 @@
         "Food & Beverages"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-biofach/"
+    },
+    {
+      "name": "E-world energy & water 2027",
+      "start_date": "2027-02-16",
+      "end_date": "2027-02-18",
+      "city": "Essen",
+      "country": "Germany",
+      "venue": "Messe Essen",
+      "industry": [
+        "Energy"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-e-world-energy-water-essen/"
+    },
+    {
+      "name": "E-Commerce Berlin Expo 2027",
+      "start_date": "2027-02-17",
+      "end_date": "2027-02-18",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Messe Berlin",
+      "industry": [
+        "Retail"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-e-commerce-berlin-expo/"
     },
     {
       "name": "MOTORbeurs Utrecht 2027",
@@ -844,6 +1072,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-second-home-expo/"
     },
     {
+      "name": "Pumps & Valves 2027",
+      "start_date": "2027-02-23",
+      "end_date": "2027-02-25",
+      "city": "Barakaldo",
+      "country": "Spain",
+      "venue": "Bilbao Exhibition Centre",
+      "industry": [
+        "Industrial Pumps & Valves"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-pumps-valves-barakaldo/"
+    },
+    {
       "name": "ADDIT3D 2027",
       "start_date": "2027-02-23",
       "end_date": "2027-02-25",
@@ -854,6 +1094,18 @@
         "Aviation"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-addit3d-barakaldo/"
+    },
+    {
+      "name": "didacta 2026",
+      "start_date": "2027-02-23",
+      "end_date": "2027-02-27",
+      "city": "Hannover",
+      "country": "Germany",
+      "venue": "Hannover Exhibition Center",
+      "industry": [
+        "Education & Training"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-didacta/"
     },
     {
       "name": "CCW Europe 2027",
@@ -962,6 +1214,18 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-european-congress-of-radiology/"
+    },
+    {
+      "name": "IWA OutdoorClassics 2027",
+      "start_date": "2027-03-04",
+      "end_date": "2027-03-07",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "venue": "Messe Nuremberg",
+      "industry": [
+        "Hunting"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-iwa-outdoorclassics/"
     },
     {
       "name": "BDIA Dental Showcase 2027",
@@ -1108,6 +1372,18 @@
       "website": "https://www.expoexhibitionstands.com/european-lung-cancer-congress-elcc/"
     },
     {
+      "name": "FINANZ 2027",
+      "start_date": "2027-03-17",
+      "end_date": "2027-03-18",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "venue": "Kongresshaus Zurich",
+      "industry": [
+        "Finance"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-finanz/"
+    },
+    {
       "name": "EADO Congress 2027",
       "start_date": "2027-03-17",
       "end_date": "2027-03-19",
@@ -1130,6 +1406,18 @@
         "Healthcare"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stand-rental-laborama/"
+    },
+    {
+      "name": "Expozoo Paris Animal Show 2027",
+      "start_date": "2027-03-19",
+      "end_date": "2027-03-21",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Paris Porte de Versailles",
+      "industry": [
+        "Pet"
+      ],
+      "website": "https://www.expoexhibitionstands.com/exhibition-stands-expozoo-paris-animal-show/"
     },
     {
       "name": "Infarma 2027",
