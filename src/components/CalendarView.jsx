@@ -25,7 +25,7 @@ function barBorderColor(show) {
 
 // `initialMonth` is 'YYYY-MM' (or ''); onWeekSelect(year, week) jumps to the
 // table view filtered to that ISO week.
-export function CalendarView({ shows, flags, initialMonth, onWeekSelect }) {
+export function CalendarView({ shows, flags, initialMonth, onWeekSelect, onOpen }) {
   const [{ year, month }, setMonth] = useState(() =>
     ym((initialMonth && `${initialMonth}-01`) || new Date().toISOString().slice(0, 10)));
 
@@ -94,8 +94,11 @@ export function CalendarView({ shows, flags, initialMonth, onWeekSelect }) {
                     borderLeft: `3px solid ${barBorderColor(show)}`,
                   }}
                   title={`${show.name}\n${formatDateRange(show.start_date, show.end_date)}${show.venue ? `\n${show.venue}` : ''}${show.city ? `\n${show.city}, ${show.country}` : ''}`}
-                  onClick={() => { if (show.website) window.open(show.website, '_blank', 'noopener,noreferrer'); }}
-                  data-clickable={!!show.website}
+                  onClick={() => {
+                    if (onOpen) onOpen(show.id);
+                    else if (show.website) window.open(show.website, '_blank', 'noopener,noreferrer');
+                  }}
+                  data-clickable={!!onOpen || !!show.website}
                 >
                   {flag && <span className="calendar__bar-flag" data-state={flag}>{FLAG_GLYPH[flag]} </span>}
                   {show.name}

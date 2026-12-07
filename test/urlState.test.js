@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { filtersToParam, filtersFromParam } from '../src/utils/urlState.js';
+import { filtersToParam, filtersFromParam, idsToParam, idsFromParam } from '../src/utils/urlState.js';
 
 const DEFAULTS = {
   countries: new Set(['Germany']),
@@ -51,4 +51,25 @@ describe('urlState', () => {
     expect(f.query).toBe('42');
     expect(f.countries).toBeInstanceOf(Set);
   });
+
+  it('round-trips a shortlist of show ids', () => {
+    const ids = ['medica-dusseldorf-2027-11', 'vitalis-gothenburg-2027-05'];
+    const param = idsToParam(ids);
+    expect(param).toBe('medica-dusseldorf-2027-11~vitalis-gothenburg-2027-05');
+    expect(encodeURIComponent(param)).toBe(param);
+    expect(idsFromParam(param)).toEqual(ids);
+  });
+
+  it('drops duplicates and anything that is not a slug', () => {
+    expect(idsFromParam('a-1~a-1~<script>~UPPER~b-2~')).toEqual(['a-1', 'b-2']);
+    expect(idsFromParam('')).toEqual([]);
+    expect(idsFromParam(null)).toEqual([]);
+    expect(idsToParam(['ok-1', 'not ok', 'ok-1'])).toBe('ok-1');
+  });
+
+  it('caps a shared list at 200 ids', () => {
+    const many = Array.from({ length: 300 }, (_, i) => `show-${i}`);
+    expect(idsFromParam(many.join('~'))).toHaveLength(200);
+  });
 });
+

@@ -3,7 +3,7 @@ import { isInMonth } from '../utils/dateUtils';
 import { showsToCSV, downloadCSV, downloadFile } from '../utils/csvExport';
 import { showsToICS } from '../utils/icsExport';
 
-export function StatsBar({ filtered, total, refreshedAt, view, setView }) {
+export function StatsBar({ filtered, total, refreshedAt, view, setView, canCopyLink = true }) {
   const stats = useMemo(() => {
     const now = new Date();
     const thisYear = now.getUTCFullYear();
@@ -66,17 +66,21 @@ export function StatsBar({ filtered, total, refreshedAt, view, setView }) {
         <span className="stats-bar__value" style={{ fontSize: 13 }}>{refreshedText}</span>
       </div>
       <div className="stats-bar__actions">
-        <button
-          onClick={() => setView('table')}
-          style={view === 'table' ? { color: 'var(--accent)', borderColor: 'var(--accent-dim)' } : undefined}
-        >Table</button>
-        <button
-          onClick={() => setView('calendar')}
-          style={view === 'calendar' ? { color: 'var(--accent)', borderColor: 'var(--accent-dim)' } : undefined}
-        >Calendar</button>
-        <button onClick={handleCopyLink} title="Copy a shareable link to this view">Copy link</button>
-        <button onClick={handleExportICS} disabled={filtered.length === 0} title="All-day calendar events for the filtered shows">Export .ics</button>
-        <button onClick={handleExport} disabled={filtered.length === 0}>Export CSV</button>
+        <div className="view-tabs" role="tablist" aria-label="View">
+          {[['table', 'List'], ['weeks', 'Weeks'], ['calendar', 'Month']].map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              role="tab"
+              aria-selected={view === id}
+              className={view === id ? 'view-tabs__tab view-tabs__tab--on' : 'view-tabs__tab'}
+              onClick={() => setView(id)}
+            >{label}</button>
+          ))}
+        </div>
+        {canCopyLink && <button className="desktop-only" onClick={handleCopyLink} title="Copy a link to this filtered view">Copy link</button>}
+        <button className="desktop-only" onClick={handleExportICS} disabled={filtered.length === 0} title="All-day calendar events for the filtered shows">Export .ics</button>
+        <button className="desktop-only" onClick={handleExport} disabled={filtered.length === 0}>Export CSV</button>
       </div>
     </div>
   );

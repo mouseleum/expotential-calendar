@@ -8,11 +8,11 @@ function escape(value) {
 export function showsToCSV(shows) {
   const headers = [
     'name', 'start_date', 'end_date', 'city', 'country', 'country_code',
-    'venue', 'attendees', 'exhibitors', 'website', 'source',
+    'venue', 'industry', 'attendees', 'exhibitors', 'website', 'source', 'source_url',
   ];
   const lines = [headers.join(',')];
   for (const s of shows) {
-    lines.push(headers.map((h) => escape(s[h])).join(','));
+    lines.push(headers.map((h) => escape(Array.isArray(s[h]) ? s[h].join('; ') : s[h])).join(','));
   }
   return lines.join('\n');
 }
