@@ -1,17 +1,20 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import './App.css';
 import { StatsBar } from './components/StatsBar';
-import { FilterSidebar } from './components/FilterSidebar';
+import { FilterBar } from './components/FilterBar';
 import { ShowTable } from './components/ShowTable';
+import { ShowDetail } from './components/ShowDetail';
+import { WeeksView } from './components/WeeksView';
 import { AddShowForm } from './components/AddShowForm';
 import { CalendarView } from './components/CalendarView';
 import { ChangelogPanel } from './components/ChangelogPanel';
-import { filtersToParam, filtersFromParam } from './utils/urlState';
+import { filtersToParam, filtersFromParam, idsToParam, idsFromParam } from './utils/urlState';
 import { useFlagged } from './hooks/useFlagged';
 import { useExhibitorJobs } from './hooks/useExhibitorJobs';
 import { isInDateRange, isInISOWeek } from './utils/dateUtils';
 import { REGIONS } from './utils/regions';
 import { INDUSTRY_SEGMENTS } from './utils/industries';
+import { buildSearchText, queryTokens, matchesTokens } from './utils/search';
 
 const INDUSTRY_CANON = new Set(INDUSTRY_SEGMENTS);
 
@@ -36,16 +39,45 @@ const INITIAL_FILTERS = {
   majorCitiesOnly: false,
 };
 
-function App() {
-  // Filter + view state round-trips through the URL (?f=…&v=cal) so any view
-  // can be shared as a link; see src/utils/urlState.js.
-  const [filters, setFilters] = useState(() => {
-    const params = new URLSearchParams(window.location.search);
-    return filtersFromParam(params.get('f')) || INITIAL_FILTERS;
+const VIEW_PARAM = { calendar: 'cal', weeks: 'wk' };
+const PARAM_VIEW = { cal: 'calendar', wk: 'weeks' };
+// Flag states that count as "on the shortlist" ('skip' is a deliberate no).
+const SHORTLIST_STATES = new Set(['interested', 'attending']);
+
+function sortShows(list, sort) {
+  const out = [...list];
+  out.sort((a, b) => {
+    const k = sort.key;
+    let va, vb;
+    if (k === 'industry') {
+      // Sort by first canonical segment; empty sorts last
+      va = (Array.isArray(a.industry) ? a.industry : []).find((t) => INDUSTRY_CANON.has(t)) || '';
+      vb = (Array.isArray(b.industry) ? b.industry : []).find((t) => INDUSTRY_CANON.has(t)) || '';
+    } else {
+      va = a[k]; vb = b[k];
+    }
+    if (va == null || va === '') return vb == null || vb === '' ? 0 : 1;
+    if (vb == null || vb === '') return -1;
+    const cmp = typeof va === 'number' && typeof vb === 'number' ? va - vb : String(va).localeCompare(String(vb));
+    return sort.dir === 'asc' ? cmp : -cmp;
   });
-  const [view, setView] = useState(() =>
-    new URLSearchParams(window.location.search).get('v') === 'cal' ? 'calendar' : 'table');
+  return out;
+}
+
+function App() {
+  // Filter + view state round-trips through the URL (?f=…&v=cal&s=<show id>)
+  // so any view can be shared as a link; see src/utils/urlState.js. A link
+  // with ?ids=… opens a read-only shared shortlist.
+  const [initialParams] = useState(() => new URLSearchParams(window.location.search));
+  const [filters, setFilters] = useState(() => filtersFromParam(initialParams.get('f')) || INITIAL_FILTERS);
+  const [view, setView] = useState(() => PARAM_VIEW[initialParams.get('v')] || 'table');
+  const [sharedIds] = useState(() => idsFromParam(initialParams.get('ids')));
+  // 'all' = the filtered calendar, 'shortlist' = my flagged shows,
+  // 'shared' = the shows named in an ?ids= link.
+  const [scope, setScope] = useState(() => (sharedIds.length > 0 ? 'shared' : 'all'));
+  const [openId, setOpenId] = useState(() => initialParams.get('s') || null);
   const [sort, setSort] = useState({ key: 'start_date', dir: 'asc' });
+  const [copied, setCopied] = useState(false);
   const { flags, cycle } = useFlagged();
   const exhibitorJobs = useExhibitorJobs();
   // shows.json is served from /public/ at runtime instead of being bundled
@@ -77,14 +109,19 @@ function App() {
   useEffect(() => {
     const t = setTimeout(() => {
       const params = new URLSearchParams();
-      const f = filtersToParam(filters, INITIAL_FILTERS);
-      if (f) params.set('f', f);
-      if (view === 'calendar') params.set('v', 'cal');
+      if (scope === 'shared') {
+        params.set('ids', idsToParam(sharedIds));
+      } else {
+        const f = filtersToParam(filters, INITIAL_FILTERS);
+        if (f) params.set('f', f);
+      }
+      if (VIEW_PARAM[view]) params.set('v', VIEW_PARAM[view]);
+      if (openId) params.set('s', openId);
       const qs = params.toString();
       window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
     }, 300);
     return () => clearTimeout(t);
-  }, [filters, view]);
+  }, [filters, view, scope, sharedIds, openId]);
 
   const allShows = useMemo(() => {
     // Manual shows take priority on ID collisions; industry overrides replace
@@ -104,6 +141,14 @@ function App() {
     });
   }, [showsData, manualShows, industryOverrides]);
 
+  // Normalised "name city venue country" per show, built once per data load
+  // so searching is a plain substring check per row.
+  const searchIndex = useMemo(() => {
+    const m = new Map();
+    for (const s of allShows) m.set(s.id, buildSearchText(s));
+    return m;
+  }, [allShows]);
+
   function handleIndustryChange(showId, newIndustry) {
     setIndustryOverrides((prev) => {
       const next = { ...prev };
@@ -114,7 +159,7 @@ function App() {
   }
 
   const filtered = useMemo(() => {
-    const q = filters.query.trim().toLowerCase();
+    const tokens = queryTokens(filters.query);
     const minAtt = filters.minAttendees ? parseInt(filters.minAttendees, 10) : null;
     const out = allShows.filter((s) => {
       if (filters.countries.size > 0 && !filters.countries.has(s.country)) return false;
@@ -128,10 +173,10 @@ function App() {
         if (!filters.audiences.has(aud)) return false;
       }
       if (filters.sources.size > 0) {
-        const tokens = (s.source || '').split('+');
-        if (!tokens.some((t) => filters.sources.has(t))) return false;
+        const srcTokens = (s.source || '').split('+');
+        if (!srcTokens.some((t) => filters.sources.has(t))) return false;
       }
-      if (q && !s.name.toLowerCase().includes(q)) return false;
+      if (tokens.length > 0 && !matchesTokens(searchIndex.get(s.id) || '', tokens)) return false;
       if (minAtt != null && (s.attendees == null || s.attendees < minAtt)) return false;
       if (!isInDateRange(s.start_date, s.end_date, filters.dateFrom, filters.dateTo)) return false;
       if (filters.week && filters.weekYear) {
@@ -144,32 +189,38 @@ function App() {
       if (filters.majorCitiesOnly && !s.major_city) return false;
       return true;
     });
+    return sortShows(out, sort);
+  }, [allShows, searchIndex, filters, sort, flags]);
 
-    out.sort((a, b) => {
-      const k = sort.key;
-      let va, vb;
-      if (k === 'industry') {
-        // Sort by first canonical segment; empty sorts last
-        va = (Array.isArray(a.industry) ? a.industry : []).find((t) => INDUSTRY_CANON.has(t)) || '';
-        vb = (Array.isArray(b.industry) ? b.industry : []).find((t) => INDUSTRY_CANON.has(t)) || '';
-      } else {
-        va = a[k]; vb = b[k];
-      }
-      if (va == null || va === '') return vb == null || vb === '' ? 0 : 1;
-      if (vb == null || vb === '') return -1;
-      const cmp = typeof va === 'number' && typeof vb === 'number' ? va - vb : String(va).localeCompare(String(vb));
-      return sort.dir === 'asc' ? cmp : -cmp;
-    });
-    return out;
-  }, [allShows, filters, sort, flags]);
+  const shortlist = useMemo(
+    () => sortShows(allShows.filter((s) => SHORTLIST_STATES.has(flags[s.id]?.state)), sort),
+    [allShows, flags, sort],
+  );
+
+  const shared = useMemo(() => {
+    const wanted = new Set(sharedIds);
+    return sortShows(allShows.filter((s) => wanted.has(s.id)), sort);
+  }, [allShows, sharedIds, sort]);
+
+  const visible = scope === 'shortlist' ? shortlist : scope === 'shared' ? shared : filtered;
+  const openShow = useMemo(
+    () => (openId ? allShows.find((s) => s.id === openId) || null : null),
+    [allShows, openId],
+  );
+  const closeDetail = useCallback(() => setOpenId(null), []);
+  // Identity of "which list is on screen", for resetting the list's scroll.
+  const listKey = useMemo(() => ({}), [filters, sort, scope]); // eslint-disable-line react-hooks/exhaustive-deps
 
   function showWeekInTable(year, week) {
-    setFilters((prev) => ({ ...prev, week: String(week), weekYear: String(year), dateFrom: '', dateTo: '' }));
+    if (scope === 'all') {
+      setFilters((prev) => ({ ...prev, week: String(week), weekYear: String(year), dateFrom: '', dateTo: '' }));
+    }
     setView('table');
   }
 
   function findShowByName(name) {
     setFilters((prev) => ({ ...prev, query: name, dateFrom: '', dateTo: '', week: '', weekYear: '' }));
+    setScope('all');
     setView('table');
   }
 
@@ -180,6 +231,16 @@ function App() {
     });
   }
 
+  function copyShortlistLink() {
+    const url = `${window.location.origin}${window.location.pathname}?ids=${idsToParam(shortlist.map((s) => s.id))}`;
+    navigator.clipboard?.writeText(url).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    }).catch(() => window.prompt('Copy this link:', url));
+  }
+
+  const loaded = Boolean(showsData);
+
   return (
     <div className="app">
       <header className="app__header">
@@ -187,46 +248,115 @@ function App() {
           Expotential Calendar
           <span className="dim">— global trade show database</span>
         </div>
-        <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
-          <ChangelogPanel onShowClick={findShowByName} />
-          <button onClick={() => setFormOpen(true)} style={{ color: 'var(--accent)', borderColor: 'var(--accent-dim)' }}>+ Add show</button>
-          <div className="app__meta">
-            {allShows.length.toLocaleString()} shows
-            {manualShows.length > 0 && <span style={{ color: 'var(--accent)' }}> · {manualShows.length} manual</span>}
-          </div>
+        <div className="app__header-actions">
+          <span className="desktop-only"><ChangelogPanel onShowClick={findShowByName} /></span>
+          <button
+            type="button"
+            className={scope === 'shortlist' ? 'btn-accent btn-accent--on' : 'btn-accent'}
+            aria-pressed={scope === 'shortlist'}
+            onClick={() => setScope((s) => (s === 'shortlist' ? 'all' : 'shortlist'))}
+            title="Shows you marked interested or attending"
+          >★ Shortlist ({shortlist.length})</button>
+          <button type="button" className="app__add desktop-only" onClick={() => setFormOpen(true)}>+ Add show</button>
         </div>
       </header>
+
+      {scope === 'all' ? (
+        <FilterBar
+          allShows={allShows}
+          filters={filters}
+          setFilters={setFilters}
+          defaults={INITIAL_FILTERS}
+          flags={flags}
+          resultCount={filtered.length}
+        />
+      ) : (
+        <div className="scope-banner">
+          {scope === 'shortlist' ? (
+            <>
+              <strong>Shortlist</strong>
+              <span>
+                {shortlist.length === 0
+                  ? 'Nothing here yet. Press ☆ next to a show to add it.'
+                  : `${shortlist.length} ${shortlist.length === 1 ? 'show' : 'shows'} marked interested or attending. Filters do not apply here.`}
+              </span>
+              {shortlist.length > 0 && (
+                <button type="button" onClick={copyShortlistLink}>{copied ? 'Link copied' : 'Copy share link'}</button>
+              )}
+            </>
+          ) : (
+            <>
+              <strong>Shared list</strong>
+              <span>
+                {loaded
+                  ? `${shared.length} ${shared.length === 1 ? 'show' : 'shows'} from a shared link.`
+                  : 'Loading…'}
+                {loaded && shared.length < sharedIds.length
+                  && ` ${sharedIds.length - shared.length} no longer in the calendar.`}
+              </span>
+            </>
+          )}
+          <button type="button" onClick={() => setScope('all')}>Open the full calendar</button>
+        </div>
+      )}
+
       <div className="app__body">
-        <aside className="app__sidebar">
-          <FilterSidebar allShows={allShows} filters={filters} setFilters={setFilters} flags={flags} />
-        </aside>
         <main className="app__main">
           {loadError && <div className="empty" style={{ color: 'var(--red)' }}>Failed to load shows: {loadError}</div>}
-          {!loadError && !showsData && <div className="empty">Loading…</div>}
-          <StatsBar filtered={filtered} total={allShows.length} refreshedAt={showsData?.source_scraped_at} view={view} setView={setView} />
-          {view === 'calendar' ? (
-            <CalendarView
-              shows={filtered}
-              flags={flags}
-              initialMonth={filters.dateFrom ? filters.dateFrom.slice(0, 7) : ''}
-              onWeekSelect={showWeekInTable}
-            />
-          ) : (
+          {!loadError && !loaded && <div className="empty">Loading…</div>}
+          <StatsBar
+            filtered={visible}
+            total={allShows.length}
+            refreshedAt={showsData?.source_scraped_at}
+            view={view}
+            setView={setView}
+            canCopyLink={scope !== 'shortlist'}
+          />
+          {loaded && view === 'calendar' && (
+            <div className="scroll-pane">
+              <CalendarView
+                shows={visible}
+                flags={flags}
+                initialMonth={scope === 'all' && filters.dateFrom ? filters.dateFrom.slice(0, 7) : (visible[0]?.start_date || '').slice(0, 7)}
+                onWeekSelect={showWeekInTable}
+                onOpen={setOpenId}
+              />
+            </div>
+          )}
+          {loaded && view === 'weeks' && (
+            <div className="scroll-pane">
+              <WeeksView shows={visible} flags={flags} onOpen={setOpenId} onWeekSelect={showWeekInTable} />
+            </div>
+          )}
+          {loaded && view === 'table' && (
             <ShowTable
-              shows={filtered}
+              shows={visible}
               sort={sort}
               setSort={setSort}
               flags={flags}
               onFlag={cycle}
-              industryOverrides={industryOverrides}
-              onIndustryChange={handleIndustryChange}
-              exhibitorJobs={exhibitorJobs.jobs}
-              exhibitorJobsAvailable={exhibitorJobs.available}
-              onRequestExhibitors={exhibitorJobs.request}
-              onDownloadExhibitors={exhibitorJobs.download}
+              onOpen={setOpenId}
+              openId={openId}
+              resetKey={listKey}
             />
           )}
         </main>
+        {openShow && (
+          <ShowDetail
+            show={openShow}
+            pool={allShows}
+            flags={flags}
+            onFlag={cycle}
+            onOpen={setOpenId}
+            onClose={closeDetail}
+            industryOverrides={industryOverrides}
+            onIndustryChange={handleIndustryChange}
+            exhibitorJob={exhibitorJobs.jobs?.[openShow.id]}
+            exhibitorJobsAvailable={exhibitorJobs.available}
+            onRequestExhibitors={exhibitorJobs.request}
+            onDownloadExhibitors={exhibitorJobs.download}
+          />
+        )}
       </div>
       {formOpen && <AddShowForm onClose={() => setFormOpen(false)} onAdded={handleAdded} />}
     </div>

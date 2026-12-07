@@ -36,3 +36,19 @@ export function filtersFromParam(param) {
     return null;
   }
 }
+
+// Shared shortlist: show ids joined with '~' in a single `ids` param. Ids are
+// slugs (a-z, 0-9, '-'), so the value needs no escaping. Anything that isn't
+// slug-shaped is dropped, and the list is capped so a hand-made link can't
+// bloat the page.
+const MAX_SHARED_IDS = 200;
+const ID_RE = /^[a-z0-9][a-z0-9-]{0,200}$/;
+
+export function idsToParam(ids) {
+  return [...new Set(ids)].filter((id) => ID_RE.test(id)).slice(0, MAX_SHARED_IDS).join('~');
+}
+
+export function idsFromParam(param) {
+  if (!param || typeof param !== 'string') return [];
+  return [...new Set(param.split('~'))].filter((id) => ID_RE.test(id)).slice(0, MAX_SHARED_IDS);
+}
