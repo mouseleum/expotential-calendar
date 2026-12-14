@@ -1,6 +1,2011 @@
 {
   "refreshes": [
     {
+      "date": "2026-12-14",
+      "added": [
+        {
+          "id": "caucasus-building-and-reconstruction-expo-yerevan-2027-03",
+          "name": "Caucasus Building & Reconstruction Expo",
+          "city": "Yerevan",
+          "country": "Armenia",
+          "start_date": "2027-03-26",
+          "end_date": "2027-03-28"
+        },
+        {
+          "id": "pool-spa-life-expo-melbourne-2027-01",
+          "name": "Pool Spa Life Expo",
+          "city": "Melbourne",
+          "country": "Australia",
+          "start_date": "2027-01-29",
+          "end_date": "2027-01-31"
+        },
+        {
+          "id": "pool-spa-life-expo-perth-2027-02",
+          "name": "Pool Spa Life Expo",
+          "city": "Perth",
+          "country": "Australia",
+          "start_date": "2027-02-13",
+          "end_date": "2027-02-14"
+        },
+        {
+          "id": "pool-spa-life-expo-sydney-2027-02",
+          "name": "Pool Spa Life Expo",
+          "city": "Sydney",
+          "country": "Australia",
+          "start_date": "2027-02-27",
+          "end_date": "2027-02-28"
+        },
+        {
+          "id": "franchising-and-business-opportunities-expo-brisbane-brisbane-2027-03",
+          "name": "Franchising & Business Opportunities Expo-Brisbane",
+          "city": "Brisbane",
+          "country": "Australia",
+          "start_date": "2027-03-06",
+          "end_date": "2027-03-07"
+        },
+        {
+          "id": "pool-spa-life-expo-adelaide-2027-03",
+          "name": "Pool Spa Life Expo",
+          "city": "Adelaide",
+          "country": "Australia",
+          "start_date": "2027-03-20",
+          "end_date": "2027-03-21"
+        },
+        {
+          "id": "pizza-pasta-and-italian-food-show-melbourne-2027-05",
+          "name": "Pizza Pasta & Italian Food Show",
+          "city": "Melbourne",
+          "country": "Australia",
+          "start_date": "2027-05-02",
+          "end_date": "2027-05-04"
+        },
+        {
+          "id": "foodtech-sydney-sydney-2027-08",
+          "name": "FoodTech Sydney",
+          "city": "Sydney",
+          "country": "Australia",
+          "start_date": "2027-08-17",
+          "end_date": "2027-08-18"
+        },
+        {
+          "id": "agha-gift-home-expo-sydney-2027-08",
+          "name": "AGHA Gift + Home Expo",
+          "city": "Sydney",
+          "country": "Australia",
+          "start_date": "2027-08-18",
+          "end_date": "2027-08-20"
+        },
+        {
+          "id": "australian-small-animal-veterinarians-asav-annual-conference-cairns-2027-08",
+          "name": "Australian Small Animal Veterinarians - ASAV Annual Conference",
+          "city": "Cairns",
+          "country": "Australia",
+          "start_date": "2027-08-23",
+          "end_date": "2027-08-26"
+        },
+        {
+          "id": "wa-mining-conference-and-exhibition-perth-2027-08",
+          "name": "WA Mining Conference and Exhibition",
+          "city": "Perth",
+          "country": "Australia",
+          "start_date": "2027-08-25",
+          "end_date": "2027-08-26"
+        },
+        {
+          "id": "gartner-symposium-itxpo-brisbane-2027-09",
+          "name": "Gartner Symposium ITxpo",
+          "city": "Brisbane",
+          "country": "Australia",
+          "start_date": "2027-09-13",
+          "end_date": "2027-09-15"
+        },
+        {
+          "id": "novacancy-hotel-accomodation-industry-expo-sydney-2027-09",
+          "name": "NoVacancy Hotel + Accomodation Industry Expo",
+          "city": "Sydney",
+          "country": "Australia",
+          "start_date": "2027-09-15",
+          "end_date": "2027-09-16"
+        },
+        {
+          "id": "waste-expo-australia-melbourne-2027-09",
+          "name": "Waste Expo Australia",
+          "city": "Melbourne",
+          "country": "Australia",
+          "start_date": "2027-09-29",
+          "end_date": "2027-09-30"
+        },
+        {
+          "id": "issa-cleaning-and-hyiene-expo-sydney-2027-11",
+          "name": "ISSA Cleaning & Hyiene Expo",
+          "city": "Sydney",
+          "country": "Australia",
+          "start_date": "2027-11-22",
+          "end_date": "2027-11-23"
+        },
+        {
+          "id": "queensland-mining-and-engineering-exhibition-qme-mackay-2028-07",
+          "name": "Queensland Mining & Engineering Exhibition - QME",
+          "city": "Mackay",
+          "country": "Australia",
+          "start_date": "2028-07-18",
+          "end_date": "2028-07-20"
+        },
+        {
+          "id": "elektrofachhandelstage-linz-2027-09",
+          "name": "Elektrofachhandelstage",
+          "city": "Linz",
+          "country": "Austria",
+          "start_date": "2027-09-24",
+          "end_date": "2027-09-25"
+        },
+        {
+          "id": "alles-fur-den-gast-catering-restaurant-and-hotel-trade-salzburg-2027-11",
+          "name": "Alles fur den Gast: Catering, Restaurant & Hotel Trade",
+          "city": "Salzburg",
+          "country": "Austria",
+          "start_date": "2027-11-06",
+          "end_date": "2027-11-09"
+        },
+        {
+          "id": "securex-caspian-international-protection-security-and-rescue-exhibition-baku-2028-10",
+          "name": "SECUREX Caspian International Protection, Security & Rescue Exhibition",
+          "city": "Baku",
+          "country": "Azerbaijan",
+          "start_date": "2028-10-04",
+          "end_date": "2028-10-06"
+        },
+        {
+          "id": "adex-azerbaijan-international-defence-exhibition-baku-2028-10",
+          "name": "ADEX - Azerbaijan International Defence Exhibition",
+          "city": "Baku",
+          "country": "Azerbaijan",
+          "start_date": "2028-10-04",
+          "end_date": "2028-10-06"
+        },
+        {
+          "id": "cityscape-bahrain-bahrain-2027-11",
+          "name": "Cityscape Bahrain",
+          "city": "Bahrain",
+          "country": "Bahrain",
+          "start_date": "2027-11-23",
+          "end_date": "2027-11-27"
+        },
+        {
+          "id": "bangla-medexpo-dhaka-2027-09",
+          "name": "BANGLA MEDeXPO",
+          "city": "Dhaka",
+          "country": "Bangladesh",
+          "start_date": "2027-09-16",
+          "end_date": "2027-09-18"
+        },
+        {
+          "id": "batibouw-building-and-construction-brussels-2027-02",
+          "name": "Batibouw - Building & Construction",
+          "city": "Brussels",
+          "country": "Belgium",
+          "start_date": "2027-02-13",
+          "end_date": "2027-02-21"
+        },
+        {
+          "id": "empack-gent-2028-09",
+          "name": "EMPACK",
+          "city": "Ghent",
+          "country": "Belgium",
+          "start_date": "2028-09-19",
+          "end_date": "2028-09-20"
+        },
+        {
+          "id": "equipotel-hospitality-and-food-trade-fair-sao-paulo-2027-09",
+          "name": "Equipotel - Hospitality & Food Trade Fair",
+          "city": "São Paulo",
+          "country": "Brazil",
+          "start_date": "2027-09-14",
+          "end_date": "2027-09-17"
+        },
+        {
+          "id": "in-cosmetics-latin-america-sao-paulo-2027-09",
+          "name": "In-cosmetics Latin America",
+          "city": "São Paulo",
+          "country": "Brazil",
+          "start_date": "2027-09-22",
+          "end_date": "2027-09-23"
+        },
+        {
+          "id": "mercopar-subcontracting-and-industrial-innovation-caxias-do-sul-2027-10",
+          "name": "Mercopar - Subcontracting & Industrial Innovation",
+          "city": "Caxias do Sul",
+          "country": "Brazil",
+          "start_date": "2027-10-19",
+          "end_date": "2027-10-22"
+        },
+        {
+          "id": "brazil-windpower-sao-paulo-2027-10",
+          "name": "Brazil Windpower",
+          "city": "São Paulo",
+          "country": "Brazil",
+          "start_date": "2027-10-19",
+          "end_date": "2027-10-21"
+        },
+        {
+          "id": "seafood-show-latin-america-sao-paulo-2027-10",
+          "name": "Seafood Show Latin America",
+          "city": "São Paulo",
+          "country": "Brazil",
+          "start_date": "2027-10-19",
+          "end_date": "2027-10-21"
+        },
+        {
+          "id": "fesqua-international-door-and-window-fair-sao-paulo-2028-09",
+          "name": "FESQUA - International Door & Window Fair",
+          "city": "São Paulo",
+          "country": "Brazil",
+          "start_date": "2028-09-12",
+          "end_date": "2028-09-15"
+        },
+        {
+          "id": "expolux-sao-paulo-2028-09",
+          "name": "Expolux",
+          "city": "São Paulo",
+          "country": "Brazil",
+          "start_date": "2028-09-19",
+          "end_date": "2028-09-22"
+        },
+        {
+          "id": "shire-international-exhibition-for-hotel-restaurant-and-catering-equipment-sofia-2027-02",
+          "name": "SHIRE - International exhibition for hotel, restaurant and catering equipment",
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "start_date": "2027-02-16",
+          "end_date": "2027-02-19"
+        },
+        {
+          "id": "holiday-and-spa-international-tourism-fair-sofia-2027-02",
+          "name": "Holiday & Spa - International Tourism Fair",
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "start_date": "2027-02-18",
+          "end_date": "2027-02-20"
+        },
+        {
+          "id": "foodtech-plovdiv-2027-02",
+          "name": "FoodTech",
+          "city": "Plovdiv",
+          "country": "Bulgaria",
+          "start_date": "2027-02-23",
+          "end_date": "2027-02-27"
+        },
+        {
+          "id": "vinaria-wine-growing-and-producing-plovdiv-2027-02",
+          "name": "VINARIA - Wine Growing & Producing",
+          "city": "Plovdiv",
+          "country": "Bulgaria",
+          "start_date": "2027-02-23",
+          "end_date": "2027-02-27"
+        },
+        {
+          "id": "cambuild-phnom-penh-2027-09",
+          "name": "CamBuild",
+          "city": "Phnom Penh",
+          "country": "Cambodia",
+          "start_date": "2027-09-15",
+          "end_date": "2027-09-17"
+        },
+        {
+          "id": "site-global-conference-vancouver-bc-2027-03",
+          "name": "SITE Global Conference",
+          "city": "Vancouver, BC",
+          "country": "Canada",
+          "start_date": "2027-03-01",
+          "end_date": "2027-03-04"
+        },
+        {
+          "id": "consensus-hong-kong-by-coindesk-hong-kong-2027-02",
+          "name": "Consensus Hong Kong by CoinDesk",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-02-01",
+          "end_date": "2027-02-03"
+        },
+        {
+          "id": "digital-signage-shenzhen-2027-02",
+          "name": "Digital Signage",
+          "city": "Shenzhen",
+          "country": "China",
+          "start_date": "2027-02-21",
+          "end_date": "2027-02-23"
+        },
+        {
+          "id": "china-international-auto-products-expo-ciaace-beijing-2027-03",
+          "name": "China International Auto Products Expo - CIAACE",
+          "city": "Beijing",
+          "country": "China",
+          "start_date": "2027-03-03",
+          "end_date": "2027-03-05"
+        },
+        {
+          "id": "shanghai-international-franchise-exhibition-sfe-show-shanghai-2027-03",
+          "name": "Shanghai International Franchise Exhibition - SFE Show",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-03-30",
+          "end_date": "2027-04-02"
+        },
+        {
+          "id": "china-international-occupational-safety-and-health-exhibition-ciosh-shanghai-2027-04",
+          "name": "China International Occupational Safety & Health Exhibition - CIOSH",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-04-14",
+          "end_date": "2027-04-16"
+        },
+        {
+          "id": "asia-vrandar-fair-and-summit-guangzhou-2027-05",
+          "name": "Asia VR&AR Fair & Summit",
+          "city": "Guangzhou",
+          "country": "China",
+          "start_date": "2027-05-10",
+          "end_date": "2027-05-12"
+        },
+        {
+          "id": "asia-ink-expo-aie-guangzhou-2027-05",
+          "name": "Asia Ink Expo - AIE",
+          "city": "Guangzhou",
+          "country": "China",
+          "start_date": "2027-05-26",
+          "end_date": "2027-05-28"
+        },
+        {
+          "id": "hotelex-chengdu-chengdu-2027-06",
+          "name": "Hotelex Chengdu",
+          "city": "Chengdu",
+          "country": "China",
+          "start_date": "2027-06-24",
+          "end_date": "2027-06-26"
+        },
+        {
+          "id": "tianjin-international-silver-economy-expo-tise-tianjin-2027-06",
+          "name": "Tianjin International Silver Economy Expo - TISE",
+          "city": "Tianjin",
+          "country": "China",
+          "start_date": "2027-06-30",
+          "end_date": "2027-07-02"
+        },
+        {
+          "id": "china-diecasting-china-nonferrous-shanghai-2027-07",
+          "name": "China Diecasting - China Nonferrous",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-07-14",
+          "end_date": "2027-07-16"
+        },
+        {
+          "id": "hong-kong-international-wine-and-spirits-fair-hong-kong-2027-08",
+          "name": "Hong Kong International Wine & Spirits Fair",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-08-12",
+          "end_date": "2027-08-14"
+        },
+        {
+          "id": "world-battery-and-energy-industry-expo-wbe-guangzhou-2027-08",
+          "name": "World Battery & Energy Industry Expo (WBE)",
+          "city": "Guangzhou",
+          "country": "China",
+          "start_date": "2027-08-13",
+          "end_date": "2027-08-15"
+        },
+        {
+          "id": "solar-pv-world-expo-guangzhou-2027-08",
+          "name": "Solar PV World Expo",
+          "city": "Guangzhou",
+          "country": "China",
+          "start_date": "2027-08-13",
+          "end_date": "2027-08-15"
+        },
+        {
+          "id": "sps-smart-production-solutions-shenzhen-2027-09",
+          "name": "SPS - Smart Production Solutions",
+          "city": "Shenzhen",
+          "country": "China",
+          "start_date": "2027-09-01",
+          "end_date": "2027-09-03"
+        },
+        {
+          "id": "fbaf-international-food-beverage-asia-fair-macao-2027-09",
+          "name": "FBAF - International Food Beverage Asia Fair",
+          "city": "Macao",
+          "country": "China",
+          "start_date": "2027-09-03",
+          "end_date": "2027-09-05"
+        },
+        {
+          "id": "horeca-hotel-restaurant-catering-macao-2027-09",
+          "name": "HORECA - Hotel Restaurant Catering",
+          "city": "Macao",
+          "country": "China",
+          "start_date": "2027-09-03",
+          "end_date": "2027-09-05"
+        },
+        {
+          "id": "propack-asia-international-food-processing-and-packaging-machinery-exhibition-macao-2027-09",
+          "name": "PROPACK ASIA International Food Processing and Packaging Machinery Exhibition",
+          "city": "Macao",
+          "country": "China",
+          "start_date": "2027-09-03",
+          "end_date": "2027-09-05"
+        },
+        {
+          "id": "aps-asia-international-property-show-macao-2027-09",
+          "name": "APS - Asia International Property Show",
+          "city": "Macao",
+          "country": "China",
+          "start_date": "2027-09-03",
+          "end_date": "2027-09-05"
+        },
+        {
+          "id": "aplf-asia-private-label-fair-macao-2027-09",
+          "name": "APLF - Asia Private Label Fair",
+          "city": "Macao",
+          "country": "China",
+          "start_date": "2027-09-03",
+          "end_date": "2027-09-05"
+        },
+        {
+          "id": "build-asia-internation-construction-exhibition-macau-macao-2027-09",
+          "name": "Build Asia Internation Construction Exhibition(Macau)",
+          "city": "Macao",
+          "country": "China",
+          "start_date": "2027-09-03",
+          "end_date": "2027-09-05"
+        },
+        {
+          "id": "hvac-asia-asia-international-heating-water-supply-ventilation-air-conditioning-refrigeration-sanitary-and-home-comfort-system-expo-macao-2027-09",
+          "name": "HVAC Asia - Asia International Heating, Water supply, Ventilation, Air Conditioning, Refrigeration, Sanitary & Home Comfort System Expo",
+          "city": "Macao",
+          "country": "China",
+          "start_date": "2027-09-03",
+          "end_date": "2027-09-05"
+        },
+        {
+          "id": "smart-city-asia-expo-macao-macao-2027-09",
+          "name": "Smart City Asia Expo Macao",
+          "city": "Macao",
+          "country": "China",
+          "start_date": "2027-09-03",
+          "end_date": "2027-09-05"
+        },
+        {
+          "id": "texcare-asia-china-laundry-expo-txca-and-cle-shanghai-2027-09",
+          "name": "Texcare Asia / China Laundry Expo - TXCA & CLE",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-09-03",
+          "end_date": "2027-09-05"
+        },
+        {
+          "id": "china-international-optoelectronic-expo-cioe-shenzhen-2027-09",
+          "name": "China International OPTOELECTRONIC Expo - CIOE",
+          "city": "Shenzhen",
+          "country": "China",
+          "start_date": "2027-09-08",
+          "end_date": "2027-09-10"
+        },
+        {
+          "id": "elexcon-and-elenex-shenzhen-2027-09",
+          "name": "ELEXCON & ELENEX",
+          "city": "Shenzhen",
+          "country": "China",
+          "start_date": "2027-09-08",
+          "end_date": "2027-09-10"
+        },
+        {
+          "id": "china-fishex-the-china-international-guangzhou-fisheries-and-seafood-expo-guangzhou-2027-09",
+          "name": "China FISHEX - The China International (Guangzhou) Fisheries & Seafood Expo",
+          "city": "Guangzhou",
+          "country": "China",
+          "start_date": "2027-09-10",
+          "end_date": "2027-09-12"
+        },
+        {
+          "id": "jewellery-and-gem-world-jgw-hong-kong-hong-kong-2027-09",
+          "name": "Jewellery & Gem WORLD - JGW Hong Kong",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-09-14",
+          "end_date": "2027-09-20"
+        },
+        {
+          "id": "seasons-autumn-fashion-jewellery-and-accessories-fair-hong-kong-2027-09",
+          "name": "SEASONS Autumn - Fashion Jewellery & Accessories Fair",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-09-16",
+          "end_date": "2027-09-20"
+        },
+        {
+          "id": "world-mail-and-express-asia-wmx-hong-kong-2027-09",
+          "name": "World Mail & Express Asia - WMX",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-09-20",
+          "end_date": "2027-09-22"
+        },
+        {
+          "id": "mwcs-metalworking-and-cnc-machine-tool-show-shanghai-2027-09",
+          "name": "MWCS - Metalworking & CNC Machine Tool Show",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-09-20",
+          "end_date": "2027-09-24"
+        },
+        {
+          "id": "industrial-automation-show-ias-shanghai-2027-09",
+          "name": "Industrial Automation Show - IAS",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-09-20",
+          "end_date": "2027-09-24"
+        },
+        {
+          "id": "led-china-shanghai-2027-09",
+          "name": "LED China",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-09-22",
+          "end_date": "2027-09-24"
+        },
+        {
+          "id": "ase-china-adhesives-and-sealants-expo-shanghai-2027-09",
+          "name": "ASE China - Adhesives & Sealants Expo",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-09-22",
+          "end_date": "2027-09-24"
+        },
+        {
+          "id": "international-chemical-industry-fair-icif-china-shanghai-2027-09",
+          "name": "International Chemical Industry Fair - ICIF China",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-09-22",
+          "end_date": "2027-09-24"
+        },
+        {
+          "id": "digital-signage-shanghai-2027-09",
+          "name": "Digital Signage",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-09-22",
+          "end_date": "2027-09-24"
+        },
+        {
+          "id": "kunming-international-flower-expo-of-china-and-ifex-kunming-international-flowers-and-plants-expo-kunming-2027-09",
+          "name": "Kunming International Flower Expo of China and IFEX Kunming International Flowers & Plants Expo",
+          "city": "Kunming",
+          "country": "China",
+          "start_date": "2027-09-24",
+          "end_date": "2027-09-26"
+        },
+        {
+          "id": "china-international-hardware-show-cihs-shanghai-2027-10",
+          "name": "China International Hardware Show - CIHS",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-10-09",
+          "end_date": "2027-10-11"
+        },
+        {
+          "id": "hong-kong-electronics-fair-autumn-hong-kong-2027-10",
+          "name": "Hong Kong Electronics Fair - Autumn",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-10-13",
+          "end_date": "2027-10-16"
+        },
+        {
+          "id": "connexion-shenzhen-shenzhen-2027-10",
+          "name": "Connexion Shenzhen",
+          "city": "Shenzhen",
+          "country": "China",
+          "start_date": "2027-10-13",
+          "end_date": "2027-10-15"
+        },
+        {
+          "id": "music-china-shanghai-2027-10",
+          "name": "Music China",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-10-14",
+          "end_date": "2027-10-17"
+        },
+        {
+          "id": "china-shenzhen-international-gifts-and-home-products-fair-shenzhen-2027-10",
+          "name": "China (Shenzhen) International Gifts and Home Products Fair",
+          "city": "Shenzhen",
+          "country": "China",
+          "start_date": "2027-10-20",
+          "end_date": "2027-10-23"
+        },
+        {
+          "id": "chengdu-china-beauty-expo-ccbe-autumn-chengdu-2027-10",
+          "name": "Chengdu China Beauty Expo - CCBE Autumn",
+          "city": "Chengdu",
+          "country": "China",
+          "start_date": "2027-10-21",
+          "end_date": "2027-10-23"
+        },
+        {
+          "id": "china-guzhen-international-lighting-fair-gilf-guzhen-2027-10",
+          "name": "China (Guzhen) International Lighting Fair (GILF)",
+          "city": "Guzhen",
+          "country": "China",
+          "start_date": "2027-10-22",
+          "end_date": "2027-10-25"
+        },
+        {
+          "id": "china-international-air-conditioning-heating-ventilation-refrigeration-and-cold-chain-expo-racc-hangzhou-2027-10",
+          "name": "China International Air-Conditioning, Heating, Ventilation, Refrigeration & Cold Chain Expo - RACC",
+          "city": "Hangzhou",
+          "country": "China",
+          "start_date": "2027-10-22",
+          "end_date": "2027-10-24"
+        },
+        {
+          "id": "hong-kong-international-lighting-fair-hong-kong-2027-10",
+          "name": "Hong Kong International Lighting Fair",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-10-27",
+          "end_date": "2027-10-30"
+        },
+        {
+          "id": "hong-kong-international-outdoor-and-tech-light-expo-hong-kong-2027-10",
+          "name": "Hong Kong International Outdoor and Tech Light Expo",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-10-27",
+          "end_date": "2027-10-30"
+        },
+        {
+          "id": "ptc-asia-power-transmission-and-control-shanghai-2027-10",
+          "name": "PTC Asia - Power, Transmission & Control",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-10-27",
+          "end_date": "2027-10-30"
+        },
+        {
+          "id": "hong-kong-international-optical-fair-hong-kong-2027-11",
+          "name": "Hong Kong International Optical Fair",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-11-03",
+          "end_date": "2027-11-05"
+        },
+        {
+          "id": "analytica-china-shanghai-2027-11",
+          "name": "Analytica China",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-11-03",
+          "end_date": "2027-11-05"
+        },
+        {
+          "id": "prowine-shanghai-shanghai-2027-11",
+          "name": "ProWine Shanghai",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-11-10",
+          "end_date": "2027-11-12"
+        },
+        {
+          "id": "pce-international-personal-care-expo-shanghai-2027-11",
+          "name": "PCE International Personal Care Expo",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-11-10",
+          "end_date": "2027-11-12"
+        },
+        {
+          "id": "fhc-food-and-hospitality-china-shanghai-2027-11",
+          "name": "FHC - Food & Hospitality China",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-11-10",
+          "end_date": "2027-11-12"
+        },
+        {
+          "id": "salon-du-chocolat-shanghai-2027-11",
+          "name": "SALON DU CHOCOLAT",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-11-10",
+          "end_date": "2027-11-12"
+        },
+        {
+          "id": "cosmoprof-asia-and-cosmopack-asia-hong-kong-2027-11",
+          "name": "Cosmoprof Asia & Cosmopack Asia",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-11-16",
+          "end_date": "2027-11-19"
+        },
+        {
+          "id": "sfchina-the-finishing-industry-exhibition-shanghai-2027-11",
+          "name": "SFCHINA - The Finishing Industry Exhibition",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-11-17",
+          "end_date": "2027-11-19"
+        },
+        {
+          "id": "interpack-china-shanghai-2027-11",
+          "name": "Interpack China",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-11-17",
+          "end_date": "2027-11-19"
+        },
+        {
+          "id": "auto-tech-china-china-guangzhou-automotive-technology-expo-guangzhou-2027-11",
+          "name": "AUTO TECH China - China Guangzhou Automotive Technology Expo",
+          "city": "Guangzhou",
+          "country": "China",
+          "start_date": "2027-11-19",
+          "end_date": "2027-11-22"
+        },
+        {
+          "id": "crre-circular-resources-and-recycling-expo-suzhou-2027-11",
+          "name": "CRRE - Circular Resources and Recycling Expo",
+          "city": "Suzhou",
+          "country": "China",
+          "start_date": "2027-11-24",
+          "end_date": "2027-11-26"
+        },
+        {
+          "id": "china-international-silver-industry-exhibition-guangzhou-2027-11",
+          "name": "China International Silver Industry Exhibition",
+          "city": "Guangzhou",
+          "country": "China",
+          "start_date": "2027-11-25",
+          "end_date": "2027-11-27"
+        },
+        {
+          "id": "international-electronics-circuit-exhibition-shenzhen-hkpca-show-shenzhen-2027-12",
+          "name": "International Electronics Circuit Exhibition (Shenzhen) - HKPCA Show",
+          "city": "Shenzhen",
+          "country": "China",
+          "start_date": "2027-12-01",
+          "end_date": "2027-12-03"
+        },
+        {
+          "id": "china-data-center-expo-shanghai-2027-12",
+          "name": "China Data Center Expo",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2027-12-08",
+          "end_date": "2027-12-10"
+        },
+        {
+          "id": "bauma-china-shanghai-2028-11",
+          "name": "bauma China",
+          "city": "Shanghai",
+          "country": "China",
+          "start_date": "2028-11-27",
+          "end_date": "2028-12-01"
+        },
+        {
+          "id": "cleantech-show-americas-medellin-2027-10",
+          "name": "CleanTech Show Americas",
+          "city": "Medellin",
+          "country": "Colombia",
+          "start_date": "2027-10-13",
+          "end_date": "2027-10-14"
+        },
+        {
+          "id": "west-africa-plastprintpack-abidjan-2027-09",
+          "name": "West Africa PLASTPRINTPACK",
+          "city": "Abidjan",
+          "country": "Cote divoire",
+          "start_date": "2027-09-21",
+          "end_date": "2027-09-23"
+        },
+        {
+          "id": "for-beauty-prague-2027-04",
+          "name": "FOR BEAUTY",
+          "city": "Prague",
+          "country": "Czech Republic",
+          "start_date": "2027-04-16",
+          "end_date": "2027-04-17"
+        },
+        {
+          "id": "msv-international-engineering-fair-brno-2027-09",
+          "name": "MSV - International Engineering Fair",
+          "city": "Brno",
+          "country": "Czech Republic",
+          "start_date": "2027-09-14",
+          "end_date": "2027-09-17"
+        },
+        {
+          "id": "for-arch-international-construction-trade-fair-prague-2027-09",
+          "name": "FOR ARCH International Construction Trade Fair",
+          "city": "Prague",
+          "country": "Czech Republic",
+          "start_date": "2027-09-15",
+          "end_date": "2027-09-18"
+        },
+        {
+          "id": "building-green-cph-copenhagen-2027-11",
+          "name": "Building Green CPH",
+          "city": "Copenhagen",
+          "country": "Denmark",
+          "start_date": "2027-11-03",
+          "end_date": "2027-11-04"
+        },
+        {
+          "id": "tissue-me-cairo-2027-09",
+          "name": "TISSUE-ME",
+          "city": "Cairo",
+          "country": "Egypt",
+          "start_date": "2027-09-11",
+          "end_date": "2027-09-13"
+        },
+        {
+          "id": "print-2-pack-p2p-cairo-2027-09",
+          "name": "Print 2 Pack - P2P",
+          "city": "Cairo",
+          "country": "Egypt",
+          "start_date": "2027-09-11",
+          "end_date": "2027-09-13"
+        },
+        {
+          "id": "paper-me-cairo-2027-09",
+          "name": "Paper-ME",
+          "city": "Cairo",
+          "country": "Egypt",
+          "start_date": "2027-09-11",
+          "end_date": "2027-09-13"
+        },
+        {
+          "id": "sahara-international-agricultural-exhibition-cairo-2027-09",
+          "name": "SAHARA International Agricultural Exhibition",
+          "city": "Cairo",
+          "country": "Egypt",
+          "start_date": "2027-09-19",
+          "end_date": "2027-09-21"
+        },
+        {
+          "id": "autotech-egypt-cairo-2027-10",
+          "name": "Autotech Egypt",
+          "city": "Cairo",
+          "country": "Egypt",
+          "start_date": "2027-10-08",
+          "end_date": "2027-10-10"
+        },
+        {
+          "id": "egypt-energy-and-firex-cairo-2027-11",
+          "name": "Egypt Energy & Firex",
+          "city": "Cairo",
+          "country": "Egypt",
+          "start_date": "2027-11-15",
+          "end_date": "2027-11-17"
+        },
+        {
+          "id": "cairo-woodshow-international-wood-and-wood-machinery-show-cairo-2027-11",
+          "name": "Cairo WoodShow - International Wood & Wood Machinery Show",
+          "city": "Cairo",
+          "country": "Egypt",
+          "start_date": "2027-11-25",
+          "end_date": "2027-11-28"
+        },
+        {
+          "id": "tampere-wedding-exhibition-tampere-2027-02",
+          "name": "Tampere Wedding Exhibition",
+          "city": "Tampere",
+          "country": "Finland",
+          "start_date": "2027-02-06",
+          "end_date": "2027-02-07"
+        },
+        {
+          "id": "finnmateria-mining-and-related-industries-jyvaskyla-2028-11",
+          "name": "FinnMateria - Mining & Related Industries",
+          "city": "Jyväskylä",
+          "country": "Finland",
+          "start_date": "2028-11-01",
+          "end_date": "2028-11-02"
+        },
+        {
+          "id": "yachting-festival-cannes-cannes-2027-09",
+          "name": "Yachting Festival Cannes",
+          "city": "Cannes",
+          "country": "France",
+          "start_date": "2027-09-07",
+          "end_date": "2027-09-12"
+        },
+        {
+          "id": "big-data-and-ai-paris-paris-2027-09",
+          "name": "Big Data & AI Paris",
+          "city": "Paris",
+          "country": "France",
+          "start_date": "2027-09-29",
+          "end_date": "2027-09-30"
+        },
+        {
+          "id": "iftm-top-resa-international-french-travel-market-paris-2027-10",
+          "name": "IFTM - Top Resa - International French Travel Market",
+          "city": "Paris",
+          "country": "France",
+          "start_date": "2027-10-05",
+          "end_date": "2027-10-07"
+        },
+        {
+          "id": "mipjunior-cannes-2027-10",
+          "name": "MIPJunior",
+          "city": "Cannes",
+          "country": "France",
+          "start_date": "2027-10-16",
+          "end_date": "2027-10-17"
+        },
+        {
+          "id": "the-salon-du-chocolat-paris-paris-2027-10",
+          "name": "The Salon du Chocolat Paris",
+          "city": "Paris",
+          "country": "France",
+          "start_date": "2027-10-28",
+          "end_date": "2027-11-01"
+        },
+        {
+          "id": "heavent-paris-trade-fair-for-event-exhibition-and-meeting-professionals-paris-2027-11",
+          "name": "Heavent Paris - Trade Fair for Event, Exhibition & Meeting Professionals",
+          "city": "Paris",
+          "country": "France",
+          "start_date": "2027-11-02",
+          "end_date": "2027-11-04"
+        },
+        {
+          "id": "interclima-the-energy-efficiency-show-for-buildings-paris-2028-10",
+          "name": "interclima - The Energy Efficiency Show for Buildings",
+          "city": "Paris",
+          "country": "France",
+          "start_date": "2028-10-02",
+          "end_date": "2028-10-05"
+        },
+        {
+          "id": "batimat-international-building-exhibition-paris-2028-10",
+          "name": "BATIMAT - International Building Exhibition",
+          "city": "Paris",
+          "country": "France",
+          "start_date": "2028-10-02",
+          "end_date": "2028-10-05"
+        },
+        {
+          "id": "ideobain-bathroom-exhibition-paris-2028-10",
+          "name": "IDEOBAIN - Bathroom Exhibition",
+          "city": "Paris",
+          "country": "France",
+          "start_date": "2028-10-02",
+          "end_date": "2028-10-05"
+        },
+        {
+          "id": "golf-and-wellnessreisen-stuttgart-2027-01",
+          "name": "Golf & WellnessReisen",
+          "city": "Stuttgart",
+          "country": "Germany",
+          "start_date": "2027-01-21",
+          "end_date": "2027-01-24"
+        },
+        {
+          "id": "performance-days-functional-fabric-fair-munich-2027-03",
+          "name": "PERFORMANCE DAYS Functional Fabric Fair",
+          "city": "Munich",
+          "country": "Germany",
+          "start_date": "2027-03-17",
+          "end_date": "2027-03-18"
+        },
+        {
+          "id": "kreativ-herbst-do-it-yourself-creative-stuttgart-2027-04",
+          "name": "KREATIV Herbst (Do-It-Yourself Creative)",
+          "city": "Stuttgart",
+          "country": "Germany",
+          "start_date": "2027-04-15",
+          "end_date": "2027-04-18"
+        },
+        {
+          "id": "kind-jugend-baby-to-teenager-fair-cologne-2027-09",
+          "name": "Kind + Jugend (Baby to Teenager Fair)",
+          "city": "Cologne",
+          "country": "Germany",
+          "start_date": "2027-09-07",
+          "end_date": "2027-09-09"
+        },
+        {
+          "id": "galabau-urban-green-and-open-spaces-nuremberg-2027-09",
+          "name": "GaLaBau - Urban Green & Open Spaces",
+          "city": "Nuremberg",
+          "country": "Germany",
+          "start_date": "2027-09-12",
+          "end_date": "2027-09-15"
+        },
+        {
+          "id": "zukunft-personal-human-resources-management-cologne-2027-09",
+          "name": "ZUKUNFT Personal - Human Resources Management",
+          "city": "Cologne",
+          "country": "Germany",
+          "start_date": "2027-09-14",
+          "end_date": "2027-09-16"
+        },
+        {
+          "id": "intertabac-and-intersupply-tobacco-goods-dortmund-2027-09",
+          "name": "InterTabac & InterSupply - Tobacco Goods",
+          "city": "Dortmund",
+          "country": "Germany",
+          "start_date": "2027-09-14",
+          "end_date": "2027-09-16"
+        },
+        {
+          "id": "lubricant-expo-dusseldorf-2027-09",
+          "name": "Lubricant Expo",
+          "city": "Düsseldorf",
+          "country": "Germany",
+          "start_date": "2027-09-14",
+          "end_date": "2027-09-16"
+        },
+        {
+          "id": "independent-hotel-show-munich-2027-09",
+          "name": "Independent Hotel Show",
+          "city": "Munich",
+          "country": "Germany",
+          "start_date": "2027-09-15",
+          "end_date": "2027-09-16"
+        },
+        {
+          "id": "frankfurter-buchmesse-frankfurt-book-fair-frankfurt-2027-10",
+          "name": "Frankfurter Buchmesse - Frankfurt Book Fair",
+          "city": "Frankfurt",
+          "country": "Germany",
+          "start_date": "2027-10-06",
+          "end_date": "2027-10-10"
+        },
+        {
+          "id": "sudback-bakery-and-confectionary-trades-stuttgart-2027-10",
+          "name": "Sudback - Bakery & Confectionary Trades",
+          "city": "Stuttgart",
+          "country": "Germany",
+          "start_date": "2027-10-07",
+          "end_date": "2027-10-10"
+        },
+        {
+          "id": "orgatec-modern-office-and-facility-cologne-2027-10",
+          "name": "ORGATEC - Modern Office & Facility",
+          "city": "Cologne",
+          "country": "Germany",
+          "start_date": "2027-10-10",
+          "end_date": "2027-10-13"
+        },
+        {
+          "id": "intergeo-goedesy-geo-information-and-land-management-frankfurt-2027-10",
+          "name": "Intergeo - Goedesy, Geo Information & Land Management",
+          "city": "Frankfurt",
+          "country": "Germany",
+          "start_date": "2027-10-12",
+          "end_date": "2027-10-14"
+        },
+        {
+          "id": "all-about-automation-dusseldorf-2027-10",
+          "name": "All About Automation",
+          "city": "Düsseldorf",
+          "country": "Germany",
+          "start_date": "2027-10-13",
+          "end_date": "2027-10-14"
+        },
+        {
+          "id": "the-munich-show-mineralientage-munchen-munich-2027-10",
+          "name": "The Munich Show - Mineralientage Munchen",
+          "city": "Munich",
+          "country": "Germany",
+          "start_date": "2027-10-14",
+          "end_date": "2027-10-17"
+        },
+        {
+          "id": "spiel-essen-international-spieltage-game-forum-essen-2027-10",
+          "name": "Spiel Essen - International Spieltage - Game Forum",
+          "city": "Essen",
+          "country": "Germany",
+          "start_date": "2027-10-21",
+          "end_date": "2027-10-24"
+        },
+        {
+          "id": "orthopaedic-shoe-technology-exhibition-cologne-2027-10",
+          "name": "Orthopaedic Shoe Technology Exhibition",
+          "city": "Cologne",
+          "country": "Germany",
+          "start_date": "2027-10-22",
+          "end_date": "2027-10-23"
+        },
+        {
+          "id": "iena-nurnberg-ideas-inventions-products-nuremberg-2027-11",
+          "name": "iENA Nurnberg Ideas-Inventions-Products",
+          "city": "Nuremberg",
+          "country": "Germany",
+          "start_date": "2027-11-05",
+          "end_date": "2027-11-07"
+        },
+        {
+          "id": "fmb-mechanical-engineering-exhibition-bad-salzuflen-2027-11",
+          "name": "FMB - Mechanical Engineering Exhibition",
+          "city": "Bad Salzuflen",
+          "country": "Germany",
+          "start_date": "2027-11-10",
+          "end_date": "2027-11-11"
+        },
+        {
+          "id": "touristik-and-caravaning-leipzig-leipzig-2027-11",
+          "name": "Touristik & Caravaning Leipzig",
+          "city": "Leipzig",
+          "country": "Germany",
+          "start_date": "2027-11-17",
+          "end_date": "2027-11-21"
+        },
+        {
+          "id": "familie-and-heim-family-and-home-stuttgart-2027-11",
+          "name": "Familie & Heim (Family & Home)",
+          "city": "Stuttgart",
+          "country": "Germany",
+          "start_date": "2027-11-18",
+          "end_date": "2027-11-21"
+        },
+        {
+          "id": "spielemesse-game-fair-stuttgart-2027-11",
+          "name": "Spielemesse - Game Fair",
+          "city": "Stuttgart",
+          "country": "Germany",
+          "start_date": "2027-11-18",
+          "end_date": "2027-11-21"
+        },
+        {
+          "id": "brawo-the-wind-orchestra-expo-stuttgart-2027-11",
+          "name": "BRAWO - The Wind Orchestra Expo",
+          "city": "Stuttgart",
+          "country": "Germany",
+          "start_date": "2027-11-19",
+          "end_date": "2027-11-21"
+        },
+        {
+          "id": "boat-and-fun-berlin-2027-11",
+          "name": "Boat & Fun",
+          "city": "Berlin",
+          "country": "Germany",
+          "start_date": "2027-11-25",
+          "end_date": "2027-11-28"
+        },
+        {
+          "id": "space-tech-expo-europe-frankfurt-2027-11",
+          "name": "Space Tech Expo Europe",
+          "city": "Frankfurt",
+          "country": "Germany",
+          "start_date": "2027-11-30",
+          "end_date": "2027-12-02"
+        },
+        {
+          "id": "automechanika-frankfurt-frankfurt-2028-09",
+          "name": "Automechanika Frankfurt",
+          "city": "Frankfurt",
+          "country": "Germany",
+          "start_date": "2028-09-05",
+          "end_date": "2028-09-09"
+        },
+        {
+          "id": "iaa-transportation-hannover-2028-09",
+          "name": "IAA Transportation",
+          "city": "Hannover",
+          "country": "Germany",
+          "start_date": "2028-09-19",
+          "end_date": "2028-09-24"
+        },
+        {
+          "id": "interbad-int-l-trade-fair-for-swimming-pools-stuttgart-2028-10",
+          "name": "Interbad - Int'l Trade Fair for Swimming Pools",
+          "city": "Stuttgart",
+          "country": "Germany",
+          "start_date": "2028-10-10",
+          "end_date": "2028-10-12"
+        },
+        {
+          "id": "efx-expo-for-electronics-manufacturing-stuttgart-2028-10",
+          "name": "EFX - Expo for Electronics Manufacturing",
+          "city": "Stuttgart",
+          "country": "Germany",
+          "start_date": "2028-10-24",
+          "end_date": "2028-10-26"
+        },
+        {
+          "id": "foam-expo-europe-stuttgarg-2028-11",
+          "name": "FOAM Expo Europe",
+          "city": "Stuttgarg",
+          "country": "Germany",
+          "start_date": "2028-11-14",
+          "end_date": "2028-11-16"
+        },
+        {
+          "id": "adhesives-and-bonding-expo-europe-stuttgarg-2028-11",
+          "name": "Adhesives & Bonding Expo Europe",
+          "city": "Stuttgarg",
+          "country": "Germany",
+          "start_date": "2028-11-14",
+          "end_date": "2028-11-16"
+        },
+        {
+          "id": "mostra-rota-home-and-decoration-athens-2027-01",
+          "name": "Mostra Rota - Home & Decoration",
+          "city": "Athens",
+          "country": "Greece",
+          "start_date": "2027-01-29",
+          "end_date": "2027-01-31"
+        },
+        {
+          "id": "gift-show-athens-2027-01",
+          "name": "Gift Show",
+          "city": "Athens",
+          "country": "Greece",
+          "start_date": "2027-01-29",
+          "end_date": "2027-01-31"
+        },
+        {
+          "id": "horeca-hotel-restaurant-cafe-athens-2027-02",
+          "name": "HORECA - Hotel/Restaurant/Cafe",
+          "city": "Athens",
+          "country": "Greece",
+          "start_date": "2027-02-12",
+          "end_date": "2027-02-15"
+        },
+        {
+          "id": "logistics-and-transports-expo-athens-2027-10",
+          "name": "Logistics & Transports Expo",
+          "city": "Athens",
+          "country": "Greece",
+          "start_date": "2027-10-22",
+          "end_date": "2027-10-25"
+        },
+        {
+          "id": "travel-exhibition-budapest-2027-02",
+          "name": "Travel Exhibition",
+          "city": "Budapest",
+          "country": "Hungary",
+          "start_date": "2027-02-11",
+          "end_date": "2027-02-14"
+        },
+        {
+          "id": "caravan-salon-budapest-2027-02",
+          "name": "Caravan Salon",
+          "city": "Budapest",
+          "country": "Hungary",
+          "start_date": "2027-02-11",
+          "end_date": "2027-02-14"
+        },
+        {
+          "id": "budapest-boat-show-budapest-2027-02",
+          "name": "Budapest Boat Show",
+          "city": "Budapest",
+          "country": "Hungary",
+          "start_date": "2027-02-11",
+          "end_date": "2027-02-14"
+        },
+        {
+          "id": "fashionista-mumbai-2027-01",
+          "name": "Fashionista",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2027-01-08",
+          "end_date": "2027-01-09"
+        },
+        {
+          "id": "industrial-engineering-and-manufacturing-expo-indore-2027-01",
+          "name": "Industrial Engineering & Manufacturing Expo",
+          "city": "Indore",
+          "country": "India",
+          "start_date": "2027-01-15",
+          "end_date": "2027-01-18"
+        },
+        {
+          "id": "iigf-india-international-garment-fair-new-delhi-2027-02",
+          "name": "IIGF - India International Garment Fair",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-02-17",
+          "end_date": "2027-02-20"
+        },
+        {
+          "id": "india-mattresstech-upholstery-supplies-expo-ime-greater-noida-2027-03",
+          "name": "India MATTRESSTECH + UPHOLSTERY SUPPLIES EXPO (IME)",
+          "city": "Greater Noida",
+          "country": "India",
+          "start_date": "2027-03-03",
+          "end_date": "2027-03-06"
+        },
+        {
+          "id": "igjs-jaipur-international-gem-and-jewellery-show-jaipur-2027-04",
+          "name": "IGJS Jaipur - International Gem & Jewellery Show",
+          "city": "Jaipur",
+          "country": "India",
+          "start_date": "2027-04-16",
+          "end_date": "2027-04-18"
+        },
+        {
+          "id": "analytica-lab-india-mumbai-2027-04",
+          "name": "analytica Lab India",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2027-04-21",
+          "end_date": "2027-04-23"
+        },
+        {
+          "id": "material-handling-expo-pune-2027-04",
+          "name": "Material Handling Expo",
+          "city": "Pune",
+          "country": "India",
+          "start_date": "2027-04-22",
+          "end_date": "2027-04-24"
+        },
+        {
+          "id": "fabrics-accessories-and-beyond-show-mumbai-2027-04",
+          "name": "FABRICS, ACCESSORIES AND BEYOND SHOW",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2027-04-26",
+          "end_date": "2027-04-28"
+        },
+        {
+          "id": "electronica-india-new-delhi-2027-04",
+          "name": "electronica India",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-04-28",
+          "end_date": "2027-04-30"
+        },
+        {
+          "id": "productronica-india-new-delhi-2027-04",
+          "name": "productronica India",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-04-28",
+          "end_date": "2027-04-30"
+        },
+        {
+          "id": "imtos-india-machine-tools-show-new-delhi-2027-05",
+          "name": "IMTOS - India Machine Tools Show",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-05-14",
+          "end_date": "2027-05-17"
+        },
+        {
+          "id": "amts-automation-and-manufacturing-show-new-delhi-2027-05",
+          "name": "AMTS - Automation & Manufacturing Show",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-05-14",
+          "end_date": "2027-05-17"
+        },
+        {
+          "id": "waremat-warehousing-and-material-handling-expo-coimbatore-2027-06",
+          "name": "WAREMAT - Warehousing & Material Handling Expo",
+          "city": "Coimbatore",
+          "country": "India",
+          "start_date": "2027-06-10",
+          "end_date": "2027-06-12"
+        },
+        {
+          "id": "auto-aftermarket-show-chennai-2027-07",
+          "name": "Auto Aftermarket Show",
+          "city": "Chennai",
+          "country": "India",
+          "start_date": "2027-07-23",
+          "end_date": "2027-07-25"
+        },
+        {
+          "id": "auto-components-show-chennai-2027-07",
+          "name": "Auto Components Show",
+          "city": "Chennai",
+          "country": "India",
+          "start_date": "2027-07-23",
+          "end_date": "2027-07-25"
+        },
+        {
+          "id": "tools-and-equipment-expo-new-delhi-2027-09",
+          "name": "Tools & Equipment Expo",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-09-02",
+          "end_date": "2027-09-04"
+        },
+        {
+          "id": "media-expo-new-delhi-2027-09",
+          "name": "Media Expo",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-09-02",
+          "end_date": "2027-09-04"
+        },
+        {
+          "id": "infocomm-india-mumbai-2027-09",
+          "name": "InfoComm India",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2027-09-08",
+          "end_date": "2027-09-10"
+        },
+        {
+          "id": "fsbi-fire-safe-build-india-new-delhi-2027-09",
+          "name": "FSBI - Fire Safe Build India",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-09-09",
+          "end_date": "2027-09-11"
+        },
+        {
+          "id": "india-fence-expo-new-delhi-2027-09",
+          "name": "India Fence Expo",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-09-09",
+          "end_date": "2027-09-11"
+        },
+        {
+          "id": "brews-and-spirits-expo-bengaluru-2027-09",
+          "name": "Brews & Spirits Expo",
+          "city": "Bengaluru",
+          "country": "India",
+          "start_date": "2027-09-15",
+          "end_date": "2027-09-17"
+        },
+        {
+          "id": "the-battery-show-india-new-delhi-2027-09",
+          "name": "The Battery Show India",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-09-16",
+          "end_date": "2027-09-18"
+        },
+        {
+          "id": "delhi-jewellery-and-gem-fair-new-delhi-2027-09",
+          "name": "Delhi Jewellery and Gem Fair",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-09-18",
+          "end_date": "2027-09-20"
+        },
+        {
+          "id": "mapic-india-mumbai-2027-09",
+          "name": "MAPIC India",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2027-09-21",
+          "end_date": "2027-09-22"
+        },
+        {
+          "id": "laser-world-of-photonics-india-bengaluru-2027-09",
+          "name": "LASER World of PHOTONICS INDIA",
+          "city": "Bengaluru",
+          "country": "India",
+          "start_date": "2027-09-22",
+          "end_date": "2027-09-24"
+        },
+        {
+          "id": "analytica-lab-india-hyderabad-2027-09",
+          "name": "analytica Lab India",
+          "city": "Hyderabad",
+          "country": "India",
+          "start_date": "2027-09-23",
+          "end_date": "2027-09-25"
+        },
+        {
+          "id": "drink-technology-india-dti-mumbai-2027-09",
+          "name": "Drink Technology India - DTI",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2027-09-23",
+          "end_date": "2027-09-25"
+        },
+        {
+          "id": "d-arc-build-design-architecture-building-and-construction-expo-new-delhi-2027-09",
+          "name": "D-arc Build (Design, Architecture, Building & Construction Expo)",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-09-23",
+          "end_date": "2027-09-26"
+        },
+        {
+          "id": "ifat-india-mumbai-2027-09",
+          "name": "IFAT India",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2027-09-29",
+          "end_date": "2027-10-01"
+        },
+        {
+          "id": "acetech-architecture-construction-engineering-bengaluru-2027-10",
+          "name": "ACETECH - Architecture, Construction, Engineering",
+          "city": "Bengaluru",
+          "country": "India",
+          "start_date": "2027-10-15",
+          "end_date": "2027-10-17"
+        },
+        {
+          "id": "international-real-estate-expo-irex-new-delhi-2027-11",
+          "name": "International Real Estate Expo - IREX",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-11-12",
+          "end_date": "2027-11-13"
+        },
+        {
+          "id": "irex-residency-and-citizenship-conclave-new-delhi-2027-11",
+          "name": "IREX Residency & Citizenship Conclave",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-11-12",
+          "end_date": "2027-11-13"
+        },
+        {
+          "id": "didac-india-new-delhi-2027-11",
+          "name": "DIDAC India",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-11-14",
+          "end_date": "2027-11-16"
+        },
+        {
+          "id": "didac-skills-new-delhi-2027-11",
+          "name": "DIDAC SKILLS",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-11-14",
+          "end_date": "2027-11-16"
+        },
+        {
+          "id": "cmpl-expo-asia-s-largest-fmcg-contract-manufacturing-and-private-label-event-new-delhi-2027-11",
+          "name": "CMPL Expo - Asia's Largest FMCG Contract Manufacturing & Private Label Event",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-11-16",
+          "end_date": "2027-11-17"
+        },
+        {
+          "id": "acetech-architecture-construction-engineering-mumbai-2027-11",
+          "name": "ACETECH - Architecture, Construction, Engineering",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2027-11-18",
+          "end_date": "2027-11-21"
+        },
+        {
+          "id": "medicall-expo-medical-equipment-show-mumbai-2027-12",
+          "name": "Medicall Expo - Medical Equipment Show",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2027-12-03",
+          "end_date": "2027-12-05"
+        },
+        {
+          "id": "india-cold-chain-show-mumbai-2027-12",
+          "name": "India Cold Chain Show",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2027-12-16",
+          "end_date": "2027-12-18"
+        },
+        {
+          "id": "india-essen-welding-and-cutting-iewc-mumbai-2028-11",
+          "name": "India Essen Welding & Cutting - IEWC",
+          "city": "Mumbai",
+          "country": "India",
+          "start_date": "2028-11-30",
+          "end_date": "2028-12-02"
+        }
+      ],
+      "removed": [
+        {
+          "id": "congres-and-workshops-esthetique-and-spa-paris-2027-02",
+          "name": "CONGRÈS & WORKSHOPS ESTHÉTIQUE & SPA",
+          "city": "Paris",
+          "country": "France",
+          "start_date": "2027-02-06",
+          "end_date": "2027-02-08"
+        },
+        {
+          "id": "high-entropy-alloy-expo-amsterdam-2027-03",
+          "name": "High Entropy Alloy Expo",
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "start_date": "2027-03-09",
+          "end_date": "2027-03-10"
+        },
+        {
+          "id": "tomorrow-city-usa-palm-beach-fl-2027-04",
+          "name": "Tomorrow City USA",
+          "city": "Palm Beach, FL",
+          "country": "United States",
+          "start_date": "2027-04-13",
+          "end_date": "2027-04-14"
+        },
+        {
+          "id": "energy-solutions-show-sao-paulo-2027-04",
+          "name": "Energy Solutions Show",
+          "city": "São Paulo",
+          "country": "Brazil",
+          "start_date": "2027-04-14",
+          "end_date": "2027-04-15"
+        },
+        {
+          "id": "cfex-agricultural-chemicals-and-fertilizer-exhibition-antalya-2027-04",
+          "name": "CFEX - Agricultural Chemicals & Fertilizer Exhibition",
+          "city": "Antalya",
+          "country": "Turkey",
+          "start_date": "2027-04-14",
+          "end_date": "2027-04-15"
+        },
+        {
+          "id": "the-hutchwilco-new-zealand-boat-show-auckland-2027-05",
+          "name": "The Hutchwilco New Zealand Boat Show",
+          "city": "Auckland",
+          "country": "New Zealand",
+          "start_date": "2027-05-13",
+          "end_date": "2027-05-16"
+        },
+        {
+          "id": "winter-gift-and-homeware-fair-christchurch-2027-06",
+          "name": "Winter Gift & Homeware Fair",
+          "city": "Christchurch",
+          "country": "New Zealand",
+          "start_date": "2027-06-13",
+          "end_date": "2027-06-14"
+        }
+      ],
+      "changed": [
+        {
+          "id": "carbon-capture-canada-edmonton-ab-2027-09",
+          "name": "Carbon Capture Canada",
+          "city": "Edmonton, AB",
+          "country": "Canada",
+          "from": {
+            "start": "2027-09-14",
+            "end": "2027-09-15"
+          },
+          "to": {
+            "start": "2027-09-08",
+            "end": "2027-09-09"
+          }
+        },
+        {
+          "id": "bisutex-madrid-2027-02",
+          "name": "Bisutex",
+          "city": "Madrid",
+          "country": "Spain",
+          "from": {
+            "start": "2027-02-04",
+            "end": "2027-02-07"
+          },
+          "to": {
+            "start": "2027-02-04",
+            "end": "2027-02-06"
+          }
+        },
+        {
+          "id": "international-congress-for-battery-recycling-icbr-basel-2027-09",
+          "name": "International Congress for Battery Recycling - ICBR",
+          "city": "Basel",
+          "country": "Switzerland",
+          "from": {
+            "start": "2027-09-08",
+            "end": "2027-09-11"
+          },
+          "to": {
+            "start": "2027-09-08",
+            "end": "2027-09-10"
+          }
+        },
+        {
+          "id": "small-business-expo-washington-dc-2027-04",
+          "name": "Small Business Expo",
+          "city": "Washington, DC",
+          "country": "United States",
+          "from": {
+            "start": "2027-04-08",
+            "end": "2027-04-08"
+          },
+          "to": {
+            "start": "2027-04-07",
+            "end": "2027-04-07"
+          }
+        },
+        {
+          "id": "safety-in-action-conference-orlando-fl-2027-04",
+          "name": "Safety In Action Conference",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "from": {
+            "start": "2027-04-13",
+            "end": "2027-04-15"
+          },
+          "to": {
+            "start": "2027-04-11",
+            "end": "2027-04-15"
+          }
+        },
+        {
+          "id": "florida-groundwater-association-annual-convention-fgwa-orlando-fl-2027-06",
+          "name": "Florida Groundwater Association Annual Convention - FGWA",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "from": {
+            "start": "2027-06-09",
+            "end": "2027-06-11"
+          },
+          "to": {
+            "start": "2027-06-10",
+            "end": "2027-06-12"
+          }
+        },
+        {
+          "id": "american-health-information-management-assn-ahima-phoenix-az-2027-09",
+          "name": "American Health Information Management Assn - AHIMA",
+          "city": "Phoenix, AZ",
+          "country": "United States",
+          "from": {
+            "start": "2027-09-12",
+            "end": "2027-09-15"
+          },
+          "to": {
+            "start": "2027-09-12",
+            "end": "2027-09-14"
+          }
+        },
+        {
+          "id": "live-design-international-ldi-las-vegas-nv-2026-12",
+          "name": "LIVE DESIGN INTERNATIONAL (LDI)",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "from": {
+            "start": "2026-12-06",
+            "end": "2026-12-08"
+          },
+          "to": {
+            "start": "2026-12-02",
+            "end": "2026-12-08"
+          }
+        },
+        {
+          "id": "grand-strand-gift-and-resort-merchandise-show-myrtle-beach-sc-2026-12",
+          "name": "GRAND STRAND GIFT & RESORT MERCHANDISE SHOW",
+          "city": "Myrtle Beach, SC",
+          "country": "United States",
+          "from": {
+            "start": "2026-12-06",
+            "end": "2026-12-09"
+          },
+          "to": {
+            "start": "2026-12-07",
+            "end": "2026-12-10"
+          }
+        },
+        {
+          "id": "avtech-summit-biarritz-2027-10",
+          "name": "AVTECH SUMMIT",
+          "city": "Biarritz",
+          "country": "France",
+          "from": {
+            "start": "2027-10-20",
+            "end": "2027-10-21"
+          },
+          "to": {
+            "start": "2027-10-19",
+            "end": "2027-10-21"
+          }
+        },
+        {
+          "id": "propulsion-and-future-fuels-conference-hamburg-2026-12",
+          "name": "PROPULSION & FUTURE FUELS CONFERENCE",
+          "city": "Hamburg",
+          "country": "Germany",
+          "from": {
+            "start": "2026-12-01",
+            "end": "2026-12-03"
+          },
+          "to": {
+            "start": "2026-12-08",
+            "end": "2026-12-10"
+          }
+        },
+        {
+          "id": "cosmoprof-india-mumbai-2026-12",
+          "name": "Cosmoprof India",
+          "city": "Mumbai",
+          "country": "India",
+          "from": {
+            "start": "2026-12-10",
+            "end": "2026-12-12"
+          },
+          "to": {
+            "start": "2026-12-04",
+            "end": "2026-12-06"
+          }
+        },
+        {
+          "id": "gourmet-selection-gs-paris-2027-09",
+          "previous_id": "gourmet-selection-gs-paris-2027-06",
+          "name": "Gourmet Selection - GS",
+          "city": "Paris",
+          "country": "France",
+          "from": {
+            "start": "2027-06-13",
+            "end": "2027-06-14"
+          },
+          "to": {
+            "start": "2027-09-12",
+            "end": "2027-09-14"
+          }
+        },
+        {
+          "id": "warsaw-industry-automatica-international-trade-fair-for-industrial-automation-and-robotics-warsaw-2027-06",
+          "previous_id": "warsaw-industry-automatica-international-trade-fair-for-industrial-automation-and-robotics-warsaw-2027-05",
+          "name": "WARSAW INDUSTRY AUTOMATICA - International Trade Fair for Industrial Automation and Robotics",
+          "city": "Warsaw",
+          "country": "Poland",
+          "from": {
+            "start": "2027-05-11",
+            "end": "2027-05-13"
+          },
+          "to": {
+            "start": "2027-06-01",
+            "end": "2027-06-03"
+          }
+        },
+        {
+          "id": "valves-and-pumps-expo-warsaw-2027-06",
+          "previous_id": "valves-and-pumps-expo-warsaw-2027-05",
+          "name": "Valves & Pumps Expo",
+          "city": "Warsaw",
+          "country": "Poland",
+          "from": {
+            "start": "2027-05-11",
+            "end": "2027-05-13"
+          },
+          "to": {
+            "start": "2027-06-01",
+            "end": "2027-06-03"
+          }
+        },
+        {
+          "id": "water-expo-poland-warsaw-2027-06",
+          "previous_id": "water-expo-poland-warsaw-2027-05",
+          "name": "Water Expo Poland",
+          "city": "Warsaw",
+          "country": "Poland",
+          "from": {
+            "start": "2027-05-11",
+            "end": "2027-05-13"
+          },
+          "to": {
+            "start": "2027-06-01",
+            "end": "2027-06-03"
+          }
+        },
+        {
+          "id": "tube-technic-poland-warsaw-2027-06",
+          "previous_id": "tube-technic-poland-warsaw-2027-05",
+          "name": "Tube Technic Poland",
+          "city": "Warsaw",
+          "country": "Poland",
+          "from": {
+            "start": "2027-05-11",
+            "end": "2027-05-13"
+          },
+          "to": {
+            "start": "2027-06-01",
+            "end": "2027-06-03"
+          }
+        },
+        {
+          "id": "pneumatics-warsaw-warsaw-2027-06",
+          "previous_id": "pneumatics-warsaw-warsaw-2027-05",
+          "name": "Pneumatics Warsaw",
+          "city": "Warsaw",
+          "country": "Poland",
+          "from": {
+            "start": "2027-05-11",
+            "end": "2027-05-13"
+          },
+          "to": {
+            "start": "2027-06-01",
+            "end": "2027-06-03"
+          }
+        },
+        {
+          "id": "laser-technica-poland-warsaw-2027-06",
+          "previous_id": "laser-technica-poland-warsaw-2027-05",
+          "name": "LASER-TECHNICA Poland",
+          "city": "Warsaw",
+          "country": "Poland",
+          "from": {
+            "start": "2027-05-11",
+            "end": "2027-05-13"
+          },
+          "to": {
+            "start": "2027-06-01",
+            "end": "2027-06-03"
+          }
+        },
+        {
+          "id": "chemtec-poland-warsaw-2027-06",
+          "previous_id": "chemtec-poland-warsaw-2027-05",
+          "name": "ChemTec Poland",
+          "city": "Warsaw",
+          "country": "Poland",
+          "from": {
+            "start": "2027-05-11",
+            "end": "2027-05-13"
+          },
+          "to": {
+            "start": "2027-06-01",
+            "end": "2027-06-03"
+          }
+        },
+        {
+          "id": "coil-expo-warsaw-2027-06",
+          "previous_id": "coil-expo-warsaw-2027-05",
+          "name": "Coil Expo",
+          "city": "Warsaw",
+          "country": "Poland",
+          "from": {
+            "start": "2027-05-11",
+            "end": "2027-05-13"
+          },
+          "to": {
+            "start": "2027-06-01",
+            "end": "2027-06-03"
+          }
+        },
+        {
+          "id": "filtratec-expo-warsaw-2027-06",
+          "previous_id": "filtratec-expo-warsaw-2027-05",
+          "name": "FiltraTec Expo",
+          "city": "Warsaw",
+          "country": "Poland",
+          "from": {
+            "start": "2027-05-11",
+            "end": "2027-05-13"
+          },
+          "to": {
+            "start": "2027-06-01",
+            "end": "2027-06-03"
+          }
+        },
+        {
+          "id": "american-culinary-federation-acf-national-convention-orlando-fl-2027-07",
+          "previous_id": "american-culinary-federation-acf-national-convention-orlando-fl-2027-06",
+          "name": "American Culinary Federation - ACF National Convention",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "from": {
+            "start": "2027-06-12",
+            "end": "2027-06-14"
+          },
+          "to": {
+            "start": "2027-07-11",
+            "end": "2027-07-14"
+          }
+        }
+      ],
+      "counts": {
+        "added": 621,
+        "removed": 7,
+        "changed": 23,
+        "ended": 42,
+        "merged": 62
+      }
+    },
+    {
       "date": "2026-12-07",
       "added": [
         {
@@ -12384,1707 +14389,6 @@
         "removed": 109,
         "changed": 13,
         "ended": 97
-      }
-    },
-    {
-      "date": "2026-10-26",
-      "added": [
-        {
-          "id": "beauty-greece-athens-2026-10",
-          "name": "BEAUTY GREECE",
-          "city": "Athens",
-          "country": "Greece",
-          "start_date": "2026-10-31",
-          "end_date": "2026-11-02"
-        },
-        {
-          "id": "babini-munchen-munich-2026-11",
-          "name": "BABINI MÜNCHEN",
-          "city": "Munich",
-          "country": "Germany",
-          "start_date": "2026-11-13",
-          "end_date": "2026-11-15"
-        },
-        {
-          "id": "sicurezza-international-security-exhibition-milan-2026-11",
-          "name": "SiCUREZZA - International Security Exhibition",
-          "city": "Milan",
-          "country": "Italy",
-          "start_date": "2026-11-17",
-          "end_date": "2026-11-19"
-        },
-        {
-          "id": "digital-construction-north-manchester-2026-11",
-          "name": "Digital Construction North",
-          "city": "Manchester",
-          "country": "United Kingdom",
-          "start_date": "2026-11-18",
-          "end_date": "2026-11-18"
-        },
-        {
-          "id": "thailand-fasteners-and-hardware-tool-exhibition-bangkok-2026-12",
-          "name": "Thailand Fasteners & Hardware Tool Exhibition",
-          "city": "Bangkok",
-          "country": "Thailand",
-          "start_date": "2026-12-03",
-          "end_date": "2026-12-04"
-        },
-        {
-          "id": "india-fastener-expo-hyderabad-2026-12",
-          "name": "India Fastener Expo",
-          "city": "Hyderabad",
-          "country": "India",
-          "start_date": "2026-12-10",
-          "end_date": "2026-12-12"
-        },
-        {
-          "id": "india-die-and-mould-show-hyderabad-2026-12",
-          "name": "India Die & Mould Show",
-          "city": "Hyderabad",
-          "country": "India",
-          "start_date": "2026-12-10",
-          "end_date": "2026-12-12"
-        },
-        {
-          "id": "motor-bike-expo-mbe-verona-2027-01",
-          "name": "Motor Bike Expo - MBE",
-          "city": "Verona",
-          "country": "Italy",
-          "start_date": "2027-01-22",
-          "end_date": "2027-01-24"
-        },
-        {
-          "id": "jewels-of-emirates-show-at-adnec-abu-dhabi-2027-01",
-          "name": "Jewels of Emirates Show at ADNEC",
-          "city": "Abu Dhabi",
-          "country": "United Arab Emirates",
-          "start_date": "2027-01-27",
-          "end_date": "2027-01-31"
-        },
-        {
-          "id": "styl-and-kabo-int-l-fair-of-footwear-and-leatherware-brno-2027-02",
-          "name": "STYL & KABO - Int'l Fair of Footwear & Leatherware",
-          "city": "Brno",
-          "country": "Czech Republic",
-          "start_date": "2027-02-12",
-          "end_date": "2027-02-14"
-        },
-        {
-          "id": "nexus-summit-and-expo-las-vegas-nv-2027-02",
-          "name": "NEXUS Summit & Expo",
-          "city": "Las Vegas, NV",
-          "country": "United States",
-          "start_date": "2027-02-23",
-          "end_date": "2027-02-25"
-        },
-        {
-          "id": "aahar-international-food-and-hospitality-fair-new-delhi-2027-03",
-          "name": "AAHAR - International Food & Hospitality Fair",
-          "city": "New Delhi",
-          "country": "India",
-          "start_date": "2027-03-01",
-          "end_date": "2027-03-05"
-        },
-        {
-          "id": "china-beijing-int-l-gifts-premium-and-houseware-fair-beijing-2027-03",
-          "name": "China Beijing Int'l Gifts, Premium & Houseware Fair",
-          "city": "Beijing",
-          "country": "China",
-          "start_date": "2027-03-25",
-          "end_date": "2027-03-27"
-        },
-        {
-          "id": "building-fair-brno-brno-2027-03",
-          "name": "Building Fair Brno",
-          "city": "Brno",
-          "country": "Czech Republic",
-          "start_date": "2027-03-31",
-          "end_date": "2027-04-03"
-        },
-        {
-          "id": "kazakhstan-machinery-fair-astana-2027-03",
-          "name": "Kazakhstan Machinery Fair",
-          "city": "Astana",
-          "country": "Kazakhstan",
-          "start_date": "2027-03-31",
-          "end_date": "2027-04-02"
-        },
-        {
-          "id": "morocco-fashion-style-andtex-morocco-international-textiles-fashion-and-machinery-exhibition-casablanca-2027-04",
-          "name": "MOROCCO FASHION STYLE &TEX - Morocco International Textiles, Fashion and Machinery Exhibition",
-          "city": "Casablanca",
-          "country": "Morocco",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "morocco-home-textile-expo-morocco-international-home-textile-expo-casablanca-2027-04",
-          "name": "MOROCCO HOME TEXTILE EXPO - Morocco International Home Textile Expo",
-          "city": "Casablanca",
-          "country": "Morocco",
-          "start_date": "2027-04-02",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "morocco-leather-morocco-international-leather-and-shoes-fair-casablanca-2027-04",
-          "name": "MOROCCO LEATHER - Morocco International Leather & Shoes Fair",
-          "city": "Casablanca",
-          "country": "Morocco",
-          "start_date": "2027-04-03",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "the-quirk-s-event-london-2027-04",
-          "name": "The Quirk's Event",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-04-13",
-          "end_date": "2027-04-14"
-        },
-        {
-          "id": "pool-spa-life-expo-brisbane-2027-04",
-          "name": "Pool Spa Life Expo",
-          "city": "Brisbane",
-          "country": "Australia",
-          "start_date": "2027-04-17",
-          "end_date": "2027-04-18"
-        },
-        {
-          "id": "global-sources-fair-mobile-electronics-hong-kong-2027-04",
-          "name": "Global Sources Fair: Mobile Electronics",
-          "city": "Hong Kong",
-          "country": "China",
-          "start_date": "2027-04-18",
-          "end_date": "2027-04-21"
-        },
-        {
-          "id": "global-sources-fair-smart-home-security-and-appliances-show-hong-kong-2027-04",
-          "name": "Global Sources Fair: Smart Home, Security & Appliances Show",
-          "city": "Hong Kong",
-          "country": "China",
-          "start_date": "2027-04-18",
-          "end_date": "2027-04-21"
-        },
-        {
-          "id": "solar-and-storage-live-mena-cairo-2027-04",
-          "name": "Solar & Storage Live MENA",
-          "city": "Cairo",
-          "country": "Egypt",
-          "start_date": "2027-04-18",
-          "end_date": "2027-04-19"
-        },
-        {
-          "id": "infrastructure-stockholm-2027-04",
-          "name": "INFRASTRUCTURE",
-          "city": "Stockholm",
-          "country": "Sweden",
-          "start_date": "2027-04-28",
-          "end_date": "2027-04-29"
-        },
-        {
-          "id": "africa-ceo-forum-abidjan-2027-05",
-          "name": "Africa CEO Forum",
-          "city": "Abidjan",
-          "country": "Cote divoire",
-          "start_date": "2027-05-03",
-          "end_date": "2027-05-04"
-        },
-        {
-          "id": "dihad-dubai-int-l-humanitarian-aid-and-development-exhibition-dubai-2027-05",
-          "name": "DIHAD - Dubai Int'l Humanitarian Aid & Development Exhibition",
-          "city": "Dubai",
-          "country": "United Arab Emirates",
-          "start_date": "2027-05-04",
-          "end_date": "2027-05-06"
-        },
-        {
-          "id": "the-international-emergency-and-catastrophe-management-iecm-conference-and-exhibition-dubai-2027-05",
-          "name": "The International Emergency and Catastrophe Management - IECM Conference and Exhibition",
-          "city": "Dubai",
-          "country": "United Arab Emirates",
-          "start_date": "2027-05-04",
-          "end_date": "2027-05-06"
-        },
-        {
-          "id": "ningbo-international-lighting-exhibition-ningbo-2027-05",
-          "name": "Ningbo International Lighting Exhibition",
-          "city": "Ningbo",
-          "country": "China",
-          "start_date": "2027-05-07",
-          "end_date": "2027-05-09"
-        },
-        {
-          "id": "the-baby-show-birmingham-2027-05",
-          "name": "The Baby Show",
-          "city": "Birmingham",
-          "country": "United Kingdom",
-          "start_date": "2027-05-07",
-          "end_date": "2027-05-09"
-        },
-        {
-          "id": "australian-manufacturing-week-amw-melbourne-2027-05",
-          "name": "Australian Manufacturing Week - AMW",
-          "city": "Melbourne",
-          "country": "Australia",
-          "start_date": "2027-05-11",
-          "end_date": "2027-05-14"
-        },
-        {
-          "id": "codeway-expo-rome-2027-05",
-          "name": "Codeway Expo",
-          "city": "Rome",
-          "country": "Italy",
-          "start_date": "2027-05-12",
-          "end_date": "2027-05-14"
-        },
-        {
-          "id": "yantai-international-equipment-manufacture-industry-exhibition-yantai-2027-05",
-          "name": "Yantai International Equipment Manufacture Industry Exhibition",
-          "city": "Yantai",
-          "country": "China",
-          "start_date": "2027-05-13",
-          "end_date": "2027-05-16"
-        },
-        {
-          "id": "intralogistics-and-warehousing-expo-mumbai-2027-05",
-          "name": "Intralogistics & Warehousing Expo",
-          "city": "Mumbai",
-          "country": "India",
-          "start_date": "2027-05-13",
-          "end_date": "2027-05-15"
-        },
-        {
-          "id": "guangzhou-international-garden-machinery-fair-guangzhou-2027-05",
-          "name": "Guangzhou International Garden Machinery Fair",
-          "city": "Guangzhou",
-          "country": "China",
-          "start_date": "2027-05-15",
-          "end_date": "2027-05-17"
-        },
-        {
-          "id": "asia-adult-expo-aae-hong-kong-2027-05",
-          "name": "Asia Adult Expo - AAE",
-          "city": "Hong Kong",
-          "country": "China",
-          "start_date": "2027-05-15",
-          "end_date": "2027-05-17"
-        },
-        {
-          "id": "franchise-india-new-delhi-2027-05",
-          "name": "Franchise India",
-          "city": "New Delhi",
-          "country": "India",
-          "start_date": "2027-05-16",
-          "end_date": "2027-05-17"
-        },
-        {
-          "id": "elmia-polymer-jonkoping-2027-05",
-          "name": "Elmia Polymer",
-          "city": "Jonkoping",
-          "country": "Sweden",
-          "start_date": "2027-05-16",
-          "end_date": "2027-05-19"
-        },
-        {
-          "id": "ukreiif-the-uk-s-real-estate-investment-and-infrastructure-forum-leeds-2027-05",
-          "name": "UKREiiF - The UK's Real Estate Investment & Infrastructure Forum",
-          "city": "Leeds",
-          "country": "United Kingdom",
-          "start_date": "2027-05-18",
-          "end_date": "2027-05-20"
-        },
-        {
-          "id": "ecomondo-china-chengdu-international-environmental-protection-expo-cdepe-chengdu-2027-05",
-          "name": "ECOMONDO China - Chengdu International Environmental Protection Expo - CDEPE",
-          "city": "Chengdu",
-          "country": "China",
-          "start_date": "2027-05-20",
-          "end_date": "2027-05-22"
-        },
-        {
-          "id": "ace-reflect-architecture-building-materials-and-design-expo-chennai-2027-05",
-          "name": "ACE REFLECT - Architecture, Building Materials and Design Expo",
-          "city": "Chennai",
-          "country": "India",
-          "start_date": "2027-05-21",
-          "end_date": "2027-05-22"
-        },
-        {
-          "id": "recharge-wind-power-summit-asia-pacific-singapore-2027-05",
-          "name": "RECHARGE Wind Power Summit Asia-Pacific",
-          "city": "Singapore",
-          "country": "Singapore",
-          "start_date": "2027-05-25",
-          "end_date": "2027-05-27"
-        },
-        {
-          "id": "hometex-international-home-textiles-exhibition-istanbul-2027-05",
-          "name": "HOMETEX - International Home Textiles Exhibition",
-          "city": "Istanbul",
-          "country": "Turkey",
-          "start_date": "2027-05-25",
-          "end_date": "2027-05-29"
-        },
-        {
-          "id": "communicasia-singapore-2027-05",
-          "name": "CommunicAsia",
-          "city": "Singapore",
-          "country": "Singapore",
-          "start_date": "2027-05-26",
-          "end_date": "2027-05-27"
-        },
-        {
-          "id": "miami-build-expo-miami-fl-2027-05",
-          "name": "Miami Build Expo",
-          "city": "Miami, FL",
-          "country": "United States",
-          "start_date": "2027-05-26",
-          "end_date": "2027-05-27"
-        },
-        {
-          "id": "international-smart-display-vision-expo-isve-guangzhou-2027-05",
-          "name": "International Smart-Display Vision Expo - ISVE",
-          "city": "Guangzhou",
-          "country": "China",
-          "start_date": "2027-05-27",
-          "end_date": "2027-05-30"
-        },
-        {
-          "id": "decorex-cape-town-cape-town-2027-06",
-          "name": "Decorex Cape Town",
-          "city": "Cape Town",
-          "country": "South Africa",
-          "start_date": "2027-06-03",
-          "end_date": "2027-06-06"
-        },
-        {
-          "id": "asia-agri-tech-expo-and-forum-livestock-taiwan-aquaculture-taiwan-taichung-2027-06",
-          "name": "Asia Agri-Tech Expo & Forum, Livestock Taiwan, Aquaculture Taiwan",
-          "city": "Taichung",
-          "country": "Taiwan",
-          "start_date": "2027-06-03",
-          "end_date": "2027-06-05"
-        },
-        {
-          "id": "the-national-grassroots-sports-show-football-edition-coventry-2027-06",
-          "name": "The National Grassroots Sports Show (Football Edition)",
-          "city": "Coventry",
-          "country": "United Kingdom",
-          "start_date": "2027-06-05",
-          "end_date": "2027-06-06"
-        },
-        {
-          "id": "motortec-chile-santiago-2027-06",
-          "name": "Motortec Chile",
-          "city": "Santiago",
-          "country": "Chile",
-          "start_date": "2027-06-10",
-          "end_date": "2027-06-12"
-        },
-        {
-          "id": "smart-building-show-london-2027-06",
-          "name": "Smart Building Show",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-06-23",
-          "end_date": "2027-06-24"
-        },
-        {
-          "id": "mega-ceramica-lagos-2027-07",
-          "name": "MEGA Ceramica",
-          "city": "Lagos",
-          "country": "Nigeria",
-          "start_date": "2027-07-06",
-          "end_date": "2027-07-08"
-        },
-        {
-          "id": "nigeria-mega-project-expo-lagos-2027-07",
-          "name": "NIGERIA MEGA PROJECT EXPO",
-          "city": "Lagos",
-          "country": "Nigeria",
-          "start_date": "2027-07-06",
-          "end_date": "2027-07-08"
-        },
-        {
-          "id": "cosmetic-ingredients-international-expo-and-cospack-chennai-2027-07",
-          "name": "Cosmetic Ingredients International Expo & COSPACK",
-          "city": "Chennai",
-          "country": "India",
-          "start_date": "2027-07-08",
-          "end_date": "2027-07-09"
-        },
-        {
-          "id": "latin-american-and-carribean-tyre-expo-latin-auto-parts-expo-panama-city-2027-07",
-          "name": "Latin American & Carribean Tyre Expo - Latin Auto Parts Expo",
-          "city": "Panama City",
-          "country": "Panama",
-          "start_date": "2027-07-14",
-          "end_date": "2027-07-16"
-        },
-        {
-          "id": "cei-india-consumer-electronics-components-and-home-appliances-trade-show-new-delhi-2027-07",
-          "name": "CEI - India Consumer Electronics, Components & Home Appliances Trade Show",
-          "city": "New Delhi",
-          "country": "India",
-          "start_date": "2027-07-15",
-          "end_date": "2027-07-17"
-        },
-        {
-          "id": "packplus-new-delhi-2027-07",
-          "name": "PackPlus",
-          "city": "New Delhi",
-          "country": "India",
-          "start_date": "2027-07-22",
-          "end_date": "2027-07-24"
-        },
-        {
-          "id": "life-instyle-kids-instyle-first-instyle-melbourne-2027-07",
-          "name": "Life Instyle/Kids Instyle/First Instyle",
-          "city": "Melbourne",
-          "country": "Australia",
-          "start_date": "2027-07-29",
-          "end_date": "2027-08-01"
-        },
-        {
-          "id": "agha-melbourne-gift-fair-melbourne-2027-07",
-          "name": "AGHA Melbourne Gift Fair",
-          "city": "Melbourne",
-          "country": "Australia",
-          "start_date": "2027-07-31",
-          "end_date": "2027-08-04"
-        },
-        {
-          "id": "taipei-international-logistics-exhibition-taipei-2027-08",
-          "name": "Taipei International Logistics Exhibition",
-          "city": "Taipei",
-          "country": "Taiwan",
-          "start_date": "2027-08-04",
-          "end_date": "2027-08-07"
-        },
-        {
-          "id": "automation-taipei-taipei-2027-08",
-          "name": "Automation Taipei",
-          "city": "Taipei",
-          "country": "Taiwan",
-          "start_date": "2027-08-04",
-          "end_date": "2027-08-07"
-        },
-        {
-          "id": "taipei-international-mold-and-die-industry-fair-taimold-taipei-2027-08",
-          "name": "Taipei International Mold & Die Industry Fair - TAIMOLD",
-          "city": "Taipei",
-          "country": "Taiwan",
-          "start_date": "2027-08-04",
-          "end_date": "2027-08-07"
-        },
-        {
-          "id": "taiwan-automation-intelligence-and-robot-show-tiros-taipei-2027-08",
-          "name": "Taiwan Automation, Intelligence & Robot Show - TIROS",
-          "city": "Taipei",
-          "country": "Taiwan",
-          "start_date": "2027-08-04",
-          "end_date": "2027-08-07"
-        },
-        {
-          "id": "laser-and-photonics-taiwan-taipei-2027-08",
-          "name": "Laser & Photonics Taiwan",
-          "city": "Taipei",
-          "country": "Taiwan",
-          "start_date": "2027-08-04",
-          "end_date": "2027-08-07"
-        },
-        {
-          "id": "taiwan-3d-printing-and-additive-manufacturing-show-taipei-2027-08",
-          "name": "Taiwan 3D Printing & Additive Manufacturing Show",
-          "city": "Taipei",
-          "country": "Taiwan",
-          "start_date": "2027-08-04",
-          "end_date": "2027-08-07"
-        },
-        {
-          "id": "gartex-texprocess-india-new-delhi-2027-08",
-          "name": "GARTEX Texprocess India",
-          "city": "New Delhi",
-          "country": "India",
-          "start_date": "2027-08-05",
-          "end_date": "2027-08-07"
-        },
-        {
-          "id": "denim-show-new-delhi-2027-08",
-          "name": "Denim Show",
-          "city": "New Delhi",
-          "country": "India",
-          "start_date": "2027-08-05",
-          "end_date": "2027-08-07"
-        },
-        {
-          "id": "palmex-thailand-suratthani-2027-08",
-          "name": "Palmex Thailand",
-          "city": "Suratthani",
-          "country": "Thailand",
-          "start_date": "2027-08-05",
-          "end_date": "2027-08-06"
-        },
-        {
-          "id": "beauty-expo-australia-sydney-2027-08",
-          "name": "Beauty Expo Australia",
-          "city": "Sydney",
-          "country": "Australia",
-          "start_date": "2027-08-07",
-          "end_date": "2027-08-08"
-        },
-        {
-          "id": "ifla-world-library-and-information-congress-london-2027-08",
-          "name": "IFLA - World Library & Information Congress",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-08-09",
-          "end_date": "2027-08-13"
-        },
-        {
-          "id": "australasian-gaming-expo-age-sydney-2027-08",
-          "name": "Australasian Gaming Expo - AGE",
-          "city": "Sydney",
-          "country": "Australia",
-          "start_date": "2027-08-10",
-          "end_date": "2027-08-12"
-        },
-        {
-          "id": "pet-south-america-sao-paulo-2027-08",
-          "name": "Pet South America",
-          "city": "Sao Paulo",
-          "country": "Brazil",
-          "start_date": "2027-08-11",
-          "end_date": "2027-08-13"
-        },
-        {
-          "id": "world-of-concrete-asia-woca-shanghai-2027-08",
-          "name": "World of Concrete Asia (WOCA)",
-          "city": "Shanghai",
-          "country": "China",
-          "start_date": "2027-08-11",
-          "end_date": "2027-08-13"
-        },
-        {
-          "id": "food-expo-hong-kong-2027-08",
-          "name": "Food Expo",
-          "city": "Hong Kong",
-          "country": "China",
-          "start_date": "2027-08-12",
-          "end_date": "2027-08-16"
-        },
-        {
-          "id": "vietfood-and-beverage-propack-vietnam-ho-chi-minh-city-2027-08",
-          "name": "Vietfood & Beverage - ProPack Vietnam",
-          "city": "Ho Chi Minh City",
-          "country": "Vietnam",
-          "start_date": "2027-08-12",
-          "end_date": "2027-08-14"
-        },
-        {
-          "id": "the-most-valuables-seoul-international-jewelry-and-accessories-show-seoul-2027-08",
-          "name": "The Most Valuables - Seoul International Jewelry & Accessories Show",
-          "city": "Seoul",
-          "country": "South Korea",
-          "start_date": "2027-08-13",
-          "end_date": "2027-08-15"
-        },
-        {
-          "id": "international-jewellery-fair-ijf-sydney-2027-08",
-          "name": "International Jewellery  Fair - IJF",
-          "city": "Sydney",
-          "country": "Australia",
-          "start_date": "2027-08-14",
-          "end_date": "2027-08-16"
-        },
-        {
-          "id": "viv-select-china-shanghai-2027-08",
-          "name": "VIV Select China",
-          "city": "Shanghai",
-          "country": "China",
-          "start_date": "2027-08-17",
-          "end_date": "2027-08-19"
-        },
-        {
-          "id": "pet-fair-asia-shanghai-2027-08",
-          "name": "Pet Fair Asia",
-          "city": "Shanghai",
-          "country": "China",
-          "start_date": "2027-08-18",
-          "end_date": "2027-08-22"
-        },
-        {
-          "id": "japan-international-seafood-and-technology-expo-tokyo-2027-08",
-          "name": "Japan International Seafood & Technology Expo",
-          "city": "Tokyo",
-          "country": "Japan",
-          "start_date": "2027-08-18",
-          "end_date": "2027-08-20"
-        },
-        {
-          "id": "philwell-and-philfit-philippines-international-fitness-and-wellness-expo-manila-2027-08",
-          "name": "PHILWELL & PHILFIT - Philippines International Fitness & Wellness Expo",
-          "city": "Manila",
-          "country": "Philippines",
-          "start_date": "2027-08-18",
-          "end_date": "2027-08-20"
-        },
-        {
-          "id": "gifts-india-mumbai-2027-08",
-          "name": "Gifts India",
-          "city": "Mumbai",
-          "country": "India",
-          "start_date": "2027-08-19",
-          "end_date": "2027-08-21"
-        },
-        {
-          "id": "china-leather-fair-and-all-china-shoe-tech-wenzhou-2027-08",
-          "name": "China Leather Fair & All China SHOE-TECH",
-          "city": "Wenzhou",
-          "country": "China",
-          "start_date": "2027-08-20",
-          "end_date": "2027-08-22"
-        },
-        {
-          "id": "agritech-india-bengaluru-2027-08",
-          "name": "AgriTech India",
-          "city": "Bengaluru",
-          "country": "India",
-          "start_date": "2027-08-20",
-          "end_date": "2027-08-22"
-        },
-        {
-          "id": "india-foodex-bengaluru-2027-08",
-          "name": "India Foodex",
-          "city": "Bengaluru",
-          "country": "India",
-          "start_date": "2027-08-20",
-          "end_date": "2027-08-22"
-        },
-        {
-          "id": "dairytech-india-bengaluru-2027-08",
-          "name": "DairyTech India",
-          "city": "Bengaluru",
-          "country": "India",
-          "start_date": "2027-08-20",
-          "end_date": "2027-08-22"
-        },
-        {
-          "id": "ace-reflect-architecture-building-materials-and-design-expo-coimbatore-2027-08",
-          "name": "ACE REFLECT - Architecture, Building Materials and Design Expo",
-          "city": "Coimbatore",
-          "country": "India",
-          "start_date": "2027-08-20",
-          "end_date": "2027-08-21"
-        },
-        {
-          "id": "the-british-motor-show-farnborough-2027-08",
-          "name": "The British Motor Show",
-          "city": "Farnborough",
-          "country": "United Kingdom",
-          "start_date": "2027-08-20",
-          "end_date": "2027-08-22"
-        },
-        {
-          "id": "the-western-motorhome-and-campervan-show-outandabout-live-malvern-2027-08",
-          "name": "The Western Motorhome & Campervan Show - Out&About Live",
-          "city": "Malvern",
-          "country": "United Kingdom",
-          "start_date": "2027-08-20",
-          "end_date": "2027-08-22"
-        },
-        {
-          "id": "pl-connection-private-label-in-latin-america-sao-paulo-2027-08",
-          "name": "PL Connection - Private Label in Latin America",
-          "city": "Sao Paulo",
-          "country": "Brazil",
-          "start_date": "2027-08-24",
-          "end_date": "2027-08-25"
-        },
-        {
-          "id": "automotive-testing-china-shanghai-2027-08",
-          "name": "Automotive Testing China",
-          "city": "Shanghai",
-          "country": "China",
-          "start_date": "2027-08-25",
-          "end_date": "2027-08-27"
-        },
-        {
-          "id": "worldseafood-shanghai-sifse-shanghai-2027-08",
-          "name": "WorldSeafood Shanghai - SIFSE",
-          "city": "Shanghai",
-          "country": "China",
-          "start_date": "2027-08-25",
-          "end_date": "2027-08-27"
-        },
-        {
-          "id": "gifts-world-expo-bengaluru-2027-08",
-          "name": "Gifts World Expo",
-          "city": "Bengaluru",
-          "country": "India",
-          "start_date": "2027-08-25",
-          "end_date": "2027-08-27"
-        },
-        {
-          "id": "ildex-livestock-dairy-meat-processing-manila-2027-08",
-          "name": "ILDEX - Livestock, Dairy, Meat Processing",
-          "city": "Manila",
-          "country": "Philippines",
-          "start_date": "2027-08-25",
-          "end_date": "2027-08-27"
-        },
-        {
-          "id": "tilog-logistix-bangkok-2027-08",
-          "name": "TILOG-LOGISTIX",
-          "city": "Bangkok",
-          "country": "Thailand",
-          "start_date": "2027-08-25",
-          "end_date": "2027-08-27"
-        },
-        {
-          "id": "f-istanbul-food-and-beverage-products-and-production-technologies-exhibition-istanbul-2027-08",
-          "name": "F ISTANBUL - Food & Beverage Products and Production Technologies Exhibition",
-          "city": "Istanbul",
-          "country": "Turkey",
-          "start_date": "2027-08-25",
-          "end_date": "2027-08-28"
-        },
-        {
-          "id": "theme-park-vietnam-expo-ho-chi-minh-city-2027-08",
-          "name": "Theme Park Vietnam Expo",
-          "city": "Ho Chi Minh City",
-          "country": "Vietnam",
-          "start_date": "2027-08-25",
-          "end_date": "2027-08-26"
-        },
-        {
-          "id": "gamescon-cologne-2027-08",
-          "name": "Gamescon",
-          "city": "Cologne",
-          "country": "Germany",
-          "start_date": "2027-08-26",
-          "end_date": "2027-08-29"
-        },
-        {
-          "id": "fitness-india-new-delhi-2027-08",
-          "name": "Fitness India",
-          "city": "New Delhi",
-          "country": "India",
-          "start_date": "2027-08-28",
-          "end_date": "2027-08-30"
-        },
-        {
-          "id": "sport-india-new-delhi-2027-08",
-          "name": "SPORT INDIA",
-          "city": "New Delhi",
-          "country": "India",
-          "start_date": "2027-08-28",
-          "end_date": "2027-08-30"
-        },
-        {
-          "id": "formnext-asia-shenzhen-shenzhen-2027-09",
-          "name": "Formnext Asia Shenzhen",
-          "city": "Shenzhen",
-          "country": "China",
-          "start_date": "2027-09-01",
-          "end_date": "2027-09-03"
-        },
-        {
-          "id": "japan-jewellery-fair-jjf-tokyo-2027-09",
-          "name": "Japan Jewellery Fair - JJF",
-          "city": "Tokyo",
-          "country": "Japan",
-          "start_date": "2027-09-01",
-          "end_date": "2027-09-03"
-        },
-        {
-          "id": "japan-it-week-autumn-tokyo-2027-09",
-          "name": "Japan IT Week Autumn",
-          "city": "Tokyo",
-          "country": "Japan",
-          "start_date": "2027-09-08",
-          "end_date": "2027-09-10"
-        },
-        {
-          "id": "franchising-and-licensing-asia-fl-asia-singapore-2027-09",
-          "name": "Franchising & Licensing Asia - FL Asia",
-          "city": "Singapore",
-          "country": "Singapore",
-          "start_date": "2027-09-08",
-          "end_date": "2027-09-10"
-        },
-        {
-          "id": "refrigeration-expo-dammam-2027-09",
-          "name": "Refrigeration Expo",
-          "city": "Dammam",
-          "country": "Saudi Arabia",
-          "start_date": "2027-09-14",
-          "end_date": "2027-09-16"
-        },
-        {
-          "id": "pvpc-global-pumps-valves-pipes-and-compressors-exhibition-dammam-2027-09",
-          "name": "PVPC Global - Pumps, Valves, Pipes & Compressors Exhibition",
-          "city": "Dammam",
-          "country": "Saudi Arabia",
-          "start_date": "2027-09-14",
-          "end_date": "2027-09-16"
-        },
-        {
-          "id": "food-and-hospitality-thailand-fht-bangkok-2027-09",
-          "name": "Food & Hospitality Thailand - FHT",
-          "city": "Bangkok",
-          "country": "Thailand",
-          "start_date": "2027-09-15",
-          "end_date": "2027-09-18"
-        },
-        {
-          "id": "ess-envirnmental-services-and-solutions-expo-birmingham-2027-09",
-          "name": "ESS - Envirnmental Services & Solutions Expo",
-          "city": "Birmingham",
-          "country": "United Kingdom",
-          "start_date": "2027-09-15",
-          "end_date": "2027-09-16"
-        },
-        {
-          "id": "jewelers-international-showcase-jis-fall-miami-fl-2027-09",
-          "name": "Jewelers International Showcase (JIS) Fall",
-          "city": "Miami, FL",
-          "country": "United States",
-          "start_date": "2027-09-17",
-          "end_date": "2027-09-20"
-        },
-        {
-          "id": "american-academy-of-family-physicians-aafp-fmx-san-diego-ca-2027-09",
-          "name": "American Academy of Family Physicians - AAFP FMX",
-          "city": "San Diego, CA",
-          "country": "United States",
-          "start_date": "2027-09-20",
-          "end_date": "2027-09-24"
-        },
-        {
-          "id": "propak-india-bengaluru-2027-09",
-          "name": "ProPak India",
-          "city": "Bengaluru",
-          "country": "India",
-          "start_date": "2027-09-29",
-          "end_date": "2027-10-01"
-        },
-        {
-          "id": "nab-show-new-york-new-york-ny-2027-09",
-          "name": "NAB Show New York",
-          "city": "New York, NY",
-          "country": "United States",
-          "start_date": "2027-09-29",
-          "end_date": "2027-09-30"
-        },
-        {
-          "id": "the-medtech-conference-san-francisco-ca-2027-10",
-          "name": "The MedTech Conference",
-          "city": "San Francisco, CA",
-          "country": "United States",
-          "start_date": "2027-10-03",
-          "end_date": "2027-10-06"
-        },
-        {
-          "id": "education-estates-london-2027-10",
-          "name": "Education Estates",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-10-05",
-          "end_date": "2027-10-06"
-        },
-        {
-          "id": "nourish-summit-and-expo-baltimore-md-2027-10",
-          "name": "Nourish Summit & Expo",
-          "city": "Baltimore, MD",
-          "country": "United States",
-          "start_date": "2027-10-05",
-          "end_date": "2027-10-07"
-        },
-        {
-          "id": "connected-world-riyadh-2027-10",
-          "name": "Connected World",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2027-10-08",
-          "end_date": "2027-10-09"
-        },
-        {
-          "id": "propaper-dubai-dubai-2027-10",
-          "name": "PROPAPER DUBAI",
-          "city": "Dubai",
-          "country": "United Arab Emirates",
-          "start_date": "2027-10-12",
-          "end_date": "2027-10-14"
-        },
-        {
-          "id": "big-5-construct-kenya-nairobi-2027-10",
-          "name": "Big 5 Construct Kenya",
-          "city": "Nairobi",
-          "country": "Kenya",
-          "start_date": "2027-10-13",
-          "end_date": "2027-10-15"
-        },
-        {
-          "id": "new-york-state-school-boards-association-nyssba-buffalo-ny-2027-10",
-          "name": "New York State School Boards Association - NYSSBA",
-          "city": "Buffalo, NY",
-          "country": "United States",
-          "start_date": "2027-10-14",
-          "end_date": "2027-10-16"
-        },
-        {
-          "id": "anesthesiology-american-society-of-anesthesiologists-asa-boston-ma-2027-10",
-          "name": "Anesthesiology - American Society of Anesthesiologists - ASA",
-          "city": "Boston, MA",
-          "country": "United States",
-          "start_date": "2027-10-15",
-          "end_date": "2027-10-19"
-        },
-        {
-          "id": "beautyworld-japan-osaka-osaka-2027-10",
-          "name": "Beautyworld Japan Osaka",
-          "city": "Osaka",
-          "country": "Japan",
-          "start_date": "2027-10-18",
-          "end_date": "2027-10-20"
-        },
-        {
-          "id": "international-golf-travel-market-igtm-antayla-2027-10",
-          "name": "International Golf Travel Market - IGTM",
-          "city": "Antayla",
-          "country": "Turkey",
-          "start_date": "2027-10-18",
-          "end_date": "2027-10-21"
-        },
-        {
-          "id": "carbon-capture-technology-expo-europe-hamburg-2027-10",
-          "name": "Carbon Capture Technology Expo Europe",
-          "city": "Hamburg",
-          "country": "Germany",
-          "start_date": "2027-10-19",
-          "end_date": "2027-10-21"
-        },
-        {
-          "id": "hydrogen-technology-expo-europe-hamburg-2027-10",
-          "name": "Hydrogen Technology Expo Europe",
-          "city": "Hamburg",
-          "country": "Germany",
-          "start_date": "2027-10-19",
-          "end_date": "2027-10-21"
-        },
-        {
-          "id": "east-africa-automotive-show-eaas-nairobi-2027-10",
-          "name": "East Africa Automotive Show - EAAS",
-          "city": "Nairobi",
-          "country": "Kenya",
-          "start_date": "2027-10-19",
-          "end_date": "2027-10-21"
-        },
-        {
-          "id": "ai-and-big-data-expo-europe-amsterdam-2027-10",
-          "name": "AI & Big Data Expo Europe",
-          "city": "Amsterdam",
-          "country": "Netherlands",
-          "start_date": "2027-10-19",
-          "end_date": "2027-10-20"
-        },
-        {
-          "id": "saudi-maritime-and-logistics-congress-jeddah-2027-10",
-          "name": "Saudi Maritime and Logistics Congress",
-          "city": "Jeddah",
-          "country": "Saudi Arabia",
-          "start_date": "2027-10-19",
-          "end_date": "2027-10-21"
-        },
-        {
-          "id": "greenbuild-international-conference-and-expo-chicago-il-2027-10",
-          "name": "Greenbuild International Conference & Expo",
-          "city": "Chicago, IL",
-          "country": "United States",
-          "start_date": "2027-10-19",
-          "end_date": "2027-10-22"
-        },
-        {
-          "id": "money20-20-las-vegas-nv-2027-10",
-          "name": "Money20/20",
-          "city": "Las Vegas, NV",
-          "country": "United States",
-          "start_date": "2027-10-19",
-          "end_date": "2027-10-21"
-        },
-        {
-          "id": "equip-exposition-louisville-ky-2027-10",
-          "name": "Equip Exposition",
-          "city": "Louisville, KY",
-          "country": "United States",
-          "start_date": "2027-10-19",
-          "end_date": "2027-10-22"
-        },
-        {
-          "id": "sunbelt-agricultural-exposition-moultrie-ga-2027-10",
-          "name": "Sunbelt Agricultural Exposition",
-          "city": "Moultrie, GA",
-          "country": "United States",
-          "start_date": "2027-10-19",
-          "end_date": "2027-10-21"
-        },
-        {
-          "id": "ad-tech-tokyo-tokyo-2027-10",
-          "name": "ad:tech Tokyo",
-          "city": "Tokyo",
-          "country": "Japan",
-          "start_date": "2027-10-20",
-          "end_date": "2027-10-22"
-        },
-        {
-          "id": "cosmetorium-cosmetic-and-personl-care-products-barcelona-2027-10",
-          "name": "COSMETORIUM - Cosmetic & Personl Care Products",
-          "city": "Barcelona",
-          "country": "Spain",
-          "start_date": "2027-10-20",
-          "end_date": "2027-10-21"
-        },
-        {
-          "id": "penang-signature-gold-gems-and-jewellery-fair-psg-penang-2027-10",
-          "name": "Penang Signature Gold, Gems & Jewellery Fair (PSG)",
-          "city": "Penang",
-          "country": "Malaysia",
-          "start_date": "2027-10-22",
-          "end_date": "2027-10-24"
-        },
-        {
-          "id": "electricity-transformation-canada-etc-toronto-on-2027-10",
-          "name": "Electricity Transformation Canada - ETC",
-          "city": "Toronto, ON",
-          "country": "Canada",
-          "start_date": "2027-10-25",
-          "end_date": "2027-10-27"
-        },
-        {
-          "id": "world-vaccine-congress-europe-lyon-2027-10",
-          "name": "World Vaccine Congress Europe",
-          "city": "Lyon",
-          "country": "France",
-          "start_date": "2027-10-25",
-          "end_date": "2027-10-27"
-        },
-        {
-          "id": "global-health-exhibition-riyadh-2027-10",
-          "name": "Global Health Exhibition",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2027-10-25",
-          "end_date": "2027-10-28"
-        },
-        {
-          "id": "new-jersey-school-boards-association-njsba-workshop-atlantic-city-nj-2027-10",
-          "name": "New Jersey School Boards Association - NJSBA Workshop",
-          "city": "Atlantic City, NJ",
-          "country": "United States",
-          "start_date": "2027-10-25",
-          "end_date": "2027-10-28"
-        },
-        {
-          "id": "toc-americas-terminal-operations-conference-panama-city-2027-10",
-          "name": "TOC Americas - Terminal Operations Conference",
-          "city": "Panama City",
-          "country": "Panama",
-          "start_date": "2027-10-26",
-          "end_date": "2027-10-28"
-        },
-        {
-          "id": "hr-tech-las-vegas-nv-2027-10",
-          "name": "HR Tech",
-          "city": "Las Vegas, NV",
-          "country": "United States",
-          "start_date": "2027-10-26",
-          "end_date": "2027-10-28"
-        },
-        {
-          "id": "american-society-of-human-genetics-ashg-nashville-tn-2027-10",
-          "name": "American Society of Human Genetics - ASHG",
-          "city": "Nashville, TN",
-          "country": "United States",
-          "start_date": "2027-10-26",
-          "end_date": "2027-10-30"
-        },
-        {
-          "id": "ctw-global-dubai-2027-10",
-          "name": "CTW Global",
-          "city": "Dubai",
-          "country": "United Arab Emirates",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-28"
-        },
-        {
-          "id": "project-management-institute-pmi-global-congress-denver-co-2027-10",
-          "name": "Project Management Institute - PMI Global Congress",
-          "city": "Denver, CO",
-          "country": "United States",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-30"
-        },
-        {
-          "id": "saudi-build-and-saudi-stone-riyadh-2027-11",
-          "name": "Saudi Build & Saudi Stone",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2027-11-01",
-          "end_date": "2027-11-04"
-        },
-        {
-          "id": "legalex-expo-and-conference-london-2027-11",
-          "name": "LegalEx Expo & Conference",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-11-02",
-          "end_date": "2027-11-02"
-        },
-        {
-          "id": "texas-build-expo-dallas-tx-2027-11",
-          "name": "Texas Build Expo",
-          "city": "Dallas, TX",
-          "country": "United States",
-          "start_date": "2027-11-03",
-          "end_date": "2027-11-04"
-        },
-        {
-          "id": "impressions-expo-the-imprinted-sportswear-show-ft-worth-tx-2027-11",
-          "name": "Impressions Expo - The Imprinted Sportswear Show",
-          "city": "Ft. Worth, TX",
-          "country": "United States",
-          "start_date": "2027-11-04",
-          "end_date": "2027-11-06"
-        },
-        {
-          "id": "climatech-riyadh-2027-11",
-          "name": "CLIMATECH",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2027-11-07",
-          "end_date": "2027-11-09"
-        },
-        {
-          "id": "solar-and-storage-live-riyadh-2027-11",
-          "name": "Solar & Storage LIVE",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2027-11-07",
-          "end_date": "2027-11-09"
-        },
-        {
-          "id": "healthcare-design-conference-savannah-ga-2027-11",
-          "name": "HEALTHCARE DESIGN CONFERENCE",
-          "city": "Savannah, GA",
-          "country": "United States",
-          "start_date": "2027-11-07",
-          "end_date": "2027-11-10"
-        },
-        {
-          "id": "move-middle-east-mobility-re-imagined-riyadh-2027-11",
-          "name": "MOVE Middle East - Mobility Re-Imagined",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2027-11-14",
-          "end_date": "2027-11-15"
-        },
-        {
-          "id": "seatrade-maritime-crew-connect-global-manila-2027-11",
-          "name": "Seatrade Maritime Crew Connect Global",
-          "city": "Manila",
-          "country": "Philippines",
-          "start_date": "2027-11-16",
-          "end_date": "2027-11-18"
-        },
-        {
-          "id": "sicurezza-milan-2027-11",
-          "name": "SICUREZZA",
-          "city": "Milan",
-          "country": "Italy",
-          "start_date": "2027-11-17",
-          "end_date": "2027-11-19"
-        },
-        {
-          "id": "die-mould-india-expo-mumbai-2028-02",
-          "name": "Die Mould India Expo",
-          "city": "Mumbai",
-          "country": "India",
-          "start_date": "2028-02-09",
-          "end_date": "2028-02-12"
-        },
-        {
-          "id": "beauty-east-africa-nairobi-2028-02",
-          "name": "Beauty East Africa",
-          "city": "Nairobi",
-          "country": "Kenya",
-          "start_date": "2028-02-15",
-          "end_date": "2028-02-17"
-        },
-        {
-          "id": "eaw-global-aqua-expo-new-delhi-2028-03",
-          "name": "EAW Global Aqua Expo",
-          "city": "New Delhi",
-          "country": "India",
-          "start_date": "2028-03-22",
-          "end_date": "2028-03-24"
-        },
-        {
-          "id": "elasia-international-exhibition-on-power-electrical-and-lighting-bengaluru-2028-04",
-          "name": "ELASIA - International Exhibition on Power, Electrical & Lighting",
-          "city": "Bengaluru",
-          "country": "India",
-          "start_date": "2028-04-28",
-          "end_date": "2028-05-01"
-        },
-        {
-          "id": "renewable-asia-and-energy-expo-bengaluru-2028-04",
-          "name": "Renewable Asia & Energy Expo",
-          "city": "Bengaluru",
-          "country": "India",
-          "start_date": "2028-04-28",
-          "end_date": "2028-05-01"
-        },
-        {
-          "id": "advanced-manufacturing-antwerp-2028-05",
-          "name": "Advanced Manufacturing",
-          "city": "Antwerp",
-          "country": "Belgium",
-          "start_date": "2028-05-10",
-          "end_date": "2028-05-11"
-        },
-        {
-          "id": "emex-trade-show-for-the-manufacturing-engineering-machinery-electronics-and-technology-industries-auckland-2028-05",
-          "name": "EMEX - trade show for the manufacturing, engineering, machinery, electronics and technology industries",
-          "city": "Auckland",
-          "country": "New Zealand",
-          "start_date": "2028-05-30",
-          "end_date": "2028-06-01"
-        },
-        {
-          "id": "aqua-nor-aquaculture-industry-and-nor-fishing-trondheim-2028-08",
-          "name": "Aqua-Nor Aquaculture Industry & Nor Fishing",
-          "city": "Trondheim",
-          "country": "Norway",
-          "start_date": "2028-08-22",
-          "end_date": "2028-08-24"
-        },
-        {
-          "id": "elmia-lastbil-international-truck-exhibition-jonkoping-2028-08",
-          "name": "Elmia Lastbil - International Truck Exhibition",
-          "city": "Jonkoping",
-          "country": "Sweden",
-          "start_date": "2028-08-23",
-          "end_date": "2028-08-26"
-        },
-        {
-          "id": "all-about-automation-zurich-2028-08",
-          "name": "All About Automation",
-          "city": "Zurich",
-          "country": "Switzerland",
-          "start_date": "2028-08-30",
-          "end_date": "2028-08-31"
-        },
-        {
-          "id": "glasstec-dusseldorf-2028-09",
-          "name": "glasstec",
-          "city": "Dusseldorf",
-          "country": "Germany",
-          "start_date": "2028-09-19",
-          "end_date": "2028-09-22"
-        },
-        {
-          "id": "sial-ipa-and-in-food-paris-2028-10",
-          "name": "SIAL, IPA and In-Food",
-          "city": "Paris",
-          "country": "France",
-          "start_date": "2028-10-22",
-          "end_date": "2028-10-26"
-        },
-        {
-          "id": "euroblech-hannover-hannover-2028-10",
-          "name": "EuroBLECH Hannover",
-          "city": "Hannover",
-          "country": "Germany",
-          "start_date": "2028-10-24",
-          "end_date": "2028-10-27"
-        },
-        {
-          "id": "scanautomatic-gothenburg-2028-10",
-          "name": "SCANAUTOMATIC",
-          "city": "Gothenburg",
-          "country": "Sweden",
-          "start_date": "2028-10-24",
-          "end_date": "2028-10-26"
-        },
-        {
-          "id": "process-teknik-gothenburg-2028-10",
-          "name": "Process Teknik",
-          "city": "Gothenburg",
-          "country": "Sweden",
-          "start_date": "2028-10-24",
-          "end_date": "2028-10-26"
-        },
-        {
-          "id": "skydd-security-exhibition-and-conference-stockholm-2028-10",
-          "name": "SKYDD - Security Exhibition & Conference",
-          "city": "Stockholm",
-          "country": "Sweden",
-          "start_date": "2028-10-24",
-          "end_date": "2028-10-26"
-        }
-      ],
-      "removed": [
-        {
-          "id": "ctw-global-dubai-2026-10",
-          "name": "CTW Global",
-          "city": "Dubai",
-          "country": "United Arab Emirates",
-          "start_date": "2026-10-27",
-          "end_date": "2026-10-28"
-        },
-        {
-          "id": "saudi-build-and-saudi-stone-riyadh-2026-11",
-          "name": "Saudi Build & Saudi Stone",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-02",
-          "end_date": "2026-11-05"
-        },
-        {
-          "id": "money-expo-qatar-doha-2026-11",
-          "name": "Money Expo Qatar",
-          "city": "Doha",
-          "country": "Qatar",
-          "start_date": "2026-11-07",
-          "end_date": "2026-11-08"
-        },
-        {
-          "id": "veggieworld-munchen-munich-2026-11",
-          "name": "VEGGIEWORLD MÜNCHEN",
-          "city": "Munich",
-          "country": "Germany",
-          "start_date": "2026-11-07",
-          "end_date": "2026-11-08"
-        },
-        {
-          "id": "seamless-payments-e-commerce-retail-riyadh-2026-11",
-          "name": "Seamless - Payments, e-commerce, Retail",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-09",
-          "end_date": "2026-11-10"
-        },
-        {
-          "id": "connected-world-riyadh-2026-11",
-          "name": "Connected World",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-09",
-          "end_date": "2026-11-10"
-        },
-        {
-          "id": "accounting-and-business-expo-ksa-riyadh-2026-11",
-          "name": "Accounting & Business Expo KSA",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-09",
-          "end_date": "2026-11-10"
-        },
-        {
-          "id": "aluminium-arabia-riyadh-2026-11",
-          "name": "Aluminium Arabia",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-11",
-          "end_date": "2026-11-12"
-        },
-        {
-          "id": "intersec-security-safety-and-protection-exhibition-riyadh-2026-11",
-          "name": "Intersec - Security, Safety & Protection Exhibition",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-16",
-          "end_date": "2026-11-18"
-        },
-        {
-          "id": "paper-arabia-dubai-2026-11",
-          "name": "Paper Arabia",
-          "city": "Dubai",
-          "country": "United Arab Emirates",
-          "start_date": "2026-11-16",
-          "end_date": "2026-11-18"
-        },
-        {
-          "id": "graintech-india-gandhinagar-2026-11",
-          "name": "GrainTech India",
-          "city": "Gandhinagar",
-          "country": "India",
-          "start_date": "2026-11-20",
-          "end_date": "2026-11-22"
-        },
-        {
-          "id": "climatech-riyadh-2026-11",
-          "name": "CLIMATECH",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-23",
-          "end_date": "2026-11-25"
-        },
-        {
-          "id": "solar-and-storage-live-riyadh-2026-11",
-          "name": "Solar & Storage LIVE",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-23",
-          "end_date": "2026-11-25"
-        },
-        {
-          "id": "move-middle-east-mobility-re-imagined-riyadh-2026-11",
-          "name": "MOVE Middle East - Mobility Re-Imagined",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-23",
-          "end_date": "2026-11-25"
-        },
-        {
-          "id": "mast-europe-maritime-air-systems-and-technology-valletta-2026-11",
-          "name": "MAST Europe - Maritime/Air Systems & Technology",
-          "city": "Valletta",
-          "country": "Malta",
-          "start_date": "2026-11-25",
-          "end_date": "2026-11-27"
-        },
-        {
-          "id": "global-sources-saudi-arabia-expo-riyadh-2026-11",
-          "name": "Global Sources Saudi Arabia Expo",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-02"
-        },
-        {
-          "id": "motor-bike-expo-verona-2027-01",
-          "name": "MOTOR BIKE EXPO",
-          "city": "Verona",
-          "country": "Italy",
-          "start_date": "2027-01-22",
-          "end_date": "2027-01-24"
-        },
-        {
-          "id": "the-battery-show-south-atlanta-ga-2027-04",
-          "name": "The Battery Show South",
-          "city": "Atlanta, GA",
-          "country": "United States",
-          "start_date": "2027-04-21",
-          "end_date": "2027-04-22"
-        },
-        {
-          "id": "las-vegas-travel-agent-forum-las-vegas-nv-2027-04",
-          "name": "Las Vegas Travel Agent Forum",
-          "city": "Las Vegas, NV",
-          "country": "United States",
-          "start_date": "2027-04-21",
-          "end_date": "2027-04-24"
-        },
-        {
-          "id": "the-baby-show-birmingham-birmingham-2027-05",
-          "name": "THE BABY SHOW - BIRMINGHAM",
-          "city": "Birmingham",
-          "country": "United Kingdom",
-          "start_date": "2027-05-07",
-          "end_date": "2027-05-09"
-        },
-        {
-          "id": "decorex-cape-cape-town-2027-06",
-          "name": "Decorex Cape",
-          "city": "Cape Town",
-          "country": "South Africa",
-          "start_date": "2027-06-03",
-          "end_date": "2027-06-06"
-        },
-        {
-          "id": "agricultural-and-applied-economics-association-aaea-annual-meeting-philadelphia-pa-2027-07",
-          "name": "Agricultural & Applied Economics Association - AAEA Annual Meeting",
-          "city": "Philadelphia, PA",
-          "country": "United States",
-          "start_date": "2027-07-25",
-          "end_date": "2027-07-27"
-        },
-        {
-          "id": "ess-environmental-services-and-solutions-expo-birmingham-2027-09",
-          "name": "ESS - ENVIRONMENTAL SERVICES & SOLUTIONS EXPO",
-          "city": "Birmingham",
-          "country": "United Kingdom",
-          "start_date": "2027-09-15",
-          "end_date": "2027-09-16"
-        },
-        {
-          "id": "sicurezza-international-security-exhibition-milan-2027-11",
-          "name": "SiCUREZZA - International Security Exhibition",
-          "city": "Milan",
-          "country": "Italy",
-          "start_date": "2027-11-17",
-          "end_date": "2027-11-19"
-        },
-        {
-          "id": "diemould-india-mumbai-2028-02",
-          "name": "DieMould India",
-          "city": "Mumbai",
-          "country": "India",
-          "start_date": "2028-02-09",
-          "end_date": "2028-02-12"
-        },
-        {
-          "id": "advanced-manufacturing-belgium-antwerp-2028-05",
-          "name": "ADVANCED MANUFACTURING - BELGIUM",
-          "city": "Antwerp",
-          "country": "Belgium",
-          "start_date": "2028-05-10",
-          "end_date": "2028-05-11"
-        },
-        {
-          "id": "skydd-stockholm-2028-10",
-          "name": "Skydd",
-          "city": "Stockholm",
-          "country": "Sweden",
-          "start_date": "2028-10-24",
-          "end_date": "2028-10-26"
-        }
-      ],
-      "changed": [
-        {
-          "id": "world-vaccine-congress-europe-amsterdam-2026-10",
-          "name": "WORLD VACCINE CONGRESS EUROPE",
-          "city": "Amsterdam",
-          "country": "Netherlands",
-          "from": {
-            "start": "2026-10-19",
-            "end": "2026-10-21"
-          },
-          "to": {
-            "start": "2026-10-16",
-            "end": "2026-10-19"
-          }
-        },
-        {
-          "id": "canadian-western-agribition-regina-sk-2026-11",
-          "name": "Canadian Western Agribition",
-          "city": "Regina, SK",
-          "country": "Canada",
-          "from": {
-            "start": "2026-11-23",
-            "end": "2026-11-28"
-          },
-          "to": {
-            "start": "2026-11-25",
-            "end": "2026-11-28"
-          }
-        },
-        {
-          "id": "matka-nordic-travel-fair-helsinki-2027-01",
-          "name": "Matka Nordic Travel Fair",
-          "city": "Helsinki",
-          "country": "Finland",
-          "from": {
-            "start": "2027-01-20",
-            "end": "2027-01-24"
-          },
-          "to": {
-            "start": "2027-01-21",
-            "end": "2027-01-24"
-          }
-        },
-        {
-          "id": "whx-tech-dubai-2027-01",
-          "name": "WHX Tech",
-          "city": "Dubai",
-          "country": "United Arab Emirates",
-          "from": {
-            "start": "2027-01-26",
-            "end": "2027-01-29"
-          },
-          "to": {
-            "start": "2027-01-26",
-            "end": "2027-01-28"
-          }
-        },
-        {
-          "id": "wildland-urban-interface-new-fire-frontiers-wui-austin-tx-2027-03",
-          "name": "Wildland Urban Interface - New Fire Frontiers - WUI",
-          "city": "Austin, TX",
-          "country": "United States",
-          "from": {
-            "start": "2027-03-25",
-            "end": "2027-03-27"
-          },
-          "to": {
-            "start": "2027-03-23",
-            "end": "2027-03-25"
-          }
-        },
-        {
-          "id": "national-institute-of-pension-administrators-nipa-nafe-las-vegas-nv-2027-04",
-          "name": "National Institute of Pension Administrators - NIPA NAFE",
-          "city": "Las Vegas, NV",
-          "country": "United States",
-          "from": {
-            "start": "2027-04-25",
-            "end": "2027-04-28"
-          },
-          "to": {
-            "start": "2027-04-26",
-            "end": "2027-04-29"
-          }
-        },
-        {
-          "id": "indus-tech-machine-tools-and-automation-expo-kolkata-2027-04",
-          "name": "INDUS-tech Machine Tools & Automation Expo",
-          "city": "Kolkata",
-          "country": "India",
-          "from": {
-            "start": "2027-04-23",
-            "end": "2027-04-26"
-          },
-          "to": {
-            "start": "2027-04-30",
-            "end": "2027-05-03"
-          }
-        },
-        {
-          "id": "isk-sodex-hvak-and-refrigeration-exhibition-istanbul-2027-10",
-          "name": "ISK-SODEX - HVAK & Refrigeration Exhibition",
-          "city": "Istanbul",
-          "country": "Turkey",
-          "from": {
-            "start": "2027-10-20",
-            "end": "2027-10-23"
-          },
-          "to": {
-            "start": "2027-10-19",
-            "end": "2027-10-22"
-          }
-        },
-        {
-          "id": "philippines-ports-and-shipping-manila-2028-02",
-          "name": "Philippines Ports & Shipping",
-          "city": "Manila",
-          "country": "Philippines",
-          "from": {
-            "start": "2028-02-22",
-            "end": "2028-02-24"
-          },
-          "to": {
-            "start": "2028-02-15",
-            "end": "2028-02-17"
-          }
-        }
-      ],
-      "counts": {
-        "added": 168,
-        "removed": 27,
-        "changed": 9,
-        "ended": 143
       }
     }
   ]

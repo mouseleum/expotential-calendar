@@ -55,13 +55,6 @@
       "to": "United States"
     },
     {
-      "id": "ieee-energy-conversion-congress-and-expo-ecce-providence-ri-2027-09",
-      "name": "IEEE Energy Conversion Congress & Expo - ECCE",
-      "city": "Providence, RI",
-      "from": "Canada",
-      "to": "United States"
-    },
-    {
       "id": "hospital-management-asia-hma-kuala-lumpur-2027-08",
       "name": "Hospital Management Asia - HMA",
       "city": "Kuala Lumpur",
@@ -134,94 +127,376 @@
   ],
   "newly_merged": [
     {
-      "from": "TRENDZ NAJAAR",
-      "from_id": "trendz-najaar-gorinchem-2027-01",
-      "into": "TRENDZ/SHOWUP",
-      "into_id": "trendz-showup-gorinchem-2027-01"
+      "from": "STUDYRAMA MASTERS AND MBA FAIR IN PARIS",
+      "from_id": "studyrama-masters-and-mba-fair-in-paris-paris-2026-12",
+      "into": "SALON STUDYRAMA DE LA POURSUITE D’ÉTUDES ET MASTERS DE PARIS",
+      "into_id": "salon-studyrama-de-la-poursuite-d-etudes-et-masters-de-paris-paris-2026-12"
     },
     {
-      "from": "CADEAUX LEIPZIG",
-      "from_id": "cadeaux-leipzig-leipzig-2027-02",
-      "into": "CADEAUX Leipzig, Comfortex, Midora",
-      "into_id": "cadeaux-leipzig-comfortex-midora-leipzig-2027-02"
+      "from": "Formex",
+      "from_id": "formex-stockholm-2027-01",
+      "into": "FORMEX - Design, Interiors, Giftware",
+      "into_id": "formex-design-interiors-giftware-stockholm-2027-01"
     },
     {
-      "from": "EXPOSANITÀ",
-      "from_id": "exposanita-bologna-2027-04",
-      "into": "Exposanita - Health Care",
-      "into_id": "exposanita-health-care-bologna-2027-04"
+      "from": "GOLF UND WELLNESSREISEN",
+      "from_id": "golf-und-wellnessreisen-stuttgart-2027-01",
+      "into": "Golf & WellnessReisen",
+      "into_id": "golf-and-wellnessreisen-stuttgart-2027-01"
     },
     {
-      "from": "FIA LISBOA",
-      "from_id": "fia-lisboa-lisbon-2027-06",
-      "into": "International Handicraft Exhibition - FIA",
-      "into_id": "international-handicraft-exhibition-fia-lisbon-2027-06"
+      "from": "MOSTRA ROTA",
+      "from_id": "mostra-rota-athens-2027-01",
+      "into": "Mostra Rota - Home & Decoration",
+      "into_id": "mostra-rota-home-and-decoration-athens-2027-01"
     },
     {
-      "from": "POWDERMET",
-      "from_id": "powdermet-buffalo-ny-2027-06",
-      "into": "PowderMet - MPIF",
-      "into_id": "powdermet-mpif-buffalo-ny-2027-06"
+      "from": "FASTFOOD & CAFÉ & RESTAURANT EXPO - STOCKHOLM",
+      "from_id": "fastfood-and-cafe-and-restaurant-expo-stockholm-stockholm-2027-02",
+      "into": "Fast Food & Cafe & Restaurant Expo",
+      "into_id": "fast-food-and-cafe-and-restaurant-expo-stockholm-2027-02"
     },
     {
-      "from": "IBF - ITALIAN BIKE FESTIVAL",
-      "from_id": "ibf-italian-bike-festival-rimini-2027-09",
-      "into": "IBF - International Bike Festival",
-      "into_id": "ibf-international-bike-festival-rimini-2027-09"
+      "from": "BATIBOUW",
+      "from_id": "batibouw-brussels-2027-02",
+      "into": "Batibouw - Building & Construction",
+      "into_id": "batibouw-building-and-construction-brussels-2027-02"
     },
     {
-      "from": "ESMO Congress 2027",
-      "from_id": "esmo-congress-2027-barcelona-2027-09",
-      "into": "European Society for Medical Oncology - ESMO Annual Congress",
-      "into_id": "european-society-for-medical-oncology-esmo-annual-congress-barcelona-2027-09"
+      "from": "MICAM MILANO",
+      "from_id": "micam-milano-milan-2027-02",
+      "into": "Milano Fashion & Jewels Exhibition - MFJ",
+      "into_id": "milano-fashion-and-jewels-exhibition-mfj-milan-2027-02"
     },
     {
-      "from": "TEAMS",
-      "from_id": "teams-milwaukee-wi-2027-10",
-      "into": "TEAMS Conference & Expo - Travel, Events And Management in Sports",
-      "into_id": "teams-conference-and-expo-travel-events-and-management-in-sports-milwaukee-wi-2027-10"
+      "from": "MIPEL",
+      "from_id": "mipel-milan-2027-02",
+      "into": "MIPEL - The Bag Show",
+      "into_id": "mipel-the-bag-show-milan-2027-02"
     },
     {
-      "from": "AAPEX",
-      "from_id": "aapex-las-vegas-nv-2027-11",
-      "into": "AAPEX (Automotive Aftermarket Products Expo)",
-      "into_id": "aapex-automotive-aftermarket-products-expo-las-vegas-nv-2027-11"
+      "from": "LINEAPELLE",
+      "from_id": "lineapelle-milan-2027-02",
+      "into": "LINEAPELLE - International Exhibition of Leather",
+      "into_id": "lineapelle-international-exhibition-of-leather-milan-2027-02"
     },
     {
-      "from": "BUILD EXPO USA - LOS ANGELES",
-      "from_id": "build-expo-usa-los-angeles-los-angeles-ca-2027-11",
-      "into": "Build Expo",
-      "into_id": "build-expo-los-angeles-ca-2027-11"
+      "from": "ACCESS MASTERS - MILAN",
+      "from_id": "access-masters-milan-milan-2027-03",
+      "into": "ACCESS MBA - MILANO",
+      "into_id": "access-mba-milano-milan-2027-03"
     },
     {
-      "from": "THE SMOKY MOUNTAIN GIFT SHOW",
-      "from_id": "the-smoky-mountain-gift-show-gatlinburg-tn-2027-11",
-      "into": "Smoky Mountain Gift Show",
-      "into_id": "smoky-mountain-gift-show-gatlinburg-tn-2027-11"
+      "from": "MERCEDES-BENZ FASHION WEEK MADRID",
+      "from_id": "mercedes-benz-fashion-week-madrid-madrid-2027-03",
+      "into": "Mercedes-Benz Fashion Week - MBFW Madrid",
+      "into_id": "mercedes-benz-fashion-week-mbfw-madrid-madrid-2027-03"
     },
     {
-      "from": "NORDENTAL",
-      "from_id": "nordental-lillestr-m-2027-11",
-      "into": "Nordental",
-      "into_id": "nordental-lillestrom-2027-11"
+      "from": "PERFORMANCE DAYS - MUNICH",
+      "from_id": "performance-days-munich-munich-2027-03",
+      "into": "PERFORMANCE DAYS Functional Fabric Fair",
+      "into_id": "performance-days-functional-fabric-fair-munich-2027-03"
     },
     {
-      "from": "THE FINNISH DENTAL CONGRESS AND EXHIBITION",
-      "from_id": "the-finnish-dental-congress-and-exhibition-helsinki-2027-11",
-      "into": "Finnish Dental Congress & Exhibition",
-      "into_id": "finnish-dental-congress-and-exhibition-helsinki-2027-11"
+      "from": "Istanbul Jewelry Show",
+      "from_id": "istanbul-jewelry-show-istanbul-2027-03",
+      "into": "IJS Istanbul Jewelry Show",
+      "into_id": "ijs-istanbul-jewelry-show-istanbul-2027-03"
     },
     {
-      "from": "OCCUPATIONAL THERAPY SHOW",
-      "from_id": "occupational-therapy-show-birmingham-2027-11",
-      "into": "Occupational Therapy Show - The OT Show",
-      "into_id": "occupational-therapy-show-the-ot-show-birmingham-2027-11"
+      "from": "THE NATIONAL WEDDING SHOW - LONDON - EXCEL",
+      "from_id": "the-national-wedding-show-london-excel-london-2027-04",
+      "into": "The National Wedding Show",
+      "into_id": "the-national-wedding-show-london-2027-04"
     },
     {
-      "from": "EXPODENTAL MADRID",
-      "from_id": "expodental-madrid-madrid-2028-03",
-      "into": "Expodental - International Dental Equipment, Supplies and Services Show",
-      "into_id": "expodental-international-dental-equipment-supplies-and-services-show-madrid-2028-03"
+      "from": "FUTURE LABS LIVE - EUROPE",
+      "from_id": "future-labs-live-europe-amsterdam-2027-04",
+      "into": "EULab Live",
+      "into_id": "eulab-live-amsterdam-2027-04"
+    },
+    {
+      "from": "MCM COMIC CON - LONDON",
+      "from_id": "mcm-comic-con-london-london-2027-05",
+      "into": "MCM London Comic Con",
+      "into_id": "mcm-london-comic-con-london-2027-05"
+    },
+    {
+      "from": "YACHTING FESTIVAL DE CANNES",
+      "from_id": "yachting-festival-de-cannes-cannes-2027-09",
+      "into": "Yachting Festival Cannes",
+      "into_id": "yachting-festival-cannes-cannes-2027-09"
+    },
+    {
+      "from": "KIND + JUGEND",
+      "from_id": "kind-jugend-cologne-2027-09",
+      "into": "Kind + Jugend (Baby to Teenager Fair)",
+      "into_id": "kind-jugend-baby-to-teenager-fair-cologne-2027-09"
+    },
+    {
+      "from": "BRIDAL WEEK HARROGATE",
+      "from_id": "bridal-week-harrogate-harrogate-2027-09",
+      "into": "Bridal Week - Bridal Fashion Event",
+      "into_id": "bridal-week-bridal-fashion-event-harrogate-2027-09"
+    },
+    {
+      "from": "INTERSUPPLY",
+      "from_id": "intersupply-dortmund-2027-09",
+      "into": "InterTabac & InterSupply - Tobacco Goods",
+      "into_id": "intertabac-and-intersupply-tobacco-goods-dortmund-2027-09"
+    },
+    {
+      "from": "INTERTABAC",
+      "from_id": "intertabac-dortmund-2027-09",
+      "into": "InterTabac & InterSupply - Tobacco Goods",
+      "into_id": "intertabac-and-intersupply-tobacco-goods-dortmund-2027-09"
+    },
+    {
+      "from": "ZUKUNFT PERSONAL EUROPE",
+      "from_id": "zukunft-personal-europe-cologne-2027-09",
+      "into": "ZUKUNFT Personal - Human Resources Management",
+      "into_id": "zukunft-personal-human-resources-management-cologne-2027-09"
+    },
+    {
+      "from": "THE YACHT MARKET.COM SOUTHAMPTON BOAT SHOW",
+      "from_id": "the-yacht-market-com-southampton-boat-show-southampton-2027-09",
+      "into": "Southampton Boat Show",
+      "into_id": "southampton-boat-show-southampton-2027-09"
+    },
+    {
+      "from": "SOLAR & STORAGE LIVE - EUROPE - UK - BIRMINGHAM",
+      "from_id": "solar-and-storage-live-europe-uk-birmingham-birmingham-2027-09",
+      "into": "Solar & Storage LIVE",
+      "into_id": "solar-and-storage-live-birmingham-2027-09"
+    },
+    {
+      "from": "TECHNOLOGY FOR MARKETING - LONDON",
+      "from_id": "technology-for-marketing-london-london-2027-09",
+      "into": "Technology For Marketing - TFM",
+      "into_id": "technology-for-marketing-tfm-london-2027-09"
+    },
+    {
+      "from": "BAUEN & MODERNISIEREN ZÜRICH",
+      "from_id": "bauen-and-modernisieren-zurich-zurich-2027-09",
+      "into": "Bauen & Moderniseiren",
+      "into_id": "bauen-and-moderniseiren-zurich-2027-09"
+    },
+    {
+      "from": "ELEKTRO FACHHANDELSTAGE",
+      "from_id": "elektro-fachhandelstage-linz-2027-09",
+      "into": "Elektrofachhandelstage",
+      "into_id": "elektrofachhandelstage-linz-2027-09"
+    },
+    {
+      "from": "CERSAIE",
+      "from_id": "cersaie-bologna-2027-09",
+      "into": "Cersaie - Ceramic Tiles & Bathroom Fixtures",
+      "into_id": "cersaie-ceramic-tiles-and-bathroom-fixtures-bologna-2027-09"
+    },
+    {
+      "from": "Big Data & AI 2027",
+      "from_id": "big-data-and-ai-2027-paris-2027-09",
+      "into": "Big Data & AI Paris",
+      "into_id": "big-data-and-ai-paris-paris-2027-09"
+    },
+    {
+      "from": "GRAND DESIGNS LIVE - BIRMINGHAM",
+      "from_id": "grand-designs-live-birmingham-birmingham-2027-10",
+      "into": "Grand Designs Live - Exhibition",
+      "into_id": "grand-designs-live-exhibition-birmingham-2027-10"
+    },
+    {
+      "from": "INCODA",
+      "from_id": "incoda-gorinchem-2027-10",
+      "into": "InCoDa - Interieur Collectie Dagen - Window Coverings, Flooring, Wall Covering & Upholstery",
+      "into_id": "incoda-interieur-collectie-dagen-window-coverings-flooring-wall-covering-and-upholstery-gorinchem-2027-10"
+    },
+    {
+      "from": "IFTM - TOP RESA",
+      "from_id": "iftm-top-resa-paris-2027-10",
+      "into": "IFTM - Top Resa - International French Travel Market",
+      "into_id": "iftm-top-resa-international-french-travel-market-paris-2027-10"
+    },
+    {
+      "from": "CONXEMAR",
+      "from_id": "conxemar-vigo-2027-10",
+      "into": "CONXEMAR - Int'l Frozen Seafood Products Exhibition",
+      "into_id": "conxemar-int-l-frozen-seafood-products-exhibition-vigo-2027-10"
+    },
+    {
+      "from": "Fruit Attraction 2027",
+      "from_id": "fruit-attraction-2027-madrid-2027-10",
+      "into": "Fruit Attraction - Trade Fair for the Fruit & Vegetable Industry",
+      "into_id": "fruit-attraction-trade-fair-for-the-fruit-and-vegetable-industry-madrid-2027-10"
+    },
+    {
+      "from": "WORLD AVIATION FESTIVAL",
+      "from_id": "world-aviation-festival-lisbon-2027-10",
+      "into": "World Aviation Festival - WAF",
+      "into_id": "world-aviation-festival-waf-lisbon-2027-10"
+    },
+    {
+      "from": "WM WERKSTATTMESSE - MÜNCHEN",
+      "from_id": "wm-werkstattmesse-munchen-munich-2027-10",
+      "into": "The Munich Show - Mineralientage Munchen",
+      "into_id": "the-munich-show-mineralientage-munchen-munich-2027-10"
+    },
+    {
+      "from": "INTERGEO",
+      "from_id": "intergeo-frankfurt-2027-10",
+      "into": "Intergeo - Goedesy, Geo Information & Land Management",
+      "into_id": "intergeo-goedesy-geo-information-and-land-management-frankfurt-2027-10"
+    },
+    {
+      "from": "ALL ABOUT AUTOMATION - DUSSELDORF",
+      "from_id": "all-about-automation-dusseldorf-dusseldorf-2027-10",
+      "into": "All About Automation",
+      "into_id": "all-about-automation-dusseldorf-2027-10"
+    },
+    {
+      "from": "INOUT EXPO - THE HOSPITALITY COMMUNITY",
+      "from_id": "inout-expo-the-hospitality-community-rimini-2027-10",
+      "into": "InOut: the event dedicated to the contract and hospitality world.",
+      "into_id": "inout-the-event-dedicated-to-the-contract-and-hospitality-world-rimini-2027-10"
+    },
+    {
+      "from": "MIP JUNIOR",
+      "from_id": "mip-junior-cannes-2027-10",
+      "into": "MIPJunior",
+      "into_id": "mipjunior-cannes-2027-10"
+    },
+    {
+      "from": "ROUTES WORLD",
+      "from_id": "routes-world-barcelona-2027-10",
+      "into": "Routes World (Aviaiton)",
+      "into_id": "routes-world-aviaiton-barcelona-2027-10"
+    },
+    {
+      "from": "SICAM",
+      "from_id": "sicam-pordenone-2027-10",
+      "into": "SICAM - Furniture Industry",
+      "into_id": "sicam-furniture-industry-pordenone-2027-10"
+    },
+    {
+      "from": "TIS - TOURISM INFORMATION SUMMIT",
+      "from_id": "tis-tourism-information-summit-seville-2027-10",
+      "into": "TIS - Tourism Innovation Summit",
+      "into_id": "tis-tourism-innovation-summit-seville-2027-10"
+    },
+    {
+      "from": "SPIEL",
+      "from_id": "spiel-essen-2027-10",
+      "into": "Spiel Essen - International Spieltage - Game Forum",
+      "into_id": "spiel-essen-international-spieltage-game-forum-essen-2027-10"
+    },
+    {
+      "from": "ITCS – TECH-KONFERENZ, KARRIEREMESSE & FESTIVAL - MÜNCHEN",
+      "from_id": "itcs-tech-konferenz-karrieremesse-and-festival-munchen-munich-2027-10",
+      "into": "The Munich Show - Mineralientage Munchen",
+      "into_id": "the-munich-show-mineralientage-munchen-munich-2027-10"
+    },
+    {
+      "from": "LOGISTICS & AUTOMATION - MADRID",
+      "from_id": "logistics-and-automation-madrid-madrid-2027-10",
+      "into": "EMPACK and Logistics & Automation",
+      "into_id": "empack-and-logistics-and-automation-madrid-2027-10"
+    },
+    {
+      "from": "SALON DU CHOCOLAT - PARIS",
+      "from_id": "salon-du-chocolat-paris-paris-2027-10",
+      "into": "The Salon du Chocolat Paris",
+      "into_id": "the-salon-du-chocolat-paris-paris-2027-10"
+    },
+    {
+      "from": "CONSUMENTA NÜRNBERG",
+      "from_id": "consumenta-nurnberg-nuremberg-2027-10",
+      "into": "iENA Nurnberg Ideas-Inventions-Products",
+      "into_id": "iena-nurnberg-ideas-inventions-products-nuremberg-2027-11"
+    },
+    {
+      "from": "BUILDING GREEN COPENHAGEN",
+      "from_id": "building-green-copenhagen-copenhagen-2027-11",
+      "into": "Building Green CPH",
+      "into_id": "building-green-cph-copenhagen-2027-11"
+    },
+    {
+      "from": "ADVANCED MANUFACTURING - MADRID",
+      "from_id": "advanced-manufacturing-madrid-madrid-2027-11",
+      "into": "Advanced Manufacturing - MetalMadrid, Composites, Robomatica",
+      "into_id": "advanced-manufacturing-metalmadrid-composites-robomatica-madrid-2027-11"
+    },
+    {
+      "from": "COMPOSITES SPAIN",
+      "from_id": "composites-spain-madrid-2027-11",
+      "into": "Advanced Manufacturing - MetalMadrid, Composites, Robomatica",
+      "into_id": "advanced-manufacturing-metalmadrid-composites-robomatica-madrid-2027-11"
+    },
+    {
+      "from": "METALMADRID",
+      "from_id": "metalmadrid-madrid-2027-11",
+      "into": "Advanced Manufacturing - MetalMadrid, Composites, Robomatica",
+      "into_id": "advanced-manufacturing-metalmadrid-composites-robomatica-madrid-2027-11"
+    },
+    {
+      "from": "ADVANCED ENGINEERING - BIRMINGHAM",
+      "from_id": "advanced-engineering-birmingham-birmingham-2027-11",
+      "into": "Advanced Engineering",
+      "into_id": "advanced-engineering-birmingham-2027-11"
+    },
+    {
+      "from": "ALLES FÜR DEN GAST",
+      "from_id": "alles-fur-den-gast-salzburg-2027-11",
+      "into": "Alles fur den Gast: Catering, Restaurant & Hotel Trade",
+      "into_id": "alles-fur-den-gast-catering-restaurant-and-hotel-trade-salzburg-2027-11"
+    },
+    {
+      "from": "FMB MESSE",
+      "from_id": "fmb-messe-bad-salzuflen-2027-11",
+      "into": "FMB - Mechanical Engineering Exhibition",
+      "into_id": "fmb-mechanical-engineering-exhibition-bad-salzuflen-2027-11"
+    },
+    {
+      "from": "TOURISTIK & CARAVANING",
+      "from_id": "touristik-and-caravaning-leipzig-2027-11",
+      "into": "Touristik & Caravaning Leipzig",
+      "into_id": "touristik-and-caravaning-leipzig-leipzig-2027-11"
+    },
+    {
+      "from": "FAMILY & HOME",
+      "from_id": "family-and-home-stuttgart-2027-11",
+      "into": "Familie & Heim (Family & Home)",
+      "into_id": "familie-and-heim-family-and-home-stuttgart-2027-11"
+    },
+    {
+      "from": "SPIELEMESSE",
+      "from_id": "spielemesse-stuttgart-2027-11",
+      "into": "Spielemesse - Game Fair",
+      "into_id": "spielemesse-game-fair-stuttgart-2027-11"
+    },
+    {
+      "from": "BOOT & FUN BERLIN",
+      "from_id": "boot-and-fun-berlin-berlin-2027-11",
+      "into": "Boat & Fun",
+      "into_id": "boat-and-fun-berlin-2027-11"
+    },
+    {
+      "from": "ITCS – TECH-KONFERENZ, KARRIEREMESSE & FESTIVAL - FRANKFURT",
+      "from_id": "itcs-tech-konferenz-karrieremesse-and-festival-frankfurt-frankfurt-2027-11",
+      "into": "Space Tech Expo Europe",
+      "into_id": "space-tech-expo-europe-frankfurt-2027-11"
+    },
+    {
+      "from": "WOOD PRODUCTS & TECHNOLOGY",
+      "from_id": "wood-products-and-technology-gothenburg-2028-08",
+      "into": "Wood Products & Technology Exhibition -",
+      "into_id": "wood-products-and-technology-exhibition-gothenburg-2028-08"
+    },
+    {
+      "from": "EMPACK GHENT",
+      "from_id": "empack-ghent-ghent-2028-09",
+      "into": "EMPACK",
+      "into_id": "empack-gent-2028-09"
     }
   ]
 }

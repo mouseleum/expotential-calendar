@@ -1,16 +1,16 @@
 {
   "venue_id": "eventseye",
-  "scraped_at": "2026-12-07T16:36:15.911Z",
+  "scraped_at": "2026-12-14T21:56:45.454Z",
   "source_url": "https://www.eventseye.com",
   "countries": {
-    "United States": 1056,
-    "Austria": 78,
-    "Belgium": 92,
+    "United States": 1069,
+    "Austria": 79,
+    "Belgium": 93,
     "Denmark": 26,
     "Finland": 55,
-    "France": 773,
-    "Germany": 611,
-    "Greece": 48,
+    "France": 819,
+    "Germany": 615,
+    "Greece": 50,
     "Ireland": 13,
     "Italy": 313,
     "Luxembourg": 5,
@@ -18,11 +18,11 @@
     "Monaco": 8,
     "Netherlands": 110,
     "Norway": 24,
-    "Portugal": 41,
-    "Spain": 188,
+    "Portugal": 42,
+    "Spain": 195,
     "Sweden": 97,
-    "Switzerland": 89,
-    "United Kingdom": 361
+    "Switzerland": 90,
+    "United Kingdom": 372
   },
   "events": [
     {
@@ -492,30 +492,6 @@
       "website": "http://rkshows.com/events/category/tennessee",
       "detail_url": "https://www.eventseye.com/fairs/f-clarksville-ga-gun-show-29792-1.html",
       "notes": "frequency: unknown"
-    },
-    {
-      "name": "RSNA",
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-03",
-      "city": "Chicago, IL",
-      "country": "United States",
-      "venue": "McCormick Place",
-      "industry": [],
-      "website": "http://www.rsna.org/Annual-Meeting",
-      "detail_url": "https://www.eventseye.com/fairs/f-rsna-14969-1.html",
-      "notes": "frequency: once a year"
-    },
-    {
-      "name": "FFANY MARKET WEEK",
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-04",
-      "city": "New York, NY",
-      "country": "United States",
-      "venue": "Warwick New York Hotel",
-      "industry": [],
-      "website": "http://ffany.org/dates-and-information",
-      "detail_url": "https://www.eventseye.com/fairs/f-ffany-market-week-13975-1.html",
-      "notes": "frequency: once a year"
     },
     {
       "name": "INTERNATIONAL CONFERENCE ON OPTICAL FIBRE SENSORS",
@@ -4430,6 +4406,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "CNY BOAT SHOW",
+      "start_date": "2027-02-18",
+      "end_date": "2027-02-21",
+      "city": "Syracuse, NY",
+      "country": "United States",
+      "venue": "NYS Fairgrounds - Syracuse, NY",
+      "industry": [],
+      "website": "http://www.cnyboatshow.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-cny-boat-show-18494-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "DULUTH SPORT SHOW",
       "start_date": "2027-02-18",
       "end_date": "2027-02-21",
@@ -5136,6 +5124,18 @@
       "website": "http://babypalooza.com",
       "detail_url": "https://www.eventseye.com/fairs/f-baby-maternity-expo-phoenix-31395-1.html",
       "notes": "frequency: once a year"
+    },
+    {
+      "name": "CANTON GUN SHOW",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "city": "Canton, OH",
+      "country": "United States",
+      "venue": "Stark County Fairgrounds",
+      "industry": [],
+      "website": "http://ohiogunshows.com/wp/canton",
+      "detail_url": "https://www.eventseye.com/fairs/f-canton-gun-show-24459-1.html",
+      "notes": "frequency: twice a year"
     },
     {
       "name": "CLEVELAND BEREA GUN SHOW",
@@ -7867,7 +7867,7 @@
       "end_date": "2027-04-18",
       "city": "Plano, TX",
       "country": "United States",
-      "venue": "Dallas/Plano Marriott at Legacy Town Center",
+      "venue": "Plano Event Center, Plano, TX",
       "industry": [],
       "website": "http://www.retroexpo.com",
       "detail_url": "https://www.eventseye.com/fairs/f-retro-expo-in-plano-tx-28224-1.html",
@@ -8315,6 +8315,18 @@
       "industry": [],
       "website": "http://www.franchiseshowinfo.com/las-vegas/visitor",
       "detail_url": "https://www.eventseye.com/fairs/f-the-franchise-expo-las-vegas-25767-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "THE MAKEUP SHOW - NYC",
+      "start_date": "2027-05-02",
+      "end_date": "2027-05-03",
+      "city": "New York, NY",
+      "country": "United States",
+      "venue": "Metropolitan Pavilion",
+      "industry": [],
+      "website": "http://www.themakeupshow.com/nyc",
+      "detail_url": "https://www.eventseye.com/fairs/f-the-makeup-show-nyc-31414-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -8975,6 +8987,18 @@
       "industry": [],
       "website": "http://www.nationalrestaurantshow.com",
       "detail_url": "https://www.eventseye.com/fairs/f-nra-show-2011-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "BUSINESS ANALYST WORLD - WASHINGTON",
+      "start_date": "2027-05-24",
+      "end_date": "2027-05-26",
+      "city": "Washington D.C.",
+      "country": "United States",
+      "venue": "The Westin Arlington Gateway",
+      "industry": [],
+      "website": "http://www.pmbaconferences.com/washington/home.html",
+      "detail_url": "https://www.eventseye.com/fairs/f-business-analyst-world-washington-21595-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -9902,6 +9926,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "LIFEST OSHKOSH",
+      "start_date": "2027-07-08",
+      "end_date": "2027-07-11",
+      "city": "Oshkosh, WI",
+      "country": "United States",
+      "venue": "Sunnyview Expo Center",
+      "industry": [],
+      "website": "http://lifest.com/oshkosh",
+      "detail_url": "https://www.eventseye.com/fairs/f-lifest-oshkosh-24106-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "QCON AI",
       "start_date": "2027-07-08",
       "end_date": "2027-07-09",
@@ -10274,6 +10310,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "NBJ SUMMIT",
+      "start_date": "2027-07-26",
+      "end_date": "2027-07-29",
+      "city": "Long Beach, CA",
+      "country": "United States",
+      "venue": "Terranea Resort",
+      "industry": [],
+      "website": "http://nbjsummit.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-nbj-summit-5325-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "AFFILIATE SUMMIT EAST",
       "start_date": "2027-07-27",
       "end_date": "2027-07-28",
@@ -10295,6 +10343,18 @@
       "industry": [],
       "website": "http://www.asishow.com",
       "detail_url": "https://www.eventseye.com/fairs/f-asi-show-chicago-24057-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "INTERSECT ASPEN",
+      "start_date": "2027-07-27",
+      "end_date": "2027-08-01",
+      "city": "Aspen, CO",
+      "country": "United States",
+      "venue": "Aspen Ice Garden",
+      "industry": [],
+      "website": "http://intersectaspen.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-intersect-aspen-23031-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -11366,6 +11426,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "UNTITLED ART - HOUSTON",
+      "start_date": "2027-10-01",
+      "end_date": "2027-10-03",
+      "city": "Houston, TX",
+      "country": "United States",
+      "venue": "George R. Brown Convention Center",
+      "industry": [],
+      "website": "http://untitledartfairs.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-untitled-art-houston-32884-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "ROCK ‘N’ ROLL SAN JOSE",
       "start_date": "2027-10-02",
       "end_date": "2027-10-03",
@@ -11387,6 +11459,18 @@
       "industry": [],
       "website": "http://www.themedtechconference.com",
       "detail_url": "https://www.eventseye.com/fairs/f-the-medtech-conference-17267-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "TITANIUM USA",
+      "start_date": "2027-10-03",
+      "end_date": "2027-10-05",
+      "city": "Chicago, IL",
+      "country": "United States",
+      "venue": null,
+      "industry": [],
+      "website": "http://titanium.org/events/event_list.asp",
+      "detail_url": "https://www.eventseye.com/fairs/f-titanium-usa-26421-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -11534,6 +11618,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "THE BATTERY SHOW - NORTH AMERICA",
+      "start_date": "2027-10-11",
+      "end_date": "2027-10-14",
+      "city": "Detroit, MI",
+      "country": "United States",
+      "venue": "Huntington Place Convention Center",
+      "industry": [],
+      "website": "http://www.thebatteryshow.com/en/home.html",
+      "detail_url": "https://www.eventseye.com/fairs/f-the-battery-show-north-america-26147-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "EMBEDDED WORLD NORTH AMERICA",
       "start_date": "2027-10-12",
       "end_date": "2027-10-14",
@@ -11651,6 +11747,18 @@
       "industry": [],
       "website": "http://www.teamsconference.com",
       "detail_url": "https://www.eventseye.com/fairs/f-teams-19318-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "TEAMS USA",
+      "start_date": "2027-10-18",
+      "end_date": "2027-10-21",
+      "city": "Milwaukee, WI",
+      "country": "United States",
+      "venue": null,
+      "industry": [],
+      "website": "http://www.teamsconference.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-teams-usa-30036-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -11819,6 +11927,18 @@
       "industry": [],
       "website": "http://alpha.win/event/napa-valley-ca",
       "detail_url": "https://www.eventseye.com/fairs/f-hits-championship-napa-valley-ca-fall-30118-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "THE FRANCHISE EXPO - TAMPA",
+      "start_date": "2027-10-23",
+      "end_date": "2027-10-24",
+      "city": "Tampa, FL",
+      "country": "United States",
+      "venue": "Tampa Convention Center",
+      "industry": [],
+      "website": "http://www.franchiseshowinfo.com/tampa/visitor",
+      "detail_url": "https://www.eventseye.com/fairs/f-the-franchise-expo-tampa-17636-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -12386,6 +12506,30 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "RSNA",
+      "start_date": "2027-11-14",
+      "end_date": "2027-11-18",
+      "city": "Chicago, IL",
+      "country": "United States",
+      "venue": "McCormick Place",
+      "industry": [],
+      "website": "http://www.rsna.org/Annual-Meeting",
+      "detail_url": "https://www.eventseye.com/fairs/f-rsna-14969-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SUPPLYSIDE GLOBAL",
+      "start_date": "2027-11-15",
+      "end_date": "2027-11-19",
+      "city": "Las Vegas, NV",
+      "country": "United States",
+      "venue": "Mandalay Bay Convention Center",
+      "industry": [],
+      "website": "http://www.supplysideglobal.com/en/home.html",
+      "detail_url": "https://www.eventseye.com/fairs/f-supplyside-global-32890-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "WESTEC",
       "start_date": "2027-11-16",
       "end_date": "2027-11-18",
@@ -12396,6 +12540,18 @@
       "website": "http://www.westeconline.com",
       "detail_url": "https://www.eventseye.com/fairs/f-westec-2853-1.html",
       "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "BIOMEDEVICE SILICON VALLEY",
+      "start_date": "2027-11-17",
+      "end_date": "2027-11-18",
+      "city": "Santa Clara, CA",
+      "country": "United States",
+      "venue": "Santa Clara Convention Center",
+      "industry": [],
+      "website": "http://www.biomedevicesiliconvalley.com/en/home.html",
+      "detail_url": "https://www.eventseye.com/fairs/f-biomedevice-silicon-valley-16550-1.html",
+      "notes": "frequency: once a year"
     },
     {
       "name": "KC HOLIDAY BOUTIQUE",
@@ -13344,6 +13500,18 @@
       "website": "http://astrad-austrokommunal.at",
       "detail_url": "https://www.eventseye.com/fairs/f-astrad-austrokommunal-32548-1.html",
       "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "SALZBURGER FESTSPIELE - SALZBURG FESTIVAL - FESTIVAL DE SALZBOURG",
+      "start_date": "2027-07-16",
+      "end_date": "2027-08-29",
+      "city": "Salzburg",
+      "country": "Austria",
+      "venue": "Messezentrum Salzburg (Salzburg Exhibition Centre)",
+      "industry": [],
+      "website": "http://www.salzburg.info/en/salzburg/salzburg-festival/salzburg-festival",
+      "detail_url": "https://www.eventseye.com/fairs/f-salzburger-festspiele-salzburg-festival-festival-de-salzbourg-30336-1.html",
+      "notes": "frequency: once a year"
     },
     {
       "name": "INTERNATIONALE GARTENBAUMESSE TULLN",
@@ -14738,6 +14906,18 @@
       "notes": "frequency: every 2 years"
     },
     {
+      "name": "INTRAFOOD",
+      "start_date": "2028-09-27",
+      "end_date": "2028-09-28",
+      "city": "Kortrijk",
+      "country": "Belgium",
+      "venue": "Kortrijk Xpo",
+      "industry": [],
+      "website": "http://www.intrafood.be/en/home",
+      "detail_url": "https://www.eventseye.com/fairs/f-intrafood-10860-1.html",
+      "notes": "frequency: every 2 years"
+    },
+    {
       "name": "POLAREXPO FISHING & HUNTING",
       "start_date": "2026-10-06",
       "end_date": "2026-10-08",
@@ -15722,18 +15902,6 @@
       "notes": "frequency: unknown"
     },
     {
-      "name": "BIENNALE D'ART CONTEMPORAIN DE LYON",
-      "start_date": "2026-09-19",
-      "end_date": "2026-12-13",
-      "city": "Lyon",
-      "country": "France",
-      "venue": null,
-      "industry": [],
-      "website": "http://www.labiennaledelyon.com/en",
-      "detail_url": "https://www.eventseye.com/fairs/f-biennale-d-art-contemporain-de-lyon-21048-1.html",
-      "notes": "frequency: every 2 years"
-    },
-    {
       "name": "SALON ACCÈS AUX ETUDES MÉDICALES / MMOPK DE PARIS",
       "start_date": "2026-09-26",
       "end_date": "2026-09-26",
@@ -16091,18 +16259,6 @@
       "industry": [],
       "website": "http://www.caen-evenements.com/agenda",
       "detail_url": "https://www.eventseye.com/fairs/f-marche-de-noel-de-caen-25344-1.html",
-      "notes": "frequency: once a year"
-    },
-    {
-      "name": "ILTM - INTERNATIONAL LUXURY TRAVEL MARKET",
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-03",
-      "city": "Cannes",
-      "country": "France",
-      "venue": "Palais des Festivals de Cannes",
-      "industry": [],
-      "website": "http://www.iltm.com/cannes/en-gb.html",
-      "detail_url": "https://www.eventseye.com/fairs/f-iltm-international-luxury-travel-market-8580-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -18626,18 +18782,6 @@
       "notes": "frequency: once a year"
     },
     {
-      "name": "CONGRÈS & WORKSHOPS ESTHÉTIQUE & SPA",
-      "start_date": "2027-02-06",
-      "end_date": "2027-02-08",
-      "city": "Paris",
-      "country": "France",
-      "venue": "Paris Expo Porte de Versailles",
-      "industry": [],
-      "website": "http://www.congres-esthetique-spa.com/paris-expo-porte-de-versailles",
-      "detail_url": "https://www.eventseye.com/fairs/f-congres-workshops-esthetique-spa-30820-1.html",
-      "notes": "frequency: once a year"
-    },
-    {
       "name": "CONGRÈS INTERNATIONAL D'ESTHÉTIQUE ET SPA",
       "start_date": "2027-02-06",
       "end_date": "2027-02-08",
@@ -19166,6 +19310,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "BIBLIOMANIA",
+      "start_date": "2027-02-18",
+      "end_date": "2027-02-20",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Réfectoire des Cordeliers",
+      "industry": [],
+      "website": "http://eka-organisation.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-bibliomania-33752-1.html",
+      "notes": "frequency: twice a year"
+    },
+    {
       "name": "AUX VIGNOBLES ! - VINS ET GASTRONOMIE - LE HAVRE",
       "start_date": "2027-02-19",
       "end_date": "2027-02-21",
@@ -19284,6 +19440,18 @@
       "website": "http://erosexpo.fr/chambery",
       "detail_url": "https://www.eventseye.com/fairs/f-erosexpo-chambery-25290-1.html",
       "notes": "frequency: once a year"
+    },
+    {
+      "name": "SALON DU VINTAGE - GEX",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "city": "Gex",
+      "country": "France",
+      "venue": "Espace Perdtemps",
+      "industry": [],
+      "website": "http://salonduvintage.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-du-vintage-gex-33540-1.html",
+      "notes": "frequency: unknown"
     },
     {
       "name": "SALON STUDYRAMA DE LA POURSUITE D’ÉTUDES ET MASTERS DE TOULON",
@@ -19814,6 +19982,18 @@
       "notes": "frequency: twice a year"
     },
     {
+      "name": "SALON DU VINTAGE - BORDEAUX",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-07",
+      "city": "Bordeaux",
+      "country": "France",
+      "venue": "Le Hangar 14",
+      "industry": [],
+      "website": "http://salonduvintage.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-du-vintage-bordeaux-24730-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SALON VINIFRANCE - BRIVE-LA-GAILLARDE",
       "start_date": "2027-03-06",
       "end_date": "2027-03-07",
@@ -20270,6 +20450,18 @@
       "notes": "frequency: twice a year"
     },
     {
+      "name": "AGRI DEIZ",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "city": "Quimper",
+      "country": "France",
+      "venue": "Parc des expositions Quimper Cornouaille",
+      "industry": [],
+      "website": "http://www.agrideiz.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-agri-deiz-21123-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "ERO-SPHERE AUXERRE",
       "start_date": "2027-03-13",
       "end_date": "2027-03-14",
@@ -20606,6 +20798,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "SALON DU VINTAGE - PARIS",
+      "start_date": "2027-03-18",
+      "end_date": "2027-03-20",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Galerie Turenne (Galerie Joseph)",
+      "industry": [],
+      "website": "http://salonduvintage.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-du-vintage-paris-21232-1.html",
+      "notes": "frequency: twice a year"
+    },
+    {
       "name": "SALON MODE ET TISSUS",
       "start_date": "2027-03-18",
       "end_date": "2027-03-21",
@@ -20834,6 +21038,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "PARIS MANGA & SCI-FI SHOW",
+      "start_date": "2027-03-20",
+      "end_date": "2027-03-21",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Paris Nord Villepinte",
+      "industry": [],
+      "website": "http://www.parismanga.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-paris-manga-sci-fi-show-17936-1.html",
+      "notes": "frequency: twice a year"
+    },
+    {
       "name": "SALON DE L'HABITAT ET DE L'IMMOBILIER DE QUIMPER",
       "start_date": "2027-03-20",
       "end_date": "2027-03-22",
@@ -20906,6 +21122,18 @@
       "notes": "frequency: every 2 years"
     },
     {
+      "name": "CONGRÈS PETITE ENFANCE - PARIS",
+      "start_date": "2027-03-23",
+      "end_date": "2027-03-23",
+      "city": "Montreuil",
+      "country": "France",
+      "venue": "Paris Montreuil Expo",
+      "industry": [],
+      "website": "http://www.petitenfance.net",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-petite-enfance-paris-28248-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "CONTAMINEXPO",
       "start_date": "2027-03-23",
       "end_date": "2027-03-25",
@@ -20939,6 +21167,18 @@
       "industry": [],
       "website": "http://www.hotel-and-restaurant-meetings.fr/en",
       "detail_url": "https://www.eventseye.com/fairs/f-hotel-restaurant-meetings-32807-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "INTERIOR & EXTERIOR DESIGN MEETINGS",
+      "start_date": "2027-03-23",
+      "end_date": "2027-03-25",
+      "city": "Cannes",
+      "country": "France",
+      "venue": "Palais des Festivals de Cannes",
+      "industry": [],
+      "website": "http://www.interior-exterior-design-meetings.fr/en",
+      "detail_url": "https://www.eventseye.com/fairs/f-interior-exterior-design-meetings-32805-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -21146,6 +21386,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "CONGRÈS ÂGE 3 - PARIS",
+      "start_date": "2027-03-25",
+      "end_date": "2027-03-25",
+      "city": "Montreuil",
+      "country": "France",
+      "venue": "Paris Montreuil Expo",
+      "industry": [],
+      "website": "http://www.age-3.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-age-3-paris-28239-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "RENCONTRES DE LA PEINTURE ANTICORROSION",
       "start_date": "2027-03-25",
       "end_date": "2027-03-26",
@@ -21167,6 +21419,18 @@
       "industry": [],
       "website": "http://www.salon-vivreautrement.com",
       "detail_url": "https://www.eventseye.com/fairs/f-salon-vivre-autrement-12131-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SINA PARIS",
+      "start_date": "2027-03-26",
+      "end_date": "2027-03-28",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Espace Charenton",
+      "industry": [],
+      "website": "http://www.sinaevents.com/sina-paris-edition",
+      "detail_url": "https://www.eventseye.com/fairs/f-sina-paris-31808-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -21494,6 +21758,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "SALON DU VINTAGE - TOURS",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-04",
+      "city": "Tours",
+      "country": "France",
+      "venue": "Parc des expositions de Tours",
+      "industry": [],
+      "website": "http://salonduvintage.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-du-vintage-tours-33539-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SALON INTERNATIONAL DES VOYAGES",
       "start_date": "2027-04-03",
       "end_date": "2027-04-04",
@@ -21530,6 +21806,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "CONGRÈS PETITE ENFANCE - MARSEILLE",
+      "start_date": "2027-04-06",
+      "end_date": "2027-04-06",
+      "city": "Marseille",
+      "country": "France",
+      "venue": "Parc Chanot",
+      "industry": [],
+      "website": "http://www.petitenfance.net",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-petite-enfance-marseille-28252-1.html",
+      "notes": "frequency: unknown"
+    },
+    {
       "name": "SOLUTIONS CSE MULHOUSE",
       "start_date": "2027-04-06",
       "end_date": "2027-04-06",
@@ -21563,6 +21851,18 @@
       "industry": [],
       "website": "http://www.salondudessin.com/en/home",
       "detail_url": "https://www.eventseye.com/fairs/f-salon-du-dessin-23514-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "CONGRÈS ÂGE 3 - MARSEILLE",
+      "start_date": "2027-04-08",
+      "end_date": "2027-04-08",
+      "city": "Marseille",
+      "country": "France",
+      "venue": "Parc Chanot",
+      "industry": [],
+      "website": "http://www.age-3.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-age-3-marseille-28243-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -21878,6 +22178,30 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "CONGRÈS PETITE ENFANCE - LYON",
+      "start_date": "2027-04-27",
+      "end_date": "2027-04-27",
+      "city": "Lyon",
+      "country": "France",
+      "venue": "Eurexpo",
+      "industry": [],
+      "website": "http://www.petitenfance.net",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-petite-enfance-lyon-28246-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "CONGRÈS HANDI 4 - LYON",
+      "start_date": "2027-04-28",
+      "end_date": "2027-04-28",
+      "city": "Lyon",
+      "country": "France",
+      "venue": "Eurexpo",
+      "industry": [],
+      "website": "http://www.handi-4.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-handi-4-lyon-31499-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "GO ENTREPRENEURS - PARIS",
       "start_date": "2027-04-28",
       "end_date": "2027-04-29",
@@ -21899,6 +22223,18 @@
       "industry": [],
       "website": "http://www.medfel.com",
       "detail_url": "https://www.eventseye.com/fairs/f-medfel-13230-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "CONGRÈS ÂGE 3 - LYON",
+      "start_date": "2027-04-29",
+      "end_date": "2027-04-29",
+      "city": "Lyon",
+      "country": "France",
+      "venue": "Eurexpo",
+      "industry": [],
+      "website": "http://www.age-3.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-age-3-lyon-28237-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -22310,6 +22646,18 @@
       "notes": "frequency: every 2 years"
     },
     {
+      "name": "CONGRÈS PETITE ENFANCE - ROUEN",
+      "start_date": "2027-06-01",
+      "end_date": "2027-06-01",
+      "city": "Rouen",
+      "country": "France",
+      "venue": "Parc des expositions de Rouen",
+      "industry": [],
+      "website": "http://www.petitenfance.net",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-petite-enfance-rouen-31488-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "PREVENTICA PARIS",
       "start_date": "2027-06-01",
       "end_date": "2027-06-03",
@@ -22332,6 +22680,18 @@
       "website": "http://www.architectatwork.fr",
       "detail_url": "https://www.eventseye.com/fairs/f-architect-@-work-france-marseille-17889-1.html",
       "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "CONGRÈS HANDI 4 - ROUEN",
+      "start_date": "2027-06-02",
+      "end_date": "2027-06-02",
+      "city": "Rouen",
+      "country": "France",
+      "venue": "Parc des expositions de Rouen",
+      "industry": [],
+      "website": "http://www.handi-4.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-handi-4-rouen-33950-1.html",
+      "notes": "frequency: once a year"
     },
     {
       "name": "CYCL’EAU NOUVELLE-AQUITAINE",
@@ -22370,6 +22730,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "CONGRÈS ÂGE 3 - ROUEN",
+      "start_date": "2027-06-03",
+      "end_date": "2027-06-03",
+      "city": "Rouen",
+      "country": "France",
+      "venue": "Parc des expositions de Rouen",
+      "industry": [],
+      "website": "http://www.age-3.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-age-3-rouen-31491-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "FESTIVAL À 2 BULLES DE NIORT",
       "start_date": "2027-06-04",
       "end_date": "2027-06-05",
@@ -22391,6 +22763,18 @@
       "industry": [],
       "website": "http://www.foire-de-picardie.com",
       "detail_url": "https://www.eventseye.com/fairs/f-foire-exposition-de-picardie-19736-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "VIVRE CÔTÉ SUD - AIX-EN-PROVENCE",
+      "start_date": "2027-06-04",
+      "end_date": "2027-06-07",
+      "city": "Aix-en-Provence",
+      "country": "France",
+      "venue": "Parc Jourdan",
+      "industry": [],
+      "website": "http://www.vivrecotesud.fr/en",
+      "detail_url": "https://www.eventseye.com/fairs/f-vivre-cote-sud-aix-en-provence-12144-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -22886,6 +23270,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "FESTIVAL D'AVIGNON",
+      "start_date": "2027-07-03",
+      "end_date": "2027-07-24",
+      "city": "Avignon",
+      "country": "France",
+      "venue": "Parc des expositions - Avignon Sud",
+      "industry": [],
+      "website": "http://festival-avignon.com/en",
+      "detail_url": "https://www.eventseye.com/fairs/f-festival-d-avignon-30312-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "PRO-DAYS",
       "start_date": "2027-07-04",
       "end_date": "2027-07-06",
@@ -22895,6 +23291,18 @@
       "industry": [],
       "website": "http://pro-days.com",
       "detail_url": "https://www.eventseye.com/fairs/f-pro-days-27675-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "FESTIVAL DE LA CORRESPONDANCE DE GRIGNAN",
+      "start_date": "2027-07-05",
+      "end_date": "2027-07-10",
+      "city": "Grignan",
+      "country": "France",
+      "venue": null,
+      "industry": [],
+      "website": "http://www.grignan-festivalcorrespondance.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-festival-de-la-correspondance-de-grignan-31592-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -22908,6 +23316,18 @@
       "website": "http://amac-composites.org/missions/journees-nationales-composites",
       "detail_url": "https://www.eventseye.com/fairs/f-jnc-12568-1.html",
       "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "LES RENCONTRES D'ARLES PHOTOGRAPHIE",
+      "start_date": "2027-07-05",
+      "end_date": "2027-10-03",
+      "city": "Arles",
+      "country": "France",
+      "venue": "Palais des congrès d'Arles",
+      "industry": [],
+      "website": "http://www.rencontres-arles.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-les-rencontres-d-arles-photographie-16319-1.html",
+      "notes": "frequency: once a year"
     },
     {
       "name": "JAPAN EXPO PARIS",
@@ -22946,6 +23366,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "LE SON CONTINU",
+      "start_date": "2027-07-10",
+      "end_date": "2027-07-13",
+      "city": "La Châtre",
+      "country": "France",
+      "venue": "Chateau d'Ars",
+      "industry": [],
+      "website": "http://www.lesoncontinu.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-le-son-continu-24790-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "FÊTES DE BAYONNE",
       "start_date": "2027-07-14",
       "end_date": "2027-07-18",
@@ -22970,6 +23402,30 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "JAZZ À SÈTE",
+      "start_date": "2027-07-15",
+      "end_date": "2027-07-22",
+      "city": "Sète",
+      "country": "France",
+      "venue": "Théâtre de la Mer",
+      "industry": [],
+      "website": "http://www.jazzasete.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-jazz-a-sete-30319-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "FESTIVAL DE MUSIQUE SACRÉE DE SAINT-MALO",
+      "start_date": "2027-07-16",
+      "end_date": "2027-08-08",
+      "city": "Saint-Malo",
+      "country": "France",
+      "venue": "Cathédrale Saint-Vincent",
+      "industry": [],
+      "website": "http://www.festivaldemusiquesacree-stmalo.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-festival-de-musique-sacree-de-saint-malo-30306-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "ANALYTICA & BIOANALYTICAL TECHNIQUES",
       "start_date": "2027-07-21",
       "end_date": "2027-07-22",
@@ -22991,6 +23447,18 @@
       "industry": [],
       "website": "http://www.spinexpo.com/paris",
       "detail_url": "https://www.eventseye.com/fairs/f-spinexpo-paris-32179-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "KRISTALIA MINERAL EXPO - MILLAU",
+      "start_date": "2027-07-23",
+      "end_date": "2027-07-25",
+      "city": "Millau",
+      "country": "France",
+      "venue": "Salle des fêtes de Millau",
+      "industry": [],
+      "website": "http://www.kristaliamineralexpos.com/bourse-de-millau",
+      "detail_url": "https://www.eventseye.com/fairs/f-kristalia-mineral-expo-millau-31335-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -23258,6 +23726,18 @@
       "notes": "frequency: every 2 years"
     },
     {
+      "name": "CONGRÈS PETITE ENFANCE - LILLE",
+      "start_date": "2027-09-21",
+      "end_date": "2027-09-21",
+      "city": "Lille",
+      "country": "France",
+      "venue": "Lille Grand Palais",
+      "industry": [],
+      "website": "http://www.petitenfance.net",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-petite-enfance-lille-28249-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "CUSTOMER RELATIONSHIP & MARKETING MEETINGS",
       "start_date": "2027-09-21",
       "end_date": "2027-09-23",
@@ -23306,6 +23786,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "CONGRÈS HANDI 4 - LILLE",
+      "start_date": "2027-09-22",
+      "end_date": "2027-09-22",
+      "city": "Lille",
+      "country": "France",
+      "venue": "Lille Grand Palais",
+      "industry": [],
+      "website": "http://www.handi-4.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-handi-4-lille-31501-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SALON DE L'AUTOMOBILE DE LYON",
       "start_date": "2027-09-22",
       "end_date": "2027-09-26",
@@ -23339,6 +23831,18 @@
       "industry": [],
       "website": "http://tbb.innoenergy.com",
       "detail_url": "https://www.eventseye.com/fairs/f-tbb.connect-27293-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "CONGRÈS ÂGE 3 - LILLE",
+      "start_date": "2027-09-23",
+      "end_date": "2027-09-23",
+      "city": "Lille",
+      "country": "France",
+      "venue": "Lille Grand Palais",
+      "industry": [],
+      "website": "http://www.age-3.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-age-3-lille-28240-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -23435,6 +23939,18 @@
       "industry": [],
       "website": "http://www.capitale-de-la-choucroute.fr",
       "detail_url": "https://www.eventseye.com/fairs/f-fete-de-la-choucroute-31582-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SALON DE L'HABITAT ET DE L'IMMOBILIER DE CALAIS",
+      "start_date": "2027-09-25",
+      "end_date": "2027-09-26",
+      "city": "Calais",
+      "country": "France",
+      "venue": "Forum Gambetta",
+      "industry": [],
+      "website": "http://www.salonshabitat-coteo.fr/nos-salons/habitat-calais",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-de-l-habitat-et-de-l-immobilier-de-calais-32894-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -23570,6 +24086,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "SALON DE L'HABITAT - TOULOUSE",
+      "start_date": "2027-09-30",
+      "end_date": "2027-10-03",
+      "city": "Toulouse",
+      "country": "France",
+      "venue": "MEETT - Parc des Expositions et Centre de Conventions",
+      "industry": [],
+      "website": "http://www.salon-habitat-toulouse.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-de-l-habitat-toulouse-10410-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SOLUCOP - LILLE",
       "start_date": "2027-09-30",
       "end_date": "2027-09-30",
@@ -23606,6 +24134,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "SALON DE L’HABITAT & DÉCO DE VILLEFRANCHE-SUR-SAÔNE",
+      "start_date": "2027-10-01",
+      "end_date": "2027-10-03",
+      "city": "Villefranche-sur-Saône",
+      "country": "France",
+      "venue": "Parc Expo Villefranche-sur-Saône",
+      "industry": [],
+      "website": "http://leopro.fr/salon-habitat-deco-villefranche",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-de-l-habitat-deco-de-villefranche-sur-saone-29823-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SALON DE L'HABITAT DE MEAUX",
       "start_date": "2027-10-01",
       "end_date": "2027-10-03",
@@ -23627,6 +24167,18 @@
       "industry": [],
       "website": "http://www.foire-montlucon.com",
       "detail_url": "https://www.eventseye.com/fairs/f-foire-de-montlucon-22362-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "KRISTALIA MINERAL EXPO - MONTPELLIER",
+      "start_date": "2027-10-02",
+      "end_date": "2027-10-03",
+      "city": "Montpellier",
+      "country": "France",
+      "venue": "Mas de Saporta",
+      "industry": [],
+      "website": "http://kristaliamineralexpos.com/salon-de-montpellier",
+      "detail_url": "https://www.eventseye.com/fairs/f-kristalia-mineral-expo-montpellier-31334-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -23822,6 +24374,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "SENIORÊVA NORD PAS-DE-CALAIS",
+      "start_date": "2027-10-07",
+      "end_date": "2027-10-09",
+      "city": "Lille",
+      "country": "France",
+      "venue": "Lille Grand Palais",
+      "industry": [],
+      "website": "http://www.senioreva.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-senioreva-nord-pas-de-calais-21107-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SOLUTIONS CSE ANNECY",
       "start_date": "2027-10-07",
       "end_date": "2027-10-07",
@@ -23894,6 +24458,30 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "SALON DE L'HABITAT ET DE L'IMMOBILIER DE BOULOGNE-SUR-MER",
+      "start_date": "2027-10-09",
+      "end_date": "2027-10-10",
+      "city": "Boulogne-sur-Mer",
+      "country": "France",
+      "venue": "Embarcadère du site de l'éperon",
+      "industry": [],
+      "website": "http://www.salonshabitat-coteo.fr/nos-salons/habitat-boulogne-sur-mer",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-de-l-habitat-et-de-l-immobilier-de-boulogne-sur-mer-32896-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SALON DU MARIAGE - NANCY",
+      "start_date": "2027-10-09",
+      "end_date": "2027-10-10",
+      "city": "Nancy",
+      "country": "France",
+      "venue": "Salle des Fêtes de Gentilly, Nancy",
+      "industry": [],
+      "website": "http://www.jepreparemonmariage.fr/nancy",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-du-mariage-nancy-24837-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SALON DU MARIAGE DE BÉZIERS",
       "start_date": "2027-10-09",
       "end_date": "2027-10-10",
@@ -23915,6 +24503,18 @@
       "industry": [],
       "website": "http://erosexpo.fr/metz",
       "detail_url": "https://www.eventseye.com/fairs/f-erosexpo-metz-29132-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "CONGRÈS PETITE ENFANCE - COLMAR",
+      "start_date": "2027-10-12",
+      "end_date": "2027-10-12",
+      "city": "Colmar",
+      "country": "France",
+      "venue": "Parc des Expositions de Colmar",
+      "industry": [],
+      "website": "http://www.petitenfance.net",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-petite-enfance-colmar-31490-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -24014,6 +24614,18 @@
       "notes": "frequency: every 2 years"
     },
     {
+      "name": "CONGRÈS HANDI 4 - COLMAR",
+      "start_date": "2027-10-13",
+      "end_date": "2027-10-13",
+      "city": "Colmar",
+      "country": "France",
+      "venue": "Parc des Expositions de Colmar",
+      "industry": [],
+      "website": "http://www.handi-4.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-handi-4-colmar-33951-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "COSMETIC 360",
       "start_date": "2027-10-13",
       "end_date": "2027-10-14",
@@ -24036,6 +24648,18 @@
       "website": "http://www.enviropro-salon.com/fr-fr/toulouse",
       "detail_url": "https://www.eventseye.com/fairs/f-enviropro-toulouse-29495-1.html",
       "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "CONGRÈS ÂGE 3 - COLMAR",
+      "start_date": "2027-10-14",
+      "end_date": "2027-10-14",
+      "city": "Colmar",
+      "country": "France",
+      "venue": "Parc des Expositions de Colmar",
+      "industry": [],
+      "website": "http://www.age-3.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-age-3-colmar-31492-1.html",
+      "notes": "frequency: once a year"
     },
     {
       "name": "SOLUTIONS CSE NANCY",
@@ -24084,6 +24708,18 @@
       "website": "http://www.serbotel.com",
       "detail_url": "https://www.eventseye.com/fairs/f-serbotel-2432-1.html",
       "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "AVTECH SUMMIT",
+      "start_date": "2027-10-19",
+      "end_date": "2027-10-21",
+      "city": "Biarritz",
+      "country": "France",
+      "venue": "Centre de Congrès Bellevue",
+      "industry": [],
+      "website": "http://avtechsummit.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-avtech-summit-32737-1.html",
+      "notes": "frequency: once a year"
     },
     {
       "name": "SIANE",
@@ -24144,18 +24780,6 @@
       "website": "http://www.artibat.com",
       "detail_url": "https://www.eventseye.com/fairs/f-artibat-138-1.html",
       "notes": "frequency: every 2 years"
-    },
-    {
-      "name": "AVTECH SUMMIT",
-      "start_date": "2027-10-20",
-      "end_date": "2027-10-21",
-      "city": "Biarritz",
-      "country": "France",
-      "venue": "Centre de Congrès Bellevue",
-      "industry": [],
-      "website": "http://avtechsummit.com",
-      "detail_url": "https://www.eventseye.com/fairs/f-avtech-summit-32737-1.html",
-      "notes": "frequency: once a year"
     },
     {
       "name": "SALON DE L’HABITAT & DÉCO DE LA TESTE DE BUCH",
@@ -24290,6 +24914,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "SALON DU PATRIMOINE CULTUREL",
+      "start_date": "2027-10-28",
+      "end_date": "2027-10-31",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Carrousel du Louvre",
+      "industry": [],
+      "website": "http://www.patrimoineculturel.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-du-patrimoine-culturel-6687-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SALON DÉCO LA ROCHELLE",
       "start_date": "2027-10-29",
       "end_date": "2027-11-01",
@@ -24299,6 +24935,18 @@
       "industry": [],
       "website": "http://leopro.fr/salon-deco-la-rochelle",
       "detail_url": "https://www.eventseye.com/fairs/f-salon-deco-la-rochelle-15978-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SALON HABITAT DÉCO",
+      "start_date": "2027-10-29",
+      "end_date": "2027-10-31",
+      "city": "Nantes",
+      "country": "France",
+      "venue": "Exponantes - La Beaujoire",
+      "industry": [],
+      "website": "http://www.salon-habitat-deco.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-salon-habitat-deco-9511-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -24566,6 +25214,42 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "TECH FOR RETAIL",
+      "start_date": "2027-11-22",
+      "end_date": "2027-11-23",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Paris Expo Porte de Versailles",
+      "industry": [],
+      "website": "http://www.techforretail.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-tech-for-retail-28212-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "CONGRÈS PETITE ENFANCE - TOULOUSE",
+      "start_date": "2027-11-23",
+      "end_date": "2027-11-23",
+      "city": "Toulouse",
+      "country": "France",
+      "venue": "Diagora Labège",
+      "industry": [],
+      "website": "http://www.petitenfance.net",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-petite-enfance-toulouse-28251-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "HEALTHCARE MEETINGS",
+      "start_date": "2027-11-23",
+      "end_date": "2027-11-25",
+      "city": "Cannes",
+      "country": "France",
+      "venue": "Palais des Festivals de Cannes",
+      "industry": [],
+      "website": "http://www.healthcare-meetings.fr/en",
+      "detail_url": "https://www.eventseye.com/fairs/f-healthcare-meetings-32804-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "AEF BUSINESS CENTER",
       "start_date": "2027-11-24",
       "end_date": "2027-11-28",
@@ -24587,6 +25271,18 @@
       "industry": [],
       "website": "http://en.aiguille-en-fete.com",
       "detail_url": "https://www.eventseye.com/fairs/f-aiguille-en-fete-26180-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "CONGRÈS HANDI 4 - TOULOUSE",
+      "start_date": "2027-11-24",
+      "end_date": "2027-11-24",
+      "city": "Toulouse",
+      "country": "France",
+      "venue": "MEETT - Parc des Expositions et Centre de Conventions",
+      "industry": [],
+      "website": "http://www.handi-4.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-handi-4-toulouse-31502-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -24624,6 +25320,30 @@
       "website": "http://www.cycleau.fr/edition",
       "detail_url": "https://www.eventseye.com/fairs/f-cycl-eau-clermont-auvergne-33046-1.html",
       "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "CONGRÈS ÂGE 3 - TOULOUSE",
+      "start_date": "2027-11-25",
+      "end_date": "2027-11-25",
+      "city": "Toulouse",
+      "country": "France",
+      "venue": "MEETT - Parc des Expositions et Centre de Conventions",
+      "industry": [],
+      "website": "http://www.age-3.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-congres-age-3-toulouse-28242-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "ILTM - INTERNATIONAL LUXURY TRAVEL MARKET",
+      "start_date": "2027-11-29",
+      "end_date": "2027-12-02",
+      "city": "Cannes",
+      "country": "France",
+      "venue": "Palais des Festivals de Cannes",
+      "industry": [],
+      "website": "http://www.iltm.com/cannes/en-gb.html",
+      "detail_url": "https://www.eventseye.com/fairs/f-iltm-international-luxury-travel-market-8580-1.html",
+      "notes": "frequency: once a year"
     },
     {
       "name": "FI EUROPE - FOOD INGREDIENTS EUROPE",
@@ -24708,6 +25428,18 @@
       "website": "http://france.compositesmeetings.com/index.php/en",
       "detail_url": "https://www.eventseye.com/fairs/f-composite-meetings-21696-1.html",
       "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "INTERMAINTENANCE",
+      "start_date": "2027-12-01",
+      "end_date": "2027-12-02",
+      "city": "Lyon",
+      "country": "France",
+      "venue": "Double Mixte, Lyon",
+      "industry": [],
+      "website": "http://intermaintenance.fr",
+      "detail_url": "https://www.eventseye.com/fairs/f-intermaintenance-23739-1.html",
+      "notes": "frequency: once a year"
     },
     {
       "name": "VS PACK",
@@ -25358,30 +26090,6 @@
       "notes": "frequency: unknown"
     },
     {
-      "name": "ESSEN MOTOR-SHOW",
-      "start_date": "2026-11-27",
-      "end_date": "2026-12-06",
-      "city": "Essen",
-      "country": "Germany",
-      "venue": "Messe Essen",
-      "industry": [],
-      "website": "http://www.messe-essen.de/essen-fairground/trade-fairs-conferences-events",
-      "detail_url": "https://www.eventseye.com/fairs/f-essen-motor-show-757-1.html",
-      "notes": "frequency: once a year"
-    },
-    {
-      "name": "PROPULSION & FUTURE FUELS CONFERENCE",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-03",
-      "city": "Hamburg",
-      "country": "Germany",
-      "venue": "Empire Riverside Hotel, Hamburg",
-      "industry": [],
-      "website": "http://www.motorship.com/propulsion-and-future-fuels-conference",
-      "detail_url": "https://www.eventseye.com/fairs/f-propulsion-future-fuels-conference-17702-1.html",
-      "notes": "frequency: once a year"
-    },
-    {
       "name": "VALVE WORLD DÜSSELDORF",
       "start_date": "2026-12-01",
       "end_date": "2026-12-03",
@@ -25547,6 +26255,18 @@
       "industry": [],
       "website": "http://www.edpc.eu",
       "detail_url": "https://www.eventseye.com/fairs/f-e-dpc-expo-16741-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "PROPULSION & FUTURE FUELS CONFERENCE",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-10",
+      "city": "Hamburg",
+      "country": "Germany",
+      "venue": "Empire Riverside Hotel, Hamburg",
+      "industry": [],
+      "website": "http://www.motorship.com/propulsion-and-future-fuels-conference",
+      "detail_url": "https://www.eventseye.com/fairs/f-propulsion-future-fuels-conference-17702-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -30974,6 +31694,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "TRAU – THE MARRIAGE FAIR MANNHEIM",
+      "start_date": "2027-10-23",
+      "end_date": "2027-10-24",
+      "city": "Mannheim",
+      "country": "Germany",
+      "venue": "Maimarkt Mannheim",
+      "industry": [],
+      "website": "http://www.123trau.de",
+      "detail_url": "https://www.eventseye.com/fairs/f-trau-the-marriage-fair-mannheim-13646-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "IBA",
       "start_date": "2027-10-24",
       "end_date": "2027-10-28",
@@ -31358,6 +32090,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "HAUS | BAU | ENERGIE - FRIEDRICHSHAFEN",
+      "start_date": "2027-11-13",
+      "end_date": "2027-11-14",
+      "city": "Friedrichshafen",
+      "country": "Germany",
+      "venue": "Messegelände Friedrichshafen",
+      "industry": [],
+      "website": "http://www.hbe-messe.de",
+      "detail_url": "https://www.eventseye.com/fairs/f-haus-bau-energie-friedrichshafen-29582-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "AGRITECHNICA HANNOVER",
       "start_date": "2027-11-14",
       "end_date": "2027-11-20",
@@ -31511,6 +32255,18 @@
       "industry": [],
       "website": "http://www.foerderprozess-foren.de",
       "detail_url": "https://www.eventseye.com/fairs/f-forderprozess-foren-8906-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "FUTURE OF FESTIVALS",
+      "start_date": "2027-11-24",
+      "end_date": "2027-11-25",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "The Station Berlin",
+      "industry": [],
+      "website": "http://www.futureoffestivals.com/en",
+      "detail_url": "https://www.eventseye.com/fairs/f-future-of-festivals-31732-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -32174,6 +32930,18 @@
       "notes": "frequency: every 2 years"
     },
     {
+      "name": "MEDCARE LEIPZIG",
+      "start_date": "2028-09-06",
+      "end_date": "2028-09-07",
+      "city": "Leipzig",
+      "country": "Germany",
+      "venue": "Congress Center Leipzig",
+      "industry": [],
+      "website": "http://www.medcare-leipzig.de",
+      "detail_url": "https://www.eventseye.com/fairs/f-medcare-leipzig-2112-1.html",
+      "notes": "frequency: every 2 years"
+    },
+    {
       "name": "DRINKTEC",
       "start_date": "2028-09-11",
       "end_date": "2028-09-15",
@@ -32207,6 +32975,18 @@
       "industry": [],
       "website": "http://www.galabau-messe.com",
       "detail_url": "https://www.eventseye.com/fairs/f-galabau-1110-1.html",
+      "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "EURO DEFENCE EXPO",
+      "start_date": "2028-09-19",
+      "end_date": "2028-09-22",
+      "city": "Essen",
+      "country": "Germany",
+      "venue": "Messe Essen",
+      "industry": [],
+      "website": "http://www.eurodefenceexpo.de/defence-industry",
+      "detail_url": "https://www.eventseye.com/fairs/f-euro-defence-expo-32976-1.html",
       "notes": "frequency: every 2 years"
     },
     {
@@ -32762,6 +33542,30 @@
       "notes": "frequency: twice a year"
     },
     {
+      "name": "EDUTECH SUMMIT & EXPO",
+      "start_date": "2027-06-11",
+      "end_date": "2027-06-12",
+      "city": "Athens",
+      "country": "Greece",
+      "venue": "Faliro Pavilion - Tae Kwon Do Stadium",
+      "industry": [],
+      "website": "http://www.verticom.gr/en/diorganosi.php?e=edutech-summit-expo",
+      "detail_url": "https://www.eventseye.com/fairs/f-edutech-summit-expo-34897-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "WEB WORLD EXPO - ECDM EXPO GREECE & SE EUROPE",
+      "start_date": "2027-06-11",
+      "end_date": "2027-06-12",
+      "city": "Athens",
+      "country": "Greece",
+      "venue": "Faliro Pavilion - Tae Kwon Do Stadium",
+      "industry": [],
+      "website": "http://www.ecdmexpo.com/en",
+      "detail_url": "https://www.eventseye.com/fairs/f-web-world-expo-ecdm-expo-greece-se-europe-29305-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "NANOTEXNOLOGY",
       "start_date": "2027-07-03",
       "end_date": "2027-07-10",
@@ -33120,18 +33924,6 @@
       "website": "http://www.saiebologna.it/en",
       "detail_url": "https://www.eventseye.com/fairs/f-saie-bologna-3740-1.html",
       "notes": "frequency: every 2 years"
-    },
-    {
-      "name": "FIERA INTERNAZIONALE DEL TARTUFO BIANCO D'ALBA",
-      "start_date": "2026-10-10",
-      "end_date": "2026-12-06",
-      "city": "Alba",
-      "country": "Italy",
-      "venue": "Palazzo Mostre e Congressi 'G. Morra'",
-      "industry": [],
-      "website": "http://www.fieradeltartufo.org",
-      "detail_url": "https://www.eventseye.com/fairs/f-fiera-internazionale-del-tartufo-bianco-d-alba-28983-1.html",
-      "notes": "frequency: once a year"
     },
     {
       "name": "I MEAT",
@@ -35820,6 +36612,18 @@
       "website": "http://zakworldoffacades.com",
       "detail_url": "https://www.eventseye.com/fairs/f-zak-world-of-facades-italy-29646-1.html",
       "notes": "frequency: every 2 years"
+    },
+    {
+      "name": "UFI EUROPEAN CONFERENCE",
+      "start_date": "2027-06-02",
+      "end_date": "2027-06-04",
+      "city": "Rimini",
+      "country": "Italy",
+      "venue": null,
+      "industry": [],
+      "website": "http://www.ufieurope.org",
+      "detail_url": "https://www.eventseye.com/fairs/f-ufi-european-conference-28404-1.html",
+      "notes": "frequency: once a year"
     },
     {
       "name": "AMBIENTE LAVORO",
@@ -38774,6 +39578,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "EXPO RH",
+      "start_date": "2027-04-07",
+      "end_date": "2027-04-08",
+      "city": "Estoril",
+      "country": "Portugal",
+      "venue": "Centro de Congresso do Estoril",
+      "industry": [],
+      "website": "http://www.abilways.pt/expo-rh",
+      "detail_url": "https://www.eventseye.com/fairs/f-expo-rh-18118-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "OVIBEJA",
       "start_date": "2027-04-21",
       "end_date": "2027-04-25",
@@ -39266,18 +40082,6 @@
       "notes": "frequency: every 2 years"
     },
     {
-      "name": "ERTC",
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-03",
-      "city": "Madrid",
-      "country": "Spain",
-      "venue": null,
-      "industry": [],
-      "website": "http://ertc.wraconferences.com",
-      "detail_url": "https://www.eventseye.com/fairs/f-ertc-26028-1.html",
-      "notes": "frequency: once a year"
-    },
-    {
       "name": "SPORTUR GALICIA",
       "start_date": "2026-12-03",
       "end_date": "2026-12-04",
@@ -39650,6 +40454,30 @@
       "notes": "frequency: twice a year"
     },
     {
+      "name": "SPACIOBODA - ELCHE",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-14",
+      "city": "Elche",
+      "country": "Spain",
+      "venue": "Centro De Congresos De Elche",
+      "industry": [],
+      "website": "http://promo.spacioboda.com/entradaselche",
+      "detail_url": "https://www.eventseye.com/fairs/f-spacioboda-elche-34167-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SPACIOBODA - VALENCIA",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-14",
+      "city": "Valencia",
+      "country": "Spain",
+      "venue": "PANGEA The Travel Store Valencia",
+      "industry": [],
+      "website": "http://promo.spacioboda.com/entradasvalencia",
+      "detail_url": "https://www.eventseye.com/fairs/f-spacioboda-valencia-34165-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "INTERSICOP - BAKERY & ICE CREAM ATTRACTION",
       "start_date": "2027-02-16",
       "end_date": "2027-02-18",
@@ -39926,6 +40754,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "ENVIROTECH + WORLD CEMENT",
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-10",
+      "city": "Madrid",
+      "country": "Spain",
+      "venue": null,
+      "industry": [],
+      "website": "http://www.worldcement.com/events",
+      "detail_url": "https://www.eventseye.com/fairs/f-envirotech-world-cement-30946-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "HORECA BALEARES - IBIZA",
       "start_date": "2027-03-08",
       "end_date": "2027-03-10",
@@ -40055,6 +40895,30 @@
       "industry": [],
       "website": "http://www.mdivingshow.com",
       "detail_url": "https://www.eventseye.com/fairs/f-mediterranean-diving-show-18721-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SPACIOBODA - BARCELONA",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "city": "Barcelona",
+      "country": "Spain",
+      "venue": "PANGEA The Travel Store Barcelona",
+      "industry": [],
+      "website": "http://promo.spacioboda.com/entradabarcelona",
+      "detail_url": "https://www.eventseye.com/fairs/f-spacioboda-barcelona-34163-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SPACIOBODA - ZARAGOZA",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "city": "Zaragoza",
+      "country": "Spain",
+      "venue": "Hotel Vinci Zaragoza Zentro",
+      "industry": [],
+      "website": "http://spacioboda.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-spacioboda-zaragoza-34161-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -40223,6 +41087,30 @@
       "industry": [],
       "website": "http://www.japanweekend.com/alicante",
       "detail_url": "https://www.eventseye.com/fairs/f-salon-del-manga-25464-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SPACIOBODA - MADRID",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-04",
+      "city": "Madrid",
+      "country": "Spain",
+      "venue": "PANGEA The Travel Store",
+      "industry": [],
+      "website": "http://promo.spacioboda.com/entradasmadrid",
+      "detail_url": "https://www.eventseye.com/fairs/f-spacioboda-madrid-34164-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "SPACIOBODA - MÁLAGA",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-04",
+      "city": "Malaga",
+      "country": "Spain",
+      "venue": null,
+      "industry": [],
+      "website": "http://spacioboda.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-spacioboda-malaga-34613-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -40415,6 +41303,18 @@
       "industry": [],
       "website": "http://www.comic-barcelona.com/en/home.cfm",
       "detail_url": "https://www.eventseye.com/fairs/f-salo-internacional-del-comic-de-barcelona-10767-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "VEHÍCULO DE OCASIÓN",
+      "start_date": "2027-05-07",
+      "end_date": "2027-05-09",
+      "city": "Bilbao",
+      "country": "Spain",
+      "venue": "Bilbao Exhibition Centre",
+      "industry": [],
+      "website": "http://bilbaoexhibitioncentre.com/evento/calendario-de-eventos",
+      "detail_url": "https://www.eventseye.com/fairs/f-vehiculo-de-ocasion-20235-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -43346,6 +44246,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "WINTI MÄSS",
+      "start_date": "2027-11-17",
+      "end_date": "2027-11-21",
+      "city": "Winterthur",
+      "country": "Switzerland",
+      "venue": "Eulachhallen",
+      "industry": [],
+      "website": "http://www.wintimaess.ch",
+      "detail_url": "https://www.eventseye.com/fairs/f-winti-mass-17840-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "SWISSDIDAC BERN",
       "start_date": "2027-11-24",
       "end_date": "2027-11-26",
@@ -45626,6 +46538,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "CLASSIC WHEELS OAKHAM",
+      "start_date": "2027-05-16",
+      "end_date": "2027-05-16",
+      "city": "Oakham",
+      "country": "United Kingdom",
+      "venue": "Rutland Showground",
+      "industry": [],
+      "website": "http://classicwheelsrutland.co.uk",
+      "detail_url": "https://www.eventseye.com/fairs/f-classic-wheels-oakham-28914-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "LONDON WINE FAIR",
       "start_date": "2027-05-17",
       "end_date": "2027-05-19",
@@ -46118,6 +47042,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "AI WORLD CONGRESS",
+      "start_date": "2027-06-22",
+      "end_date": "2027-06-23",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Kensington Conference and Events Centre",
+      "industry": [],
+      "website": "http://aiconference.london",
+      "detail_url": "https://www.eventseye.com/fairs/f-ai-world-congress-32501-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "INSTALLER SHOW UK",
       "start_date": "2027-06-22",
       "end_date": "2027-06-24",
@@ -46202,6 +47138,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "BASTON CAR & BIKE SHOW",
+      "start_date": "2027-06-27",
+      "end_date": "2027-06-27",
+      "city": "Bourne",
+      "country": "United Kingdom",
+      "venue": "Grimsthorpe Castle Park & Gardens",
+      "industry": [],
+      "website": "http://www.bastoncarshow.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-baston-car-bike-show-28885-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "FACILITIES MANAGEMENT FORUM - UK",
       "start_date": "2027-06-28",
       "end_date": "2027-06-29",
@@ -46247,6 +47195,18 @@
       "industry": [],
       "website": "http://thefurnitureshows.com/manchester",
       "detail_url": "https://www.eventseye.com/fairs/f-manchester-furniture-show-26757-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "NEWBURY INTERNATIONAL ANTIQUES & COLLECTORS FAIR",
+      "start_date": "2027-07-05",
+      "end_date": "2027-07-05",
+      "city": "Newbury",
+      "country": "United Kingdom",
+      "venue": "Newbury Showground",
+      "industry": [],
+      "website": "http://www.iacf.co.uk/newbury",
+      "detail_url": "https://www.eventseye.com/fairs/f-newbury-international-antiques-collectors-fair-15289-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -46367,6 +47327,18 @@
       "industry": [],
       "website": "http://www.fouroaks-tradeshow.com",
       "detail_url": "https://www.eventseye.com/fairs/f-four-oaks-trade-show-10966-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "LAND ROVER OWNER INTERNATIONAL SHOW",
+      "start_date": "2027-09-04",
+      "end_date": "2027-09-05",
+      "city": "Grantham",
+      "country": "United Kingdom",
+      "venue": "Belvoir Castle",
+      "industry": [],
+      "website": "http://www.lroshow.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-land-rover-owner-international-show-28915-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -46838,6 +47810,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "SYWELL CLASSIC: PISTONS AND PROPS",
+      "start_date": "2027-09-25",
+      "end_date": "2027-09-26",
+      "city": "Northampton",
+      "country": "United Kingdom",
+      "venue": "Sywell Aerodrome",
+      "industry": [],
+      "website": "http://www.sywellclassic.co.uk",
+      "detail_url": "https://www.eventseye.com/fairs/f-sywell-classic-pistons-and-props-28973-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "AUTOMATION UK",
       "start_date": "2027-09-28",
       "end_date": "2027-09-30",
@@ -46859,6 +47843,18 @@
       "industry": [],
       "website": "http://www.cafebusinessshow.co.uk",
       "detail_url": "https://www.eventseye.com/fairs/f-cafe-business-expo-30255-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "CAFFÉ CULTURE SHOW",
+      "start_date": "2027-09-28",
+      "end_date": "2027-09-29",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "Business Design Centre, Islington",
+      "industry": [],
+      "website": "http://www.caffecultureshow.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-caffe-culture-show-20428-1.html",
       "notes": "frequency: once a year"
     },
     {
@@ -47330,6 +48326,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "RESTORATION SHOW & GREAT BRITISH AUTOJUMBLE",
+      "start_date": "2027-10-24",
+      "end_date": "2027-10-24",
+      "city": "Coventry",
+      "country": "United Kingdom",
+      "venue": "Stoneleigh Park",
+      "industry": [],
+      "website": "http://www.restoration-show.co.uk",
+      "detail_url": "https://www.eventseye.com/fairs/f-restoration-show-great-british-autojumble-28916-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "HIGHWAYS UK",
       "start_date": "2027-10-26",
       "end_date": "2027-10-27",
@@ -47642,6 +48650,18 @@
       "notes": "frequency: once a year"
     },
     {
+      "name": "ELEMENTAL LONDON",
+      "start_date": "2027-11-24",
+      "end_date": "2027-11-25",
+      "city": "London",
+      "country": "United Kingdom",
+      "venue": "ExCeL",
+      "industry": [],
+      "website": "http://elementallondon.show",
+      "detail_url": "https://www.eventseye.com/fairs/f-elemental-london-33019-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
       "name": "HIX - HOTEL INTERIORS EXPERIENCE",
       "start_date": "2027-11-24",
       "end_date": "2027-11-25",
@@ -47711,6 +48731,30 @@
       "industry": [],
       "website": "http://www.road-expo.com",
       "detail_url": "https://www.eventseye.com/fairs/f-road-expo-scotland-18160-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "BBC - GOOD FOOD SHOW WINTER",
+      "start_date": "2027-11-25",
+      "end_date": "2027-11-28",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "venue": "National Exhibition Centre",
+      "industry": [],
+      "website": "http://www.bbcgoodfoodshow.com/birmingham-winter",
+      "detail_url": "https://www.eventseye.com/fairs/f-bbc-good-food-show-winter-21609-1.html",
+      "notes": "frequency: once a year"
+    },
+    {
+      "name": "BBC GOOD FOOD FESTIVAL",
+      "start_date": "2027-11-25",
+      "end_date": "2027-11-28",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "venue": "National Exhibition Centre",
+      "industry": [],
+      "website": "http://www.goodfoodshow.com",
+      "detail_url": "https://www.eventseye.com/fairs/f-bbc-good-food-festival-30185-1.html",
       "notes": "frequency: once a year"
     },
     {
