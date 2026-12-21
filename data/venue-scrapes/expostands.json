@@ -1,6 +1,6 @@
 {
   "venue_id": "expostands",
-  "scraped_at": "2026-12-14T21:56:45.154Z",
+  "scraped_at": "2026-12-21T12:33:56.515Z",
   "source_url": "https://www.expoexhibitionstands.com/trade-show-calendar/",
   "events": [
     {
@@ -338,6 +338,18 @@
         "Interior Designing"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-imm-cologne/"
+    },
+    {
+      "name": "FITUR 2027",
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-24",
+      "city": "Madrid",
+      "country": "Spain",
+      "venue": "IFEMA MADRID",
+      "industry": [
+        "Travel and tourism"
+      ],
+      "website": "https://www.expoexhibitionstands.com/fitur/"
     },
     {
       "name": "Learning Technologies 2027",
@@ -880,6 +892,18 @@
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-mido-eye-wear-show/"
     },
     {
+      "name": "H&T 2027",
+      "start_date": "2027-02-08",
+      "end_date": "2027-02-10",
+      "city": "Málaga",
+      "country": "Spain",
+      "venue": "FYCMA (Palacio de Ferias y Congresos de Málaga)",
+      "industry": [
+        "Hospitality"
+      ],
+      "website": "https://www.expoexhibitionstands.com/h-t-malaga/"
+    },
+    {
       "name": "Nord Gastro & Hotel 2027",
       "start_date": "2027-02-08",
       "end_date": "2027-02-09",
@@ -962,6 +986,18 @@
         "Fashion"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-ilm/"
+    },
+    {
+      "name": "R+T 2027",
+      "start_date": "2027-02-15",
+      "end_date": "2027-02-19",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "venue": "Messe Stuttgart",
+      "industry": [
+        "Roller shutters, Doors"
+      ],
+      "website": "https://www.expoexhibitionstands.com/r-t-stuttgart/"
     },
     {
       "name": "Horeca Professional Expo 2027",

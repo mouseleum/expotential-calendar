@@ -1,6 +1,2026 @@
 {
   "refreshes": [
     {
+      "date": "2026-12-21",
+      "added": [
+        {
+          "id": "the-institute-for-internal-auditors-iia-international-conference-sao-paulo-2027-07",
+          "name": "The Institute for Internal Auditors - IIA International Conference",
+          "city": "São Paulo",
+          "country": "Brazil",
+          "start_date": "2027-07-12",
+          "end_date": "2027-07-14"
+        },
+        {
+          "id": "expocam-canada-s-national-truck-show-montreal-qc-2027-04",
+          "name": "ExpoCam - Canada's National Truck Show",
+          "city": "Montreal, QC",
+          "country": "Canada",
+          "start_date": "2027-04-22",
+          "end_date": "2027-04-24"
+        },
+        {
+          "id": "williston-basin-petroleum-conference-regina-sk-2027-04",
+          "name": "Williston Basin Petroleum Conference",
+          "city": "Regina, SK",
+          "country": "Canada",
+          "start_date": "2027-04-26",
+          "end_date": "2027-04-29"
+        },
+        {
+          "id": "north-american-manure-expo-elora-on-2027-08",
+          "name": "North American Manure Expo",
+          "city": "Elora, ON",
+          "country": "Canada",
+          "start_date": "2027-08-10",
+          "end_date": "2027-08-12"
+        },
+        {
+          "id": "the-national-franchise-show-calgary-ab-2027-10",
+          "name": "The National Franchise Show",
+          "city": "Calgary, AB",
+          "country": "Canada",
+          "start_date": "2027-10-02",
+          "end_date": "2027-10-03"
+        },
+        {
+          "id": "buildex-construct-and-design-trends-calgary-calgary-ab-2027-10",
+          "name": "Buildex, Construct & Design Trends Calgary",
+          "city": "Calgary, AB",
+          "country": "Canada",
+          "start_date": "2027-10-27",
+          "end_date": "2027-10-28"
+        },
+        {
+          "id": "canadian-western-agribition-regina-sk-2027-11",
+          "name": "Canadian Western Agribition",
+          "city": "Regina, SK",
+          "country": "Canada",
+          "start_date": "2027-11-22",
+          "end_date": "2027-11-27"
+        },
+        {
+          "id": "advanced-design-and-manufacturing-expo-montreal-qc-2028-11",
+          "name": "Advanced Design & Manufacturing Expo",
+          "city": "Montreal, QC",
+          "country": "Canada",
+          "start_date": "2028-11-08",
+          "end_date": "2028-11-09"
+        },
+        {
+          "id": "ihff-international-health-sports-and-fitness-festival-new-delhi-2027-06",
+          "name": "IHFF - International Health, Sports & Fitness Festival",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-06-11",
+          "end_date": "2027-06-13"
+        },
+        {
+          "id": "indus-tech-machine-tools-and-automation-expo-faridabad-2027-12",
+          "name": "INDUS-tech Machine Tools & Automation Expo",
+          "city": "Faridabad",
+          "country": "India",
+          "start_date": "2027-12-17",
+          "end_date": "2027-12-20"
+        },
+        {
+          "id": "convertech-expo-tokyo-2027-12",
+          "name": "Convertech Expo",
+          "city": "Tokyo",
+          "country": "Japan",
+          "start_date": "2027-12-08",
+          "end_date": "2027-12-10"
+        },
+        {
+          "id": "tct-japan-tokyo-2027-12",
+          "name": "TCT Japan",
+          "city": "Tokyo",
+          "country": "Japan",
+          "start_date": "2027-12-08",
+          "end_date": "2027-12-10"
+        },
+        {
+          "id": "nano-tech-international-nanotechnology-exhibition-and-conference-tokyo-2027-12",
+          "name": "nano tech - International Nanotechnology Exhibition & Conference",
+          "city": "Tokyo",
+          "country": "Japan",
+          "start_date": "2027-12-08",
+          "end_date": "2027-12-10"
+        },
+        {
+          "id": "gourmet-show-guadalajara-2027-05",
+          "name": "Gourmet Show",
+          "city": "Guadalajara",
+          "country": "Mexico",
+          "start_date": "2027-05-13",
+          "end_date": "2027-05-15"
+        },
+        {
+          "id": "tecma-international-machine-tool-exhibition-mexico-city-2027-06",
+          "name": "TECMA - International Machine Tool Exhibition",
+          "city": "Mexico City",
+          "country": "Mexico",
+          "start_date": "2027-06-15",
+          "end_date": "2027-06-17"
+        },
+        {
+          "id": "chocolate-y-cacao-mexico-city-2027-09",
+          "name": "Chocolate y Cacao",
+          "city": "Mexico City",
+          "country": "Mexico",
+          "start_date": "2027-09-09",
+          "end_date": "2027-09-11"
+        },
+        {
+          "id": "expo-cerveza-mexico-mexico-city-2027-10",
+          "name": "Expo Cerveza Mexico",
+          "city": "Mexico City",
+          "country": "Mexico",
+          "start_date": "2027-10-22",
+          "end_date": "2027-10-24"
+        },
+        {
+          "id": "itb-americas-international-tourism-exhibition-guadalajara-2027-11",
+          "name": "ITB Americas - International Tourism Exhibition",
+          "city": "Guadalajara",
+          "country": "Mexico",
+          "start_date": "2027-11-16",
+          "end_date": "2027-11-18"
+        },
+        {
+          "id": "global-foundry-show-guadalajara-2027-11",
+          "name": "Global Foundry Show",
+          "city": "Guadalajara",
+          "country": "Mexico",
+          "start_date": "2027-11-17",
+          "end_date": "2027-11-19"
+        },
+        {
+          "id": "plastimagen-mexico-mexico-city-2028-11",
+          "name": "Plastimagen Mexico",
+          "city": "Mexico City",
+          "country": "Mexico",
+          "start_date": "2028-11-14",
+          "end_date": "2028-11-17"
+        },
+        {
+          "id": "morocco-fashion-style-andtex-morocco-international-textiles-fashion-and-machinery-exhibition-el-jadida-2027-04",
+          "name": "MOROCCO FASHION STYLE &TEX - Morocco International Textiles, Fashion and Machinery Exhibition",
+          "city": "El Jadida",
+          "country": "Morocco",
+          "start_date": "2027-04-01",
+          "end_date": "2027-04-04"
+        },
+        {
+          "id": "morocco-home-textiles-expo-el-jadida-2027-04",
+          "name": "MOROCCO HOME TEXTILES EXPO",
+          "city": "El Jadida",
+          "country": "Morocco",
+          "start_date": "2027-04-01",
+          "end_date": "2027-04-04"
+        },
+        {
+          "id": "morocco-leather-morocco-international-leather-and-shoes-fair-el-jadida-2027-04",
+          "name": "MOROCCO LEATHER - Morocco International Leather & Shoes Fair",
+          "city": "El Jadida",
+          "country": "Morocco",
+          "start_date": "2027-04-01",
+          "end_date": "2027-04-04"
+        },
+        {
+          "id": "free-from-and-fine-food-natural-world-expo-saudi-arabia-riyadh-2027-04",
+          "name": "Free From & Fine Food - Natural World Expo Saudi Arabia",
+          "city": "Riyadh",
+          "country": "Saudi Arabia",
+          "start_date": "2027-04-04",
+          "end_date": "2027-04-06"
+        },
+        {
+          "id": "wca-worldwide-conference-international-logistics-singapore-2027-02",
+          "name": "WCA Worldwide Conference - International Logistics",
+          "city": "Singapore",
+          "country": "Singapore",
+          "start_date": "2027-02-21",
+          "end_date": "2027-02-25"
+        },
+        {
+          "id": "apex-fte-expo-seoul-2027-11",
+          "name": "APEX FTE Expo",
+          "city": "Seoul",
+          "country": "South Korea",
+          "start_date": "2027-11-03",
+          "end_date": "2027-11-04"
+        },
+        {
+          "id": "powertage-platform-for-the-swiss-electricity-industry-zurich-2028-05",
+          "name": "Powertage - Platform for the Swiss Electricity Industry",
+          "city": "Zurich",
+          "country": "Switzerland",
+          "start_date": "2028-05-16",
+          "end_date": "2028-05-18"
+        },
+        {
+          "id": "syria-oil-and-gas-energy-international-oil-and-gas-energy-and-electricity-exhibition-damascus-2027-12",
+          "name": "SYRIA OIL & GAS, ENERGY - International Oil & Gas Energy & Electricity Exhibition",
+          "city": "Damascus",
+          "country": "Syria",
+          "start_date": "2027-12-13",
+          "end_date": "2027-12-16"
+        },
+        {
+          "id": "wind-energy-asia-taoyuan-2027-08",
+          "name": "Wind Energy Asia",
+          "city": "Taoyuan",
+          "country": "Taiwan",
+          "start_date": "2027-08-25",
+          "end_date": "2027-08-27"
+        },
+        {
+          "id": "allied-social-science-associations-assa-american-economic-association-aea-washington-dc-2027-01",
+          "name": "Allied Social Science Associations - ASSA - American Economic Association - AEA",
+          "city": "Washington, DC",
+          "country": "United States",
+          "start_date": "2027-01-03",
+          "end_date": "2027-01-05"
+        },
+        {
+          "id": "association-of-fundraising-distributors-and-suppliers-afrds-orlando-fl-2027-01",
+          "name": "Association of Fundraising Distributors & Suppliers - AFRDS",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-01-04",
+          "end_date": "2027-01-07"
+        },
+        {
+          "id": "florida-fire-conference-orlando-fl-2027-01",
+          "name": "Florida Fire Conference",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-01-04",
+          "end_date": "2027-01-08"
+        },
+        {
+          "id": "western-winter-sports-representatives-association-wwsra-rocky-mountain-summer-show-denver-co-2027-01",
+          "name": "Western Winter Sports Representatives Association - WWSRA Rocky Mountain Summer Show",
+          "city": "Denver, CO",
+          "country": "United States",
+          "start_date": "2027-01-05",
+          "end_date": "2027-01-06"
+        },
+        {
+          "id": "childrens-pastors-conference-cpc-orlando-fl-2027-01",
+          "name": "Childrens Pastors Conference - CPC",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-01-05",
+          "end_date": "2027-01-07"
+        },
+        {
+          "id": "midwest-market-days-river-grove-il-2027-01",
+          "name": "Midwest Market Days",
+          "city": "River Grove, IL",
+          "country": "United States",
+          "start_date": "2027-01-05",
+          "end_date": "2027-01-06"
+        },
+        {
+          "id": "dakota-farm-show-sioux-city-ia-2027-01",
+          "name": "Dakota Farm Show",
+          "city": "Sioux City, IA",
+          "country": "United States",
+          "start_date": "2027-01-05",
+          "end_date": "2027-01-07"
+        },
+        {
+          "id": "national-railroad-construction-and-maintenance-association-nrc-remsa-phoenix-az-2027-01",
+          "name": "National Railroad Construction & Maintenance Association - NRC-REMSA",
+          "city": "Phoenix, AZ",
+          "country": "United States",
+          "start_date": "2027-01-06",
+          "end_date": "2027-01-09"
+        },
+        {
+          "id": "southwest-flooring-market-arlington-tx-2027-01",
+          "name": "Southwest Flooring Market",
+          "city": "Arlington, TX",
+          "country": "United States",
+          "start_date": "2027-01-07",
+          "end_date": "2027-01-08"
+        },
+        {
+          "id": "american-baseball-coaches-association-abca-convention-chicago-il-2027-01",
+          "name": "American Baseball Coaches Association - ABCA Convention",
+          "city": "Chicago, IL",
+          "country": "United States",
+          "start_date": "2027-01-07",
+          "end_date": "2027-01-10"
+        },
+        {
+          "id": "archery-trade-association-ata-show-week-indianapolis-in-2027-01",
+          "name": "Archery Trade Association - ATA Show Week",
+          "city": "Indianapolis, IN",
+          "country": "United States",
+          "start_date": "2027-01-07",
+          "end_date": "2027-01-10"
+        },
+        {
+          "id": "american-historical-association-annual-meeting-ahs-new-orleans-la-2027-01",
+          "name": "American Historical Association Annual Meeting - AHS",
+          "city": "New Orleans, LA",
+          "country": "United States",
+          "start_date": "2027-01-07",
+          "end_date": "2027-01-10"
+        },
+        {
+          "id": "live-production-summit-palm-springs-ca-2027-01",
+          "name": "Live Production Summit",
+          "city": "Palm Springs, CA",
+          "country": "United States",
+          "start_date": "2027-01-07",
+          "end_date": "2027-01-09"
+        },
+        {
+          "id": "american-correctional-association-winter-conference-aca-phoenix-az-2027-01",
+          "name": "American Correctional Association Winter Conference - ACA",
+          "city": "Phoenix, AZ",
+          "country": "United States",
+          "start_date": "2027-01-07",
+          "end_date": "2027-01-10"
+        },
+        {
+          "id": "southeast-regional-fruit-and-vegatable-conference-savannah-ga-2027-01",
+          "name": "Southeast Regional Fruit & Vegatable Conference",
+          "city": "Savannah, GA",
+          "country": "United States",
+          "start_date": "2027-01-07",
+          "end_date": "2027-01-09"
+        },
+        {
+          "id": "american-farm-bureau-federation-afbf-annual-convention-charlotte-nc-2027-01",
+          "name": "American Farm Bureau Federation - AFBF Annual Convention",
+          "city": "Charlotte, NC",
+          "country": "United States",
+          "start_date": "2027-01-08",
+          "end_date": "2027-01-13"
+        },
+        {
+          "id": "national-western-rodeo-and-stock-show-denver-co-2027-01",
+          "name": "National Western Rodeo and Stock Show",
+          "city": "Denver, CO",
+          "country": "United States",
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-24"
+        },
+        {
+          "id": "american-meteorological-society-ams-annual-meeting-denver-co-2027-01",
+          "name": "American Meteorological Society - AMS Annual Meeting",
+          "city": "Denver, CO",
+          "country": "United States",
+          "start_date": "2027-01-10",
+          "end_date": "2027-01-14"
+        },
+        {
+          "id": "national-retail-federation-retail-s-big-show-nrf-new-york-ny-2027-01",
+          "name": "National Retail Federation - Retail's BIG Show - NRF",
+          "city": "New York, NY",
+          "country": "United States",
+          "start_date": "2027-01-10",
+          "end_date": "2027-01-12"
+        },
+        {
+          "id": "aerospace-sciences-meeting-and-exhibit-aiaa-sci-tech-orlando-fl-2027-01",
+          "name": "Aerospace Sciences Meeting & Exhibit - AIAA Sci Tech",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-01-11",
+          "end_date": "2027-01-15"
+        },
+        {
+          "id": "american-beekeeping-federation-abf-conference-and-tradeshow-galveston-tx-2027-01",
+          "name": "American Beekeeping Federation - ABF Conference & Tradeshow",
+          "city": "Galveston, TX",
+          "country": "United States",
+          "start_date": "2027-01-12",
+          "end_date": "2027-01-16"
+        },
+        {
+          "id": "southwest-pool-and-spa-show-san-antonio-tx-2027-01",
+          "name": "Southwest Pool & Spa Show",
+          "city": "San Antonio, TX",
+          "country": "United States",
+          "start_date": "2027-01-12",
+          "end_date": "2027-01-16"
+        },
+        {
+          "id": "mid-atlantic-nursery-trade-show-mants-baltimore-md-2027-01",
+          "name": "Mid-Atlantic Nursery Trade Show - MANTS",
+          "city": "Baltimore, MD",
+          "country": "United States",
+          "start_date": "2027-01-13",
+          "end_date": "2027-01-15"
+        },
+        {
+          "id": "south-dakota-pork-congress-sioux-falls-sd-2027-01",
+          "name": "South Dakota Pork Congress",
+          "city": "Sioux Falls, SD",
+          "country": "United States",
+          "start_date": "2027-01-13",
+          "end_date": "2027-01-14"
+        },
+        {
+          "id": "indiana-music-educators-association-imea-ft-wayne-in-2027-01",
+          "name": "Indiana Music Educators Association - IMEA",
+          "city": "Ft. Wayne, IN",
+          "country": "United States",
+          "start_date": "2027-01-14",
+          "end_date": "2027-01-16"
+        },
+        {
+          "id": "bicsi-winter-conference-and-exhibition-orlando-fl-2027-01",
+          "name": "BICSI Winter Conference & Exhibition",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-01-14",
+          "end_date": "2027-01-18"
+        },
+        {
+          "id": "association-of-performing-arts-presenters-annual-apap-new-york-ny-2027-01",
+          "name": "Association of Performing Arts Presenters Annual - APAP",
+          "city": "New York, NY",
+          "country": "United States",
+          "start_date": "2027-01-15",
+          "end_date": "2027-01-19"
+        },
+        {
+          "id": "golf-course-superintendents-association-of-america-gcsaa-new-orleans-la-2027-01",
+          "name": "Golf Course Superintendents Association of America - GCSAA",
+          "city": "New Orleans, LA",
+          "country": "United States",
+          "start_date": "2027-01-16",
+          "end_date": "2027-01-21"
+        },
+        {
+          "id": "pacific-telecom-council-ptc-honolulu-hi-2027-01",
+          "name": "Pacific Telecom Council - PTC",
+          "city": "Honolulu, HI",
+          "country": "United States",
+          "start_date": "2027-01-17",
+          "end_date": "2027-01-20"
+        },
+        {
+          "id": "western-and-english-sales-market-wesa-dallas-tx-2027-01",
+          "name": "Western & English Sales Market - WESA",
+          "city": "Dallas, TX",
+          "country": "United States",
+          "start_date": "2027-01-19",
+          "end_date": "2027-01-22"
+        },
+        {
+          "id": "dallas-apparel-and-accessories-market-january-dallas-tx-2027-01",
+          "name": "Dallas Apparel & Accessories Market - January",
+          "city": "Dallas, TX",
+          "country": "United States",
+          "start_date": "2027-01-19",
+          "end_date": "2027-01-22"
+        },
+        {
+          "id": "texworld-new-york-city-new-york-ny-2027-01",
+          "name": "Texworld New York City",
+          "city": "New York, NY",
+          "country": "United States",
+          "start_date": "2027-01-19",
+          "end_date": "2027-01-21"
+        },
+        {
+          "id": "northern-green-st-paul-mn-2027-01",
+          "name": "Northern Green",
+          "city": "St. Paul, MN",
+          "country": "United States",
+          "start_date": "2027-01-19",
+          "end_date": "2027-01-21"
+        },
+        {
+          "id": "avn-show-adult-entertainment-expo-las-vegas-nv-2027-01",
+          "name": "AVN Show - Adult Entertainment Expo",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-01-20",
+          "end_date": "2027-01-23"
+        },
+        {
+          "id": "sports-licensing-and-tailgate-show-las-vegas-nv-2027-01",
+          "name": "Sports Licensing & Tailgate Show",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-01-20",
+          "end_date": "2027-01-22"
+        },
+        {
+          "id": "impressions-expo-the-imprinted-sportswear-show-long-beach-long-beach-ca-2027-01",
+          "name": "Impressions Expo - The Imprinted Sportswear Show Long Beach",
+          "city": "Long Beach, CA",
+          "country": "United States",
+          "start_date": "2027-01-20",
+          "end_date": "2027-01-23"
+        },
+        {
+          "id": "sci-convention-nashville-tn-2027-01",
+          "name": "SCI Convention",
+          "city": "Nashville, TN",
+          "country": "United States",
+          "start_date": "2027-01-20",
+          "end_date": "2027-01-23"
+        },
+        {
+          "id": "mobile-air-climate-systems-association-macs-savannah-ga-2027-01",
+          "name": "Mobile Air Climate Systems Association - MACS",
+          "city": "Savannah, GA",
+          "country": "United States",
+          "start_date": "2027-01-20",
+          "end_date": "2027-01-23"
+        },
+        {
+          "id": "massachusetts-municipal-association-mma-boston-ma-2027-01",
+          "name": "Massachusetts Municipal Association - MMA",
+          "city": "Boston, MA",
+          "country": "United States",
+          "start_date": "2027-01-21",
+          "end_date": "2027-01-23"
+        },
+        {
+          "id": "virginia-farm-show-fishersville-va-2027-01",
+          "name": "Virginia Farm Show",
+          "city": "Fishersville, VA",
+          "country": "United States",
+          "start_date": "2027-01-21",
+          "end_date": "2027-01-23"
+        },
+        {
+          "id": "the-national-franchise-show-secaucus-nj-2027-01",
+          "name": "The National Franchise Show",
+          "city": "Secaucus, NJ",
+          "country": "United States",
+          "start_date": "2027-01-23",
+          "end_date": "2027-01-24"
+        },
+        {
+          "id": "the-cobb-show-atlanta-ga-2027-01",
+          "name": "The Cobb Show",
+          "city": "Atlanta, GA",
+          "country": "United States",
+          "start_date": "2027-01-24",
+          "end_date": "2027-01-25"
+        },
+        {
+          "id": "advanced-ceramics-and-composites-icacc-daytona-beach-fl-2027-01",
+          "name": "Advanced Ceramics and Composites - ICACC",
+          "city": "Daytona Beach, FL",
+          "country": "United States",
+          "start_date": "2027-01-24",
+          "end_date": "2027-01-29"
+        },
+        {
+          "id": "national-association-of-catastrophe-adjusters-naca-annual-convention-reno-nv-2027-01",
+          "name": "National Association of Catastrophe Adjusters - NACA Annual Convention",
+          "city": "Reno, NV",
+          "country": "United States",
+          "start_date": "2027-01-24",
+          "end_date": "2027-01-28"
+        },
+        {
+          "id": "texas-association-of-school-administrators-tasa-midwinter-conference-san-antonio-tx-2027-01",
+          "name": "Texas Association of School Administrators - TASA Midwinter Conference",
+          "city": "San Antonio, TX",
+          "country": "United States",
+          "start_date": "2027-01-24",
+          "end_date": "2027-01-27"
+        },
+        {
+          "id": "the-americas-lodging-investment-summit-alis-los-angeles-ca-2027-01",
+          "name": "The Americas Lodging Investment Summit - ALIS",
+          "city": "Los Angeles, CA",
+          "country": "United States",
+          "start_date": "2027-01-25",
+          "end_date": "2027-01-27"
+        },
+        {
+          "id": "pave-x-the-pavement-experience-savannah-ga-2027-01",
+          "name": "PAVE/X - The Pavement Experience",
+          "city": "Savannah, GA",
+          "country": "United States",
+          "start_date": "2027-01-25",
+          "end_date": "2027-01-27"
+        },
+        {
+          "id": "the-pool-and-spa-show-atlantic-city-nj-2027-01",
+          "name": "The Pool & Spa Show",
+          "city": "Atlantic City, NJ",
+          "country": "United States",
+          "start_date": "2027-01-26",
+          "end_date": "2027-01-28"
+        },
+        {
+          "id": "underground-infrastructure-conference-uic-dallas-tx-2027-01",
+          "name": "Underground Infrastructure Conference - UIC",
+          "city": "Dallas, TX",
+          "country": "United States",
+          "start_date": "2027-01-26",
+          "end_date": "2027-01-27"
+        },
+        {
+          "id": "indiana-association-of-chiefs-of-police-iacp-mid-winter-conference-indianapolis-in-2027-01",
+          "name": "Indiana Association of Chiefs of Police - IACP Mid-Winter Conference",
+          "city": "Indianapolis, IN",
+          "country": "United States",
+          "start_date": "2027-01-26",
+          "end_date": "2027-01-28"
+        },
+        {
+          "id": "cosmoprof-north-america-miami-miami-fl-2027-01",
+          "name": "Cosmoprof North America Miami",
+          "city": "Miami, FL",
+          "country": "United States",
+          "start_date": "2027-01-26",
+          "end_date": "2027-01-28"
+        },
+        {
+          "id": "future-of-education-technology-conference-fetc-orlando-fl-2027-01",
+          "name": "Future of Education Technology Conference - FETC",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-01-26",
+          "end_date": "2027-01-29"
+        },
+        {
+          "id": "infraday-florida-miami-fl-2027-01",
+          "name": "Infraday Florida",
+          "city": "Miami, FL",
+          "country": "United States",
+          "start_date": "2027-01-27",
+          "end_date": "2027-01-27"
+        },
+        {
+          "id": "international-council-of-shopping-centers-icsc-red-river-san-antonio-2027-01",
+          "name": "International Council of Shopping Centers - ICSC@Red River",
+          "city": "San Antonio, TX",
+          "country": "United States",
+          "start_date": "2027-01-27",
+          "end_date": "2027-01-28"
+        },
+        {
+          "id": "sioux-falls-farm-show-sioux-falls-sd-2027-01",
+          "name": "Sioux Falls Farm Show",
+          "city": "Sioux Falls, SD",
+          "country": "United States",
+          "start_date": "2027-01-27",
+          "end_date": "2027-01-29"
+        },
+        {
+          "id": "jogs-tucson-gem-and-jewelry-show-tucson-az-2027-01",
+          "name": "JOGS Tucson Gem & Jewelry Show",
+          "city": "Tucson, AZ",
+          "country": "United States",
+          "start_date": "2027-01-27",
+          "end_date": "2027-02-07"
+        },
+        {
+          "id": "nation-s-best-sports-winter-specialty-market-salt-lake-city-ut-2027-01",
+          "name": "Nation's Best Sports Winter Specialty Market",
+          "city": "Salt Lake City, UT",
+          "country": "United States",
+          "start_date": "2027-01-28",
+          "end_date": "2027-01-30"
+        },
+        {
+          "id": "chicago-collective-chicago-men-s-wear-collective-chicago-il-2027-01",
+          "name": "Chicago Collective - Chicago Men's Wear Collective",
+          "city": "Chicago, IL",
+          "country": "United States",
+          "start_date": "2027-01-30",
+          "end_date": "2027-02-02"
+        },
+        {
+          "id": "the-national-franchise-show-dallas-tx-2027-01",
+          "name": "The National Franchise Show",
+          "city": "Dallas, TX",
+          "country": "United States",
+          "start_date": "2027-01-30",
+          "end_date": "2027-01-31"
+        },
+        {
+          "id": "slas-international-conference-and-exhibition-society-for-laboratory-automation-and-screening-san-diego-ca-2027-01",
+          "name": "SLAS International Conference and Exhibition - Society for Laboratory Automation & Screening",
+          "city": "San Diego, CA",
+          "country": "United States",
+          "start_date": "2027-01-30",
+          "end_date": "2027-02-03"
+        },
+        {
+          "id": "western-fairs-association-wfa-convention-and-trade-show-las-vegas-nv-2027-01",
+          "name": "Western Fairs Association - WFA Convention & Trade Show",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-01-31",
+          "end_date": "2027-02-03"
+        },
+        {
+          "id": "ny-now-new-york-international-gift-fair-new-york-ny-2027-01",
+          "name": "NY NOW - New York International Gift Fair",
+          "city": "New York, NY",
+          "country": "United States",
+          "start_date": "2027-01-31",
+          "end_date": "2027-02-02"
+        },
+        {
+          "id": "philadelphia-gift-show-oaks-pa-2027-01",
+          "name": "Philadelphia Gift Show",
+          "city": "Oaks, PA",
+          "country": "United States",
+          "start_date": "2027-01-31",
+          "end_date": "2027-02-02"
+        },
+        {
+          "id": "texas-computer-education-association-tcea-san-antonio-tx-2027-01",
+          "name": "Texas Computer Education Association - TCEA",
+          "city": "San Antonio, TX",
+          "country": "United States",
+          "start_date": "2027-01-31",
+          "end_date": "2027-02-03"
+        },
+        {
+          "id": "sports-field-management-association-sfma-conference-and-exhibition-tampa-fl-2027-02",
+          "name": "Sports Field Management Association - SFMA Conference & Exhibition",
+          "city": "Tampa, FL",
+          "country": "United States",
+          "start_date": "2027-02-01",
+          "end_date": "2027-02-04"
+        },
+        {
+          "id": "atlanta-apparel-february-atlanta-ga-2027-02",
+          "name": "Atlanta Apparel - February",
+          "city": "Atlanta, GA",
+          "country": "United States",
+          "start_date": "2027-02-02",
+          "end_date": "2027-02-05"
+        },
+        {
+          "id": "nahb-international-builders-show-ibs-las-vegas-nv-2027-02",
+          "name": "NAHB International Builders' Show - IBS",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-02-02",
+          "end_date": "2027-02-04"
+        },
+        {
+          "id": "kitchen-bath-industry-show-and-conference-kbis-las-vegas-nv-2027-02",
+          "name": "Kitchen/Bath Industry Show & Conference - KBIS",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-02-02",
+          "end_date": "2027-02-04"
+        },
+        {
+          "id": "chicago-shoe-market-lombard-il-2027-02",
+          "name": "Chicago Shoe Market",
+          "city": "Lombard, IL",
+          "country": "United States",
+          "start_date": "2027-02-03",
+          "end_date": "2027-02-04"
+        },
+        {
+          "id": "nafdma-international-agritourism-association-uncasville-ct-2027-02",
+          "name": "NAFDMA International Agritourism Association",
+          "city": "Uncasville, CT",
+          "country": "United States",
+          "start_date": "2027-02-03",
+          "end_date": "2027-02-07"
+        },
+        {
+          "id": "club-managers-association-of-america-cmaa-world-conference-and-club-business-expo-chicago-il-2027-02",
+          "name": "Club Managers Association of America - CMAA World Conference & Club Business Expo",
+          "city": "Chicago, IL",
+          "country": "United States",
+          "start_date": "2027-02-07",
+          "end_date": "2027-02-11"
+        },
+        {
+          "id": "ohio-parks-and-recreation-association-opra-conference-and-trade-show-sandusky-oh-2027-02",
+          "name": "Ohio Parks & Recreation Association - OPRA Conference & Trade Show",
+          "city": "Sandusky, OH",
+          "country": "United States",
+          "start_date": "2027-02-07",
+          "end_date": "2027-02-10"
+        },
+        {
+          "id": "indiana-green-expo-indianapolis-in-2027-02",
+          "name": "Indiana Green Expo",
+          "city": "Indianapolis, IN",
+          "country": "United States",
+          "start_date": "2027-02-08",
+          "end_date": "2027-02-10"
+        },
+        {
+          "id": "tga-travel-gear-and-adventure-las-vegas-nv-2027-02",
+          "name": "TGA - Travel, Gear & Adventure",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-02-08",
+          "end_date": "2027-02-10"
+        },
+        {
+          "id": "manifest-the-future-of-logistics-las-vegas-nv-2027-02",
+          "name": "Manifest: The Future of Logistics",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-02-08",
+          "end_date": "2027-02-10"
+        },
+        {
+          "id": "itexpo-ft-lauderdale-fl-2027-02",
+          "name": "ITEXPO",
+          "city": "Ft. Lauderdale, FL",
+          "country": "United States",
+          "start_date": "2027-02-09",
+          "end_date": "2027-02-11"
+        },
+        {
+          "id": "national-farm-machinery-show-louisville-ky-2027-02",
+          "name": "National Farm Machinery Show",
+          "city": "Louisville, KY",
+          "country": "United States",
+          "start_date": "2027-02-10",
+          "end_date": "2027-02-13"
+        },
+        {
+          "id": "mobile-tech-expo-mte-orlando-fl-2027-02",
+          "name": "Mobile Tech Expo - MTE",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-02-11",
+          "end_date": "2027-02-13"
+        },
+        {
+          "id": "the-palm-beach-show-palm-beach-fl-2027-02",
+          "name": "The Palm Beach Show",
+          "city": "Palm Beach, FL",
+          "country": "United States",
+          "start_date": "2027-02-11",
+          "end_date": "2027-02-16"
+        },
+        {
+          "id": "american-football-coaches-association-afca-indianapolis-in-2027-02",
+          "name": "American Football Coaches Association - AFCA",
+          "city": "Indianapolis, IN",
+          "country": "United States",
+          "start_date": "2027-02-14",
+          "end_date": "2027-02-16"
+        },
+        {
+          "id": "american-rental-association-the-ara-show-new-orleans-la-2027-02",
+          "name": "American Rental Association - The ARA Show",
+          "city": "New Orleans, LA",
+          "country": "United States",
+          "start_date": "2027-02-14",
+          "end_date": "2027-02-16"
+        },
+        {
+          "id": "american-pistachio-industry-annual-conference-indian-wells-ca-2027-02",
+          "name": "American Pistachio Industry Annual Conference",
+          "city": "Indian Wells, CA",
+          "country": "United States",
+          "start_date": "2027-02-15",
+          "end_date": "2027-02-17"
+        },
+        {
+          "id": "american-academy-of-forensic-sciences-aafs-annual-conference-orlando-fl-2027-02",
+          "name": "American Academy of Forensic Sciences - AAFS Annual Conference",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-02-15",
+          "end_date": "2027-02-20"
+        },
+        {
+          "id": "offprice-by-informa-las-vegas-nv-2027-02",
+          "name": "OFFPRICE by Informa",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-02-16",
+          "end_date": "2027-02-18"
+        },
+        {
+          "id": "west-u-s-naval-instutute-and-afcea-san-diego-ca-2027-02",
+          "name": "WEST - U.S. Naval Instutute & AFCEA",
+          "city": "San Diego, CA",
+          "country": "United States",
+          "start_date": "2027-02-16",
+          "end_date": "2027-02-18"
+        },
+        {
+          "id": "american-association-for-the-advancement-of-science-aaas-chicago-il-2027-02",
+          "name": "American Association for the Advancement of Science - AAAS",
+          "city": "Chicago, IL",
+          "country": "United States",
+          "start_date": "2027-02-18",
+          "end_date": "2027-02-20"
+        },
+        {
+          "id": "the-great-american-franchise-expo-houston-tx-2027-02",
+          "name": "The Great American Franchise Expo",
+          "city": "Houston, TX",
+          "country": "United States",
+          "start_date": "2027-02-20",
+          "end_date": "2027-02-21"
+        },
+        {
+          "id": "playtime-new-york-new-york-ny-2027-02",
+          "name": "Playtime New York",
+          "city": "New York, NY",
+          "country": "United States",
+          "start_date": "2027-02-21",
+          "end_date": "2027-02-23"
+        },
+        {
+          "id": "connect-north-cincinnati-oh-2027-02",
+          "name": "Connect North",
+          "city": "Cincinnati, OH",
+          "country": "United States",
+          "start_date": "2027-02-23",
+          "end_date": "2027-02-25"
+        },
+        {
+          "id": "the-ai-buildout-irving-tx-2027-02",
+          "name": "The AI Buildout",
+          "city": "Irving, TX",
+          "country": "United States",
+          "start_date": "2027-02-24",
+          "end_date": "2027-02-24"
+        },
+        {
+          "id": "national-conference-on-education-presented-by-aasa-atlanta-ga-2027-02",
+          "name": "National Conference on Education, Presented by AASA",
+          "city": "Atlanta, GA",
+          "country": "United States",
+          "start_date": "2027-02-25",
+          "end_date": "2027-02-27"
+        },
+        {
+          "id": "oregon-logging-conference-and-equipment-show-olc-eugene-or-2027-02",
+          "name": "Oregon Logging Conference & Equipment Show - OLC",
+          "city": "Eugene, OR",
+          "country": "United States",
+          "start_date": "2027-02-25",
+          "end_date": "2027-02-27"
+        },
+        {
+          "id": "northeast-furniture-and-accessory-market-edison-nj-2027-02",
+          "name": "Northeast Furniture & Accessory Market",
+          "city": "Edison, NJ",
+          "country": "United States",
+          "start_date": "2027-02-28",
+          "end_date": "2027-03-02"
+        },
+        {
+          "id": "wppi-wedding-and-portrait-photographers-int-l-las-vegas-nv-2027-02",
+          "name": "WPPI - Wedding & Portrait Photographers Int'l",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-02-28",
+          "end_date": "2027-03-04"
+        },
+        {
+          "id": "legalweek-new-york-ny-2027-03",
+          "name": "LegalWeek",
+          "city": "New York, NY",
+          "country": "United States",
+          "start_date": "2027-03-01",
+          "end_date": "2027-03-03"
+        },
+        {
+          "id": "fencetech-afa-phoenix-az-2027-03",
+          "name": "FenceTech - AFA",
+          "city": "Phoenix, AZ",
+          "country": "United States",
+          "start_date": "2027-03-01",
+          "end_date": "2027-03-05"
+        },
+        {
+          "id": "gdc-festival-of-gaming-san-francisco-ca-2027-03",
+          "name": "GDC Festival of Gaming",
+          "city": "San Francisco, CA",
+          "country": "United States",
+          "start_date": "2027-03-01",
+          "end_date": "2027-03-04"
+        },
+        {
+          "id": "emerge-americas-miami-fl-2027-03",
+          "name": "eMerge Americas",
+          "city": "Miami, FL",
+          "country": "United States",
+          "start_date": "2027-03-02",
+          "end_date": "2027-03-04"
+        },
+        {
+          "id": "california-park-and-recreation-conference-cprs-sacramento-ca-2027-03",
+          "name": "California Park & Recreation Conference - CPRS",
+          "city": "Sacramento, CA",
+          "country": "United States",
+          "start_date": "2027-03-02",
+          "end_date": "2027-03-05"
+        },
+        {
+          "id": "southeast-petro-food-marketing-exposition-myrtle-beach-sc-2027-03",
+          "name": "Southeast Petro-Food Marketing Exposition",
+          "city": "Myrtle Beach, SC",
+          "country": "United States",
+          "start_date": "2027-03-03",
+          "end_date": "2027-03-04"
+        },
+        {
+          "id": "commodity-classic-new-orleans-la-2027-03",
+          "name": "Commodity Classic",
+          "city": "New Orleans, LA",
+          "country": "United States",
+          "start_date": "2027-03-03",
+          "end_date": "2027-03-05"
+        },
+        {
+          "id": "aimexpo-american-international-motocycle-expo-orlando-fl-2027-03",
+          "name": "AIMExpo - American International Motocycle Expo",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-03-03",
+          "end_date": "2027-03-05"
+        },
+        {
+          "id": "camex-national-association-of-college-stores-kansas-city-mo-2027-03",
+          "name": "CAMEX - National Association of College Stores",
+          "city": "Kansas City, MO",
+          "country": "United States",
+          "start_date": "2027-03-04",
+          "end_date": "2027-03-08"
+        },
+        {
+          "id": "emerald-city-comic-con-seattle-wa-2027-03",
+          "name": "Emerald City Comic Con",
+          "city": "Seattle, WA",
+          "country": "United States",
+          "start_date": "2027-03-04",
+          "end_date": "2027-03-07"
+        },
+        {
+          "id": "greensboro-gift-and-jewelry-show-greensboro-nc-2027-03",
+          "name": "Greensboro Gift & Jewelry Show",
+          "city": "Greensboro, NC",
+          "country": "United States",
+          "start_date": "2027-03-05",
+          "end_date": "2027-03-07"
+        },
+        {
+          "id": "premium-cigar-association-pca-las-vegas-nv-2027-03",
+          "name": "Premium Cigar Association - PCA",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-03-05",
+          "end_date": "2027-03-08"
+        },
+        {
+          "id": "seafood-expo-north-america-and-seafood-processing-north-america-boston-ma-2027-03",
+          "name": "Seafood Expo North America & Seafood Processing North America",
+          "city": "Boston, MA",
+          "country": "United States",
+          "start_date": "2027-03-07",
+          "end_date": "2027-03-09"
+        },
+        {
+          "id": "jewelers-international-showcase-jis-spring-miami-fl-2027-03",
+          "name": "Jewelers International Showcase (JIS) Spring",
+          "city": "Miami, FL",
+          "country": "United States",
+          "start_date": "2027-03-07",
+          "end_date": "2027-03-09"
+        },
+        {
+          "id": "new-york-restaurant-show-new-york-ny-2027-03",
+          "name": "New York Restaurant Show",
+          "city": "New York, NY",
+          "country": "United States",
+          "start_date": "2027-03-07",
+          "end_date": "2027-03-09"
+        },
+        {
+          "id": "international-association-of-airport-duty-free-stores-iaadfs-summit-of-the-americas-palm-beach-fl-2027-03",
+          "name": "International Association of Airport Duty Free Stores - IAADFS Summit of the Americas",
+          "city": "Palm Beach, FL",
+          "country": "United States",
+          "start_date": "2027-03-07",
+          "end_date": "2027-03-10"
+        },
+        {
+          "id": "rfma-restaurant-facility-management-association-tampa-fl-2027-03",
+          "name": "RFMA - Restaurant Facility Management Association",
+          "city": "Tampa, FL",
+          "country": "United States",
+          "start_date": "2027-03-07",
+          "end_date": "2027-03-09"
+        },
+        {
+          "id": "international-wireless-communications-expo-iwce-las-vegas-nv-2027-03",
+          "name": "International Wireless Communications Expo - IWCE",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-03-08",
+          "end_date": "2027-03-11"
+        },
+        {
+          "id": "tri-state-camp-conference-atlantic-city-nj-2027-03",
+          "name": "Tri-State Camp Conference",
+          "city": "Atlantic City, NJ",
+          "country": "United States",
+          "start_date": "2027-03-09",
+          "end_date": "2027-03-11"
+        },
+        {
+          "id": "secureworld-charlotte-charlotte-nc-2027-03",
+          "name": "SecureWorld Charlotte",
+          "city": "Charlotte, NC",
+          "country": "United States",
+          "start_date": "2027-03-10",
+          "end_date": "2027-03-10"
+        },
+        {
+          "id": "channel-partners-spring-conference-and-expo-las-vegas-nv-2027-03",
+          "name": "Channel Partners - Spring Conference & Expo",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-03-15",
+          "end_date": "2027-03-18"
+        },
+        {
+          "id": "national-science-teaching-association-nsta-national-conference-boston-ma-2027-03",
+          "name": "National Science Teaching Association - NSTA National Conference",
+          "city": "Boston, MA",
+          "country": "United States",
+          "start_date": "2027-03-17",
+          "end_date": "2027-03-20"
+        },
+        {
+          "id": "impressions-expo-the-imprinted-sportswear-show-atlantic-city-atlantic-city-nj-2027-03",
+          "name": "Impressions Expo - The Imprinted Sportswear Show Atlantic City",
+          "city": "Atlantic City, NJ",
+          "country": "United States",
+          "start_date": "2027-03-18",
+          "end_date": "2027-03-20"
+        },
+        {
+          "id": "mid-america-trucking-show-mats-louisville-ky-2027-03",
+          "name": "Mid-America Trucking Show - MATS",
+          "city": "Louisville, KY",
+          "country": "United States",
+          "start_date": "2027-03-18",
+          "end_date": "2027-03-20"
+        },
+        {
+          "id": "jlc-live-residential-construction-show-new-england-providence-ri-2027-03",
+          "name": "JLC LIVE Residential Construction Show - New England",
+          "city": "Providence, RI",
+          "country": "United States",
+          "start_date": "2027-03-18",
+          "end_date": "2027-03-20"
+        },
+        {
+          "id": "cannacon-virginia-beach-va-2027-03",
+          "name": "CannaCon",
+          "city": "Virginia Beach, VA",
+          "country": "United States",
+          "start_date": "2027-03-18",
+          "end_date": "2027-03-19"
+        },
+        {
+          "id": "the-great-american-franchise-expo-ft-lauderdale-fl-2027-03",
+          "name": "The Great American Franchise Expo",
+          "city": "Ft. Lauderdale, FL",
+          "country": "United States",
+          "start_date": "2027-03-20",
+          "end_date": "2027-03-21"
+        },
+        {
+          "id": "new-england-restaurant-and-bar-show-boston-ma-2027-03",
+          "name": "New England Restaurant & Bar Show",
+          "city": "Boston, MA",
+          "country": "United States",
+          "start_date": "2027-03-21",
+          "end_date": "2027-03-22"
+        },
+        {
+          "id": "american-chemical-society-acs-spring-new-orleans-la-2027-03",
+          "name": "American Chemical Society - ACS Spring",
+          "city": "New Orleans, LA",
+          "country": "United States",
+          "start_date": "2027-03-21",
+          "end_date": "2027-03-25"
+        },
+        {
+          "id": "world-tea-expo-and-healthy-beverage-expo-las-vegas-nv-2027-03",
+          "name": "World Tea Expo & Healthy Beverage Expo",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-03-22",
+          "end_date": "2027-03-24"
+        },
+        {
+          "id": "cater-event-new-orleans-la-2027-03",
+          "name": "Cater+Event",
+          "city": "New Orleans, LA",
+          "country": "United States",
+          "start_date": "2027-03-22",
+          "end_date": "2027-03-25"
+        },
+        {
+          "id": "research-chefs-association-rca-culinology-expo-dallas-tx-2027-03",
+          "name": "Research Chefs Association - RCA Culinology Expo",
+          "city": "Dallas, TX",
+          "country": "United States",
+          "start_date": "2027-03-23",
+          "end_date": "2027-03-25"
+        },
+        {
+          "id": "northern-california-human-resource-association-hr-west-san-francisco-ca-2027-03",
+          "name": "Northern California Human Resource Association - HR West",
+          "city": "San Francisco, CA",
+          "country": "United States",
+          "start_date": "2027-03-23",
+          "end_date": "2027-03-24"
+        },
+        {
+          "id": "infraday-texas-austin-tx-2027-03",
+          "name": "Infraday Texas",
+          "city": "Austin, TX",
+          "country": "United States",
+          "start_date": "2027-03-24",
+          "end_date": "2027-03-24"
+        },
+        {
+          "id": "secureworld-houston-houston-tx-2027-03",
+          "name": "SecureWorld Houston",
+          "city": "Houston, TX",
+          "country": "United States",
+          "start_date": "2027-03-25",
+          "end_date": "2027-03-25"
+        },
+        {
+          "id": "inside-self-storage-world-expo-iss-world-expo-las-vegas-nv-2027-03",
+          "name": "Inside Self-Storage World Expo (ISS World Expo)",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-03-30",
+          "end_date": "2027-04-02"
+        },
+        {
+          "id": "international-sign-expo-isa-las-vegas-nv-2027-03",
+          "name": "International Sign Expo - ISA",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-03-31",
+          "end_date": "2027-04-02"
+        },
+        {
+          "id": "the-national-franchise-show-houston-tx-2027-04",
+          "name": "The National Franchise Show",
+          "city": "Houston, TX",
+          "country": "United States",
+          "start_date": "2027-04-03",
+          "end_date": "2027-04-04"
+        },
+        {
+          "id": "demo-days-festival-north-america-s-largest-outdoor-demo-festival-miami-fl-2027-04",
+          "name": "Demo Days Festival - North America's Largest Outdoor Demo Festival",
+          "city": "Miami, FL",
+          "country": "United States",
+          "start_date": "2027-04-03",
+          "end_date": "2027-04-04"
+        },
+        {
+          "id": "international-propane-expo-and-southeastern-convention-npga-nashville-tn-2027-04",
+          "name": "International Propane Expo & Southeastern Convention - NPGA",
+          "city": "Nashville, TN",
+          "country": "United States",
+          "start_date": "2027-04-04",
+          "end_date": "2027-04-06"
+        },
+        {
+          "id": "craft-brewers-conference-and-brewexpo-america-san-antonio-tx-2027-04",
+          "name": "Craft Brewers Conference & BrewExpo America®",
+          "city": "San Antonio, TX",
+          "country": "United States",
+          "start_date": "2027-04-05",
+          "end_date": "2027-04-07"
+        },
+        {
+          "id": "atlantic-builders-convention-abc-atlantic-city-nj-2027-04",
+          "name": "Atlantic Builders Convention - ABC",
+          "city": "Atlantic City, NJ",
+          "country": "United States",
+          "start_date": "2027-04-06",
+          "end_date": "2027-04-08"
+        },
+        {
+          "id": "coverings-orlando-fl-2027-04",
+          "name": "Coverings",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-04-06",
+          "end_date": "2027-04-09"
+        },
+        {
+          "id": "the-great-american-franchise-expo-orlando-fl-2027-04",
+          "name": "The Great American Franchise Expo",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-04-10",
+          "end_date": "2027-04-11"
+        },
+        {
+          "id": "active-collective-east-sports-and-fitness-wear-exhibition-miami-fl-2027-04",
+          "name": "Active Collective East - Sports and Fitness Wear Exhibition",
+          "city": "Miami, FL",
+          "country": "United States",
+          "start_date": "2027-04-13",
+          "end_date": "2027-04-14"
+        },
+        {
+          "id": "remtec-and-emerging-contaminants-summit-rosemont-il-2027-04",
+          "name": "RemTEC & Emerging Contaminants Summit",
+          "city": "Rosemont, IL",
+          "country": "United States",
+          "start_date": "2027-04-13",
+          "end_date": "2027-04-15"
+        },
+        {
+          "id": "new-jersey-association-for-justice-njaj-boardwalk-seminar-atlantic-city-nj-2027-04",
+          "name": "New Jersey Association for Justice - NJAJ Boardwalk Seminar",
+          "city": "Atlantic City, NJ",
+          "country": "United States",
+          "start_date": "2027-04-14",
+          "end_date": "2027-04-16"
+        },
+        {
+          "id": "infraday-california-los-angeles-ca-2027-04",
+          "name": "Infraday California",
+          "city": "Los Angeles, CA",
+          "country": "United States",
+          "start_date": "2027-04-14",
+          "end_date": "2027-04-14"
+        },
+        {
+          "id": "secureworld-kansas-city-kansas-city-ks-2027-04",
+          "name": "SecureWorld Kansas City",
+          "city": "Kansas City, KS",
+          "country": "United States",
+          "start_date": "2027-04-15",
+          "end_date": "2027-04-15"
+        },
+        {
+          "id": "american-council-for-engineering-companies-acec-washington-dc-2027-04",
+          "name": "American Council for Engineering Companies - ACEC",
+          "city": "Washington, DC",
+          "country": "United States",
+          "start_date": "2027-04-18",
+          "end_date": "2027-04-21"
+        },
+        {
+          "id": "transact-electronic-transactions-association-eta-las-vegas-nv-2027-04",
+          "name": "TRANSACT - Electronic Transactions Association - ETA",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-04-19",
+          "end_date": "2027-04-21"
+        },
+        {
+          "id": "franchise-expo-south-ft-lauderdale-fl-2027-04",
+          "name": "Franchise Expo South",
+          "city": "Ft. Lauderdale, FL",
+          "country": "United States",
+          "start_date": "2027-04-23",
+          "end_date": "2027-04-24"
+        },
+        {
+          "id": "the-great-american-franchise-expo-atlanta-ga-2027-04",
+          "name": "The Great American Franchise Expo",
+          "city": "Atlanta, GA",
+          "country": "United States",
+          "start_date": "2027-04-24",
+          "end_date": "2027-04-25"
+        },
+        {
+          "id": "southern-california-facilities-expo-anaheim-ca-2027-04",
+          "name": "Southern California Facilities Expo",
+          "city": "Anaheim, CA",
+          "country": "United States",
+          "start_date": "2027-04-28",
+          "end_date": "2027-04-29"
+        },
+        {
+          "id": "secureworld-boston-boston-ma-2027-04",
+          "name": "SecureWorld Boston",
+          "city": "Boston, MA",
+          "country": "United States",
+          "start_date": "2027-04-28",
+          "end_date": "2027-04-29"
+        },
+        {
+          "id": "demo-days-festival-north-america-s-largest-outdoor-demo-festival-austin-tx-2027-05",
+          "name": "Demo Days Festival - North America's Largest Outdoor Demo Festival",
+          "city": "Austin, TX",
+          "country": "United States",
+          "start_date": "2027-05-01",
+          "end_date": "2027-05-02"
+        },
+        {
+          "id": "midwest-market-days-river-grove-il-2027-05",
+          "name": "Midwest Market Days",
+          "city": "River Grove, IL",
+          "country": "United States",
+          "start_date": "2027-05-03",
+          "end_date": "2027-05-04"
+        },
+        {
+          "id": "secureworld-philadelphia-philadelphia-pa-2027-05",
+          "name": "SecureWorld Philadelphia",
+          "city": "Philadelphia, PA",
+          "country": "United States",
+          "start_date": "2027-05-05",
+          "end_date": "2027-05-06"
+        },
+        {
+          "id": "northwest-facilities-and-machine-tool-show-portland-or-2027-05",
+          "name": "Northwest Facilities & Machine Tool Show",
+          "city": "Portland, OR",
+          "country": "United States",
+          "start_date": "2027-05-05",
+          "end_date": "2027-05-06"
+        },
+        {
+          "id": "roller-skating-association-rsa-s-annual-roller-skating-convention-and-trade-show-orlando-fl-2027-05",
+          "name": "Roller Skating Association - RSA's Annual Roller Skating Convention and Trade Show",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-05-09",
+          "end_date": "2027-05-13"
+        },
+        {
+          "id": "washington-recreation-and-park-association-wrpa-annual-conference-spokane-wa-2027-05",
+          "name": "Washington Recreation & Park Association - WRPA Annual Conference",
+          "city": "Spokane, WA",
+          "country": "United States",
+          "start_date": "2027-05-11",
+          "end_date": "2027-05-14"
+        },
+        {
+          "id": "abc-kids-expo-all-baby-and-child-las-vegas-nv-2027-05",
+          "name": "ABC Kids Expo - All Baby & Child",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "start_date": "2027-05-12",
+          "end_date": "2027-05-14"
+        },
+        {
+          "id": "secureworld-south-florida-hollywood-fl-2027-05",
+          "name": "SecureWorld South Florida",
+          "city": "Hollywood, FL",
+          "country": "United States",
+          "start_date": "2027-05-13",
+          "end_date": "2027-05-13"
+        },
+        {
+          "id": "infraday-power-grid-and-large-loads-houston-tx-2027-05",
+          "name": "Infraday Power, Grid & Large Loads",
+          "city": "Houston, TX",
+          "country": "United States",
+          "start_date": "2027-05-13",
+          "end_date": "2027-05-13"
+        },
+        {
+          "id": "the-great-american-franchise-expo-kansas-city-mo-2027-05",
+          "name": "The Great American Franchise Expo",
+          "city": "Kansas City, MO",
+          "country": "United States",
+          "start_date": "2027-05-15",
+          "end_date": "2027-05-16"
+        },
+        {
+          "id": "leadingage-california-bold-annual-conference-and-expo-palm-desert-ca-2027-05",
+          "name": "LeadingAge California BOLD Annual Conference & Expo",
+          "city": "Palm Desert, CA",
+          "country": "United States",
+          "start_date": "2027-05-18",
+          "end_date": "2027-05-21"
+        },
+        {
+          "id": "florida-school-nutrition-association-the-gathering-table-annual-conference-ocala-fl-2027-05",
+          "name": "Florida School Nutrition Association - The Gathering Table (Annual Conference)",
+          "city": "Ocala, FL",
+          "country": "United States",
+          "start_date": "2027-05-21",
+          "end_date": "2027-05-22"
+        },
+        {
+          "id": "demo-days-festival-north-america-s-largest-outdoor-demo-festival-dallas-tx-2027-05",
+          "name": "Demo Days Festival - North America's Largest Outdoor Demo Festival",
+          "city": "Dallas, TX",
+          "country": "United States",
+          "start_date": "2027-05-22",
+          "end_date": "2027-05-23"
+        },
+        {
+          "id": "food-innovation-and-manufacturing-forum-rosemont-il-2027-05",
+          "name": "Food Innovation & Manufacturing Forum",
+          "city": "Rosemont, IL",
+          "country": "United States",
+          "start_date": "2027-05-24",
+          "end_date": "2027-05-26"
+        },
+        {
+          "id": "secureworld-chicago-rosemont-il-2027-05",
+          "name": "SecureWorld Chicago",
+          "city": "Rosemont, IL",
+          "country": "United States",
+          "start_date": "2027-05-26",
+          "end_date": "2027-05-26"
+        },
+        {
+          "id": "infraday-defense-and-national-security-infrastructure-alington-va-2027-06",
+          "name": "Infraday Defense & National Security Infrastructure",
+          "city": "Alington, VA",
+          "country": "United States",
+          "start_date": "2027-06-02",
+          "end_date": "2027-06-02"
+        },
+        {
+          "id": "the-great-american-franchise-expo-dallas-tx-2027-06",
+          "name": "The Great American Franchise Expo",
+          "city": "Dallas, TX",
+          "country": "United States",
+          "start_date": "2027-06-05",
+          "end_date": "2027-06-06"
+        },
+        {
+          "id": "american-public-transportation-association-apta-rail-conference-st-louis-mo-2027-06",
+          "name": "American Public Transportation Association - APTA Rail Conference",
+          "city": "St. Louis, MO",
+          "country": "United States",
+          "start_date": "2027-06-06",
+          "end_date": "2027-06-09"
+        },
+        {
+          "id": "secureworld-phoenix-phoenix-az-2027-06",
+          "name": "SecureWorld Phoenix",
+          "city": "Phoenix, AZ",
+          "country": "United States",
+          "start_date": "2027-06-09",
+          "end_date": "2027-06-09"
+        },
+        {
+          "id": "dallas-apparel-and-accessories-june-dallas-tx-2027-06",
+          "name": "Dallas Apparel & Accessories - June",
+          "city": "Dallas, TX",
+          "country": "United States",
+          "start_date": "2027-06-15",
+          "end_date": "2027-06-18"
+        },
+        {
+          "id": "infraday-construction-ai-and-digital-delivery-mountain-view-ca-2027-06",
+          "name": "Infraday Construction AI & Digital Delivery",
+          "city": "Mountain View, CA",
+          "country": "United States",
+          "start_date": "2027-06-15",
+          "end_date": "2027-06-15"
+        },
+        {
+          "id": "the-festival-of-genomics-and-biodata-fog-boston-boston-ma-2027-06",
+          "name": "The Festival of Genomics and Biodata - FOG Boston",
+          "city": "Boston, MA",
+          "country": "United States",
+          "start_date": "2027-06-16",
+          "end_date": "2027-06-17"
+        }
+      ],
+      "removed": [
+        {
+          "id": "hotel-fair-seoul-2027-01",
+          "name": "Hotel Fair",
+          "city": "Seoul",
+          "country": "South Korea",
+          "start_date": "2027-01-20",
+          "end_date": "2027-01-22"
+        },
+        {
+          "id": "iigf-india-international-garment-fair-new-delhi-2027-02",
+          "name": "IIGF - India International Garment Fair",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-02-17",
+          "end_date": "2027-02-20"
+        },
+        {
+          "id": "wca-world-china-international-logistics-singapore-2027-02",
+          "name": "WCA World - China International Logistics",
+          "city": "Singapore",
+          "country": "Singapore",
+          "start_date": "2027-02-21",
+          "end_date": "2027-02-25"
+        },
+        {
+          "id": "wind-energy-asia-kaohsiung-2027-03",
+          "name": "Wind Energy Asia",
+          "city": "Kaohsiung",
+          "country": "Taiwan",
+          "start_date": "2027-03-17",
+          "end_date": "2027-03-19"
+        },
+        {
+          "id": "drones-and-uncrewed-asia-d-and-ua-singapore-2027-03",
+          "name": "Drones & Uncrewed Asia - D & UA",
+          "city": "Singapore",
+          "country": "Singapore",
+          "start_date": "2027-03-18",
+          "end_date": "2027-03-18"
+        },
+        {
+          "id": "morocco-fashion-style-andtex-morocco-international-textiles-fashion-and-machinery-exhibition-casablanca-2027-04",
+          "name": "MOROCCO FASHION STYLE &TEX - Morocco International Textiles, Fashion and Machinery Exhibition",
+          "city": "Casablanca",
+          "country": "Morocco",
+          "start_date": "2027-04-01",
+          "end_date": "2027-04-04"
+        },
+        {
+          "id": "morocco-home-textile-expo-morocco-international-home-textile-expo-casablanca-2027-04",
+          "name": "MOROCCO HOME TEXTILE EXPO - Morocco International Home Textile Expo",
+          "city": "Casablanca",
+          "country": "Morocco",
+          "start_date": "2027-04-01",
+          "end_date": "2027-04-04"
+        },
+        {
+          "id": "morocco-leather-morocco-international-leather-and-shoes-fair-casablanca-2027-04",
+          "name": "MOROCCO LEATHER - Morocco International Leather & Shoes Fair",
+          "city": "Casablanca",
+          "country": "Morocco",
+          "start_date": "2027-04-01",
+          "end_date": "2027-04-04"
+        },
+        {
+          "id": "the-great-british-expos-midlands-expo-birmingham-2027-04",
+          "name": "The Great British Expos - Midlands Expo",
+          "city": "Birmingham",
+          "country": "United Kingdom",
+          "start_date": "2027-04-15",
+          "end_date": "2027-04-15"
+        },
+        {
+          "id": "canadian-hydrogen-convention-edmonton-ab-2027-04",
+          "name": "Canadian Hydrogen Convention",
+          "city": "Edmonton, AB",
+          "country": "Canada",
+          "start_date": "2027-04-20",
+          "end_date": "2027-04-22"
+        },
+        {
+          "id": "powertage-platform-for-the-swiss-electricity-industry-zurich-2027-05",
+          "name": "Powertage - Platform for the Swiss Electricity Industry",
+          "city": "Zurich",
+          "country": "Switzerland",
+          "start_date": "2027-05-16",
+          "end_date": "2027-05-18"
+        },
+        {
+          "id": "leadingage-california-annual-conference-and-expo-palm-desert-ca-2027-05",
+          "name": "LeadingAge California Annual Conference & Expo",
+          "city": "Palm Desert, CA",
+          "country": "United States",
+          "start_date": "2027-05-18",
+          "end_date": "2027-05-21"
+        },
+        {
+          "id": "pharmchina-spring-guangzhou-2027-05",
+          "name": "PHARMCHINA Spring",
+          "city": "Guangzhou",
+          "country": "China",
+          "start_date": "2027-05-19",
+          "end_date": "2027-05-21"
+        },
+        {
+          "id": "ecomondo-china-chengdu-international-environmental-protection-expo-cdepe-chengdu-2027-05",
+          "name": "ECOMONDO China - Chengdu International Environmental Protection Expo - CDEPE",
+          "city": "Chengdu",
+          "country": "China",
+          "start_date": "2027-05-20",
+          "end_date": "2027-05-22"
+        },
+        {
+          "id": "the-festival-of-genomics-and-biodata-boston-ma-2027-06",
+          "name": "The Festival of Genomics and Biodata",
+          "city": "Boston, MA",
+          "country": "United States",
+          "start_date": "2027-06-15",
+          "end_date": "2027-06-17"
+        },
+        {
+          "id": "data-center-asia-hong-kong-2027-07",
+          "name": "Data Center Asia",
+          "city": "Hong Kong",
+          "country": "China",
+          "start_date": "2027-07-07",
+          "end_date": "2027-07-08"
+        },
+        {
+          "id": "ev-india-an-electric-motor-vehicle-show-new-delhi-2027-09",
+          "name": "EV India - An Electric Motor Vehicle Show",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-09-16",
+          "end_date": "2027-09-18"
+        },
+        {
+          "id": "american-association-of-bovine-practitioners-aabp-louisville-ky-2027-09",
+          "name": "American Association of Bovine Practitioners - AABP",
+          "city": "Louisville, KY",
+          "country": "United States",
+          "start_date": "2027-09-16",
+          "end_date": "2027-09-18"
+        },
+        {
+          "id": "delhi-jewellery-and-gem-fair-new-delhi-2027-09",
+          "name": "Delhi Jewellery and Gem Fair",
+          "city": "New Delhi",
+          "country": "India",
+          "start_date": "2027-09-18",
+          "end_date": "2027-09-20"
+        },
+        {
+          "id": "humanx-the-1-ai-stage-comes-to-europe-amsterdam-2027-09",
+          "name": "HumanX - The #1 AI Stage Comes to Europe",
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "start_date": "2027-09-20",
+          "end_date": "2027-09-22"
+        },
+        {
+          "id": "oman-health-exhibition-and-conference-muscat-2027-09",
+          "name": "Oman Health Exhibition & Conference",
+          "city": "Muscat",
+          "country": "Oman",
+          "start_date": "2027-09-20",
+          "end_date": "2027-09-22"
+        },
+        {
+          "id": "air-space-and-cyber-conference-washington-dc-2027-09",
+          "name": "Air, Space & Cyber Conference",
+          "city": "Washington, DC",
+          "country": "United States",
+          "start_date": "2027-09-20",
+          "end_date": "2027-09-22"
+        },
+        {
+          "id": "all-about-automation-wetzlar-2027-09",
+          "name": "All About Automation",
+          "city": "Wetzlar",
+          "country": "Germany",
+          "start_date": "2027-09-21",
+          "end_date": "2027-09-22"
+        },
+        {
+          "id": "diving-equipment-and-marketing-association-dema-orlando-fl-2027-11",
+          "name": "Diving Equipment & Marketing Association - DEMA",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "start_date": "2027-11-02",
+          "end_date": "2027-11-05"
+        }
+      ],
+      "changed": [
+        {
+          "id": "iaapa-expo-europe-vienna-2027-09",
+          "name": "IAAPA Expo Europe",
+          "city": "Vienna",
+          "country": "Austria",
+          "from": {
+            "start": "2027-09-20",
+            "end": "2027-09-24"
+          },
+          "to": {
+            "start": "2027-09-21",
+            "end": "2027-09-23"
+          }
+        },
+        {
+          "id": "jewellery-and-gem-jgw-hong-kong-hong-kong-2027-06",
+          "name": "Jewellery & Gem - JGW Hong Kong",
+          "city": "Hong Kong",
+          "country": "China",
+          "from": {
+            "start": "2027-06-16",
+            "end": "2027-06-20"
+          },
+          "to": {
+            "start": "2027-06-17",
+            "end": "2027-06-20"
+          }
+        },
+        {
+          "id": "franchise-india-new-delhi-2027-05",
+          "name": "Franchise India",
+          "city": "New Delhi",
+          "country": "India",
+          "from": {
+            "start": "2027-05-16",
+            "end": "2027-05-17"
+          },
+          "to": {
+            "start": "2027-05-15",
+            "end": "2027-05-16"
+          }
+        },
+        {
+          "id": "warsaw-medical-expo-international-trade-fair-of-equipment-and-devices-for-medical-facilities-warsaw-2027-09",
+          "name": "Warsaw Medical Expo - International Trade Fair of Equipment and Devices for Medical Facilities",
+          "city": "Warsaw",
+          "country": "Poland",
+          "from": {
+            "start": "2027-09-21",
+            "end": "2027-09-23"
+          },
+          "to": {
+            "start": "2027-09-23",
+            "end": "2027-09-25"
+          }
+        },
+        {
+          "id": "saudi-wood-expo-riyadh-2027-09",
+          "name": "Saudi Wood Expo",
+          "city": "Riyadh",
+          "country": "Saudi Arabia",
+          "from": {
+            "start": "2027-09-19",
+            "end": "2027-09-21"
+          },
+          "to": {
+            "start": "2027-09-13",
+            "end": "2027-09-15"
+          }
+        },
+        {
+          "id": "wats-world-aviation-training-conference-and-tradeshow-orlando-fl-2027-04",
+          "name": "WATS - World Aviation Training Conference & Tradeshow",
+          "city": "Orlando, FL",
+          "country": "United States",
+          "from": {
+            "start": "2027-04-21",
+            "end": "2027-04-22"
+          },
+          "to": {
+            "start": "2027-04-20",
+            "end": "2027-04-22"
+          }
+        },
+        {
+          "id": "media-financial-management-mfm-financial-leaders-forum-minneapolis-mn-2027-05",
+          "name": "Media Financial Management - MFM Financial Leaders Forum",
+          "city": "Minneapolis, MN",
+          "country": "United States",
+          "from": {
+            "start": "2027-05-17",
+            "end": "2027-05-20"
+          },
+          "to": {
+            "start": "2027-05-17",
+            "end": "2027-05-19"
+          }
+        },
+        {
+          "id": "virginia-funeral-directors-association-vfda-virginia-beach-va-2027-06",
+          "name": "Virginia Funeral Directors Association - VFDA",
+          "city": "Virginia Beach, VA",
+          "country": "United States",
+          "from": {
+            "start": "2027-06-15",
+            "end": "2027-06-17"
+          },
+          "to": {
+            "start": "2027-06-13",
+            "end": "2027-06-15"
+          }
+        },
+        {
+          "id": "national-sheriffs-association-nsa-annual-conference-charlotte-nc-2027-06",
+          "name": "National Sheriffs' Association - NSA Annual Conference",
+          "city": "Charlotte, NC",
+          "country": "United States",
+          "from": {
+            "start": "2027-06-21",
+            "end": "2027-06-24"
+          },
+          "to": {
+            "start": "2027-06-20",
+            "end": "2027-06-24"
+          }
+        },
+        {
+          "id": "the-ieee-cvf-conference-on-computer-vision-and-pattern-recognition-seattle-wa-2027-06",
+          "name": "The IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+          "city": "Seattle, WA",
+          "country": "United States",
+          "from": {
+            "start": "2027-06-20",
+            "end": "2027-06-25"
+          },
+          "to": {
+            "start": "2027-06-20",
+            "end": "2027-06-24"
+          }
+        },
+        {
+          "id": "mdandm-midwest-minneapolis-mn-2027-10",
+          "name": "MD&M Midwest",
+          "city": "Minneapolis, MN",
+          "country": "United States",
+          "from": {
+            "start": "2027-10-27",
+            "end": "2027-10-28"
+          },
+          "to": {
+            "start": "2027-10-26",
+            "end": "2027-10-28"
+          }
+        },
+        {
+          "id": "supplyside-global-las-vegas-nv-2027-11",
+          "name": "SupplySide Global",
+          "city": "Las Vegas, NV",
+          "country": "United States",
+          "from": {
+            "start": "2027-11-15",
+            "end": "2027-11-19"
+          },
+          "to": {
+            "start": "2027-11-17",
+            "end": "2027-11-19"
+          }
+        },
+        {
+          "id": "food-and-hotel-hanoi-hanoi-2027-09",
+          "name": "Food & Hotel Hanoi",
+          "city": "Hanoi",
+          "country": "Vietnam",
+          "from": {
+            "start": "2027-09-21",
+            "end": "2027-09-23"
+          },
+          "to": {
+            "start": "2027-09-15",
+            "end": "2027-09-17"
+          }
+        },
+        {
+          "id": "jewellery-and-gem-fair-delhi-djgf-signature-new-delhi-2027-03",
+          "previous_id": "jewellery-and-gem-fair-delhi-djgf-signature-new-delhi-2027-02",
+          "name": "Jewellery & Gem Fair Delhi - DJGF Signature",
+          "city": "New Delhi",
+          "country": "India",
+          "from": {
+            "start": "2027-02-20",
+            "end": "2027-02-22"
+          },
+          "to": {
+            "start": "2027-03-13",
+            "end": "2027-03-15"
+          }
+        },
+        {
+          "id": "saudi-woodshow-international-wood-and-wood-machinery-show-riyadh-2027-11",
+          "previous_id": "saudi-woodshow-international-wood-and-wood-machinery-show-riyadh-2027-09",
+          "name": "Saudi WoodShow - International Wood & Wood Machinery Show",
+          "city": "Riyadh",
+          "country": "Saudi Arabia",
+          "from": {
+            "start": "2027-09-20",
+            "end": "2027-09-22"
+          },
+          "to": {
+            "start": "2027-11-16",
+            "end": "2027-11-18"
+          }
+        }
+      ],
+      "counts": {
+        "added": 386,
+        "removed": 24,
+        "changed": 15,
+        "ended": 27,
+        "merged": 39
+      }
+    },
+    {
       "date": "2026-12-14",
       "added": [
         {
@@ -12190,2205 +14210,6 @@
         "removed": 22,
         "changed": 6,
         "ended": 99
-      }
-    },
-    {
-      "date": "2026-11-02",
-      "added": [
-        {
-          "id": "nsta-national-conference-indianapolis-in-2026-11",
-          "name": "NSTA NATIONAL CONFERENCE",
-          "city": "Indianapolis, IN",
-          "country": "United States",
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-07"
-        },
-        {
-          "id": "salon-antiquites-brocante-quimper-2026-11",
-          "name": "SALON ANTIQUITÉS BROCANTE",
-          "city": "Quimper",
-          "country": "France",
-          "start_date": "2026-11-06",
-          "end_date": "2026-11-08"
-        },
-        {
-          "id": "salon-du-bon-paris-2026-11",
-          "name": "SALON DU BON",
-          "city": "Paris",
-          "country": "France",
-          "start_date": "2026-11-06",
-          "end_date": "2026-11-08"
-        },
-        {
-          "id": "fiera-dell-elettronica-brescia-brescia-2026-11",
-          "name": "FIERA DELL’ELETTRONICA - BRESCIA",
-          "city": "Brescia",
-          "country": "Italy",
-          "start_date": "2026-11-14",
-          "end_date": "2026-11-15"
-        },
-        {
-          "id": "luxury-meetings-wailea-hi-2026-11",
-          "name": "LUXURY MEETINGS",
-          "city": "Wailea, HI",
-          "country": "United States",
-          "start_date": "2026-11-17",
-          "end_date": "2026-11-19"
-        },
-        {
-          "id": "pasadena-guns-and-knife-show-pasadena-tx-2026-11",
-          "name": "PASADENA GUNS & KNIFE SHOW",
-          "city": "Pasadena, TX",
-          "country": "United States",
-          "start_date": "2026-11-21",
-          "end_date": "2026-11-22"
-        },
-        {
-          "id": "salon-du-livre-et-de-la-presse-jeunesse-saint-denis-2026-11",
-          "name": "SALON DU LIVRE ET DE LA PRESSE JEUNESSE",
-          "city": "Saint-Denis",
-          "country": "France",
-          "start_date": "2026-11-25",
-          "end_date": "2026-11-30"
-        },
-        {
-          "id": "solarplaza-seminar-bess-ireland-dublin-2026-11",
-          "name": "SOLARPLAZA SEMINAR BESS IRELAND",
-          "city": "Dublin",
-          "country": "Ireland",
-          "start_date": "2026-11-26",
-          "end_date": "2026-11-26"
-        },
-        {
-          "id": "mesquite-rodeo-guns-and-knife-show-dallas-tx-2026-11",
-          "name": "MESQUITE RODEO GUNS & KNIFE SHOW",
-          "city": "Dallas, TX",
-          "country": "United States",
-          "start_date": "2026-11-28",
-          "end_date": "2026-11-29"
-        },
-        {
-          "id": "mig-mostra-internazionale-del-gelato-artigianale-longarone-2026-11",
-          "name": "MIG - MOSTRA INTERNAZIONALE DEL GELATO ARTIGIANALE",
-          "city": "Longarone",
-          "country": "Italy",
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-02"
-        },
-        {
-          "id": "life-sciences-workplace-london-london-2026-12",
-          "name": "LIFE SCIENCES WORKPLACE - LONDON",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2026-12-01",
-          "end_date": "2026-12-01"
-        },
-        {
-          "id": "access-masters-athens-athens-2026-12",
-          "name": "ACCESS MASTERS - ATHENS",
-          "city": "Athens",
-          "country": "Greece",
-          "start_date": "2026-12-03",
-          "end_date": "2026-12-03"
-        },
-        {
-          "id": "art3f-marseille-marseille-2026-12",
-          "name": "ART3F MARSEILLE",
-          "city": "Marseille",
-          "country": "France",
-          "start_date": "2026-12-04",
-          "end_date": "2026-12-06"
-        },
-        {
-          "id": "chartres-en-poupees-chartres-2026-12",
-          "name": "CHARTRES EN POUPÉES",
-          "city": "Chartres",
-          "country": "France",
-          "start_date": "2026-12-05",
-          "end_date": "2026-12-06"
-        },
-        {
-          "id": "atlanta-rv-expo-atlanta-ga-2027-01",
-          "name": "ATLANTA RV EXPO",
-          "city": "Atlanta, GA",
-          "country": "United States",
-          "start_date": "2027-01-08",
-          "end_date": "2027-01-10"
-        },
-        {
-          "id": "new-braunfels-antique-show-new-braunfels-tx-2027-01",
-          "name": "NEW BRAUNFELS ANTIQUE SHOW",
-          "city": "New Braunfels, TX",
-          "country": "United States",
-          "start_date": "2027-01-08",
-          "end_date": "2027-01-10"
-        },
-        {
-          "id": "riverside-home-and-backyard-show-riverside-ca-2027-01",
-          "name": "RIVERSIDE HOME & BACKYARD SHOW",
-          "city": "Riverside, CA",
-          "country": "United States",
-          "start_date": "2027-01-09",
-          "end_date": "2027-01-10"
-        },
-        {
-          "id": "luxury-bridal-expo-georgios-banquets-orland-park-chicago-il-2027-01",
-          "name": "LUXURY BRIDAL EXPO GEORGIOS BANQUETS ORLAND PARK",
-          "city": "Chicago, IL",
-          "country": "United States",
-          "start_date": "2027-01-10",
-          "end_date": "2027-01-10"
-        },
-        {
-          "id": "auversup-clermont-ferrand-2027-01",
-          "name": "AUVERSUP",
-          "city": "Clermont-Ferrand",
-          "country": "France",
-          "start_date": "2027-01-15",
-          "end_date": "2027-01-16"
-        },
-        {
-          "id": "esotika-pet-show-erba-erba-2027-01",
-          "name": "ESOTIKA PET SHOW - ERBA",
-          "city": "Erba",
-          "country": "Italy",
-          "start_date": "2027-01-16",
-          "end_date": "2027-01-17"
-        },
-        {
-          "id": "luxury-bridal-expo-hyatt-regency-schaumburg-schaumburg-il-2027-01",
-          "name": "LUXURY BRIDAL EXPO HYATT REGENCY SCHAUMBURG",
-          "city": "Schaumburg, IL",
-          "country": "United States",
-          "start_date": "2027-01-17",
-          "end_date": "2027-01-17"
-        },
-        {
-          "id": "chance-giessen-2027-01",
-          "name": "CHANCE",
-          "city": "Giessen",
-          "country": "Germany",
-          "start_date": "2027-01-17",
-          "end_date": "2027-01-18"
-        },
-        {
-          "id": "the-decorative-fair-london-2027-01",
-          "name": "THE DECORATIVE FAIR",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-01-19",
-          "end_date": "2027-01-24"
-        },
-        {
-          "id": "jacksonville-boat-show-jacksonville-fl-2027-01",
-          "name": "JACKSONVILLE BOAT SHOW",
-          "city": "Jacksonville, FL",
-          "country": "United States",
-          "start_date": "2027-01-22",
-          "end_date": "2027-01-24"
-        },
-        {
-          "id": "cheval-passion-avignon-2027-01",
-          "name": "CHEVAL PASSION",
-          "city": "Avignon",
-          "country": "France",
-          "start_date": "2027-01-23",
-          "end_date": "2027-01-24"
-        },
-        {
-          "id": "luxury-bridal-expo-and-8203-embassy-suites-hilton-naperville-naperville-il-2027-01",
-          "name": "LUXURY BRIDAL EXPO &#8203;EMBASSY SUITES HILTON NAPERVILLE",
-          "city": "Naperville, IL",
-          "country": "United States",
-          "start_date": "2027-01-24",
-          "end_date": "2027-01-24"
-        },
-        {
-          "id": "access-mba-fort-worth-fort-worth-tx-2027-01",
-          "name": "ACCESS MBA - FORT WORTH",
-          "city": "Fort Worth, TX",
-          "country": "United States",
-          "start_date": "2027-01-28",
-          "end_date": "2027-01-28"
-        },
-        {
-          "id": "salon-de-l-habitat-and-des-economies-d-energies-montbeliard-montbeliard-2027-01",
-          "name": "SALON DE L’HABITAT & DES ÉCONOMIES D’ENERGIES – MONTBÉLIARD",
-          "city": "Montbéliard",
-          "country": "France",
-          "start_date": "2027-01-29",
-          "end_date": "2027-02-01"
-        },
-        {
-          "id": "mostra-rota-athens-2027-01",
-          "name": "MOSTRA ROTA",
-          "city": "Athens",
-          "country": "Greece",
-          "start_date": "2027-01-29",
-          "end_date": "2027-01-31"
-        },
-        {
-          "id": "sticks-and-stones-koln-cologne-2027-01",
-          "name": "STICKS & STONES - KÖLN",
-          "city": "Cologne",
-          "country": "Germany",
-          "start_date": "2027-01-30",
-          "end_date": "2027-01-30"
-        },
-        {
-          "id": "access-mba-raleigh-durham-raleigh-nc-2027-02",
-          "name": "ACCESS MBA - RALEIGH-DURHAM",
-          "city": "Raleigh, NC",
-          "country": "United States",
-          "start_date": "2027-02-01",
-          "end_date": "2027-02-01"
-        },
-        {
-          "id": "access-mba-baltimore-baltimore-md-2027-02",
-          "name": "ACCESS MBA - BALTIMORE",
-          "city": "Baltimore, MD",
-          "country": "United States",
-          "start_date": "2027-02-04",
-          "end_date": "2027-02-04"
-        },
-        {
-          "id": "solutions-cse-brest-brest-2027-02",
-          "name": "SOLUTIONS CSE BREST",
-          "city": "Brest",
-          "country": "France",
-          "start_date": "2027-02-04",
-          "end_date": "2027-02-04"
-        },
-        {
-          "id": "access-masters-new-york-new-york-ny-2027-02",
-          "name": "ACCESS MASTERS - NEW YORK",
-          "city": "New York, NY",
-          "country": "United States",
-          "start_date": "2027-02-05",
-          "end_date": "2027-02-05"
-        },
-        {
-          "id": "esotika-pet-show-arezzo-arezzo-2027-02",
-          "name": "ESOTIKA PET SHOW - AREZZO",
-          "city": "Arezzo",
-          "country": "Italy",
-          "start_date": "2027-02-06",
-          "end_date": "2027-02-07"
-        },
-        {
-          "id": "luxury-bridal-expo-and-8203-doubletree-oak-brook-oak-brook-il-2027-02",
-          "name": "LUXURY BRIDAL EXPO &#8203;DOUBLETREE OAK BROOK",
-          "city": "Oak Brook, IL",
-          "country": "United States",
-          "start_date": "2027-02-07",
-          "end_date": "2027-02-07"
-        },
-        {
-          "id": "access-masters-boston-boston-ma-2027-02",
-          "name": "ACCESS MASTERS - BOSTON",
-          "city": "Boston, MA",
-          "country": "United States",
-          "start_date": "2027-02-08",
-          "end_date": "2027-02-08"
-        },
-        {
-          "id": "access-masters-chicago-chicago-il-2027-02",
-          "name": "ACCESS MASTERS - CHICAGO",
-          "city": "Chicago, IL",
-          "country": "United States",
-          "start_date": "2027-02-10",
-          "end_date": "2027-02-10"
-        },
-        {
-          "id": "bridal-showcase-mountain-america-expo-center-sandy-ut-2027-02",
-          "name": "BRIDAL SHOWCASE - MOUNTAIN AMERICA EXPO CENTER",
-          "city": "Sandy, UT",
-          "country": "United States",
-          "start_date": "2027-02-13",
-          "end_date": "2027-02-13"
-        },
-        {
-          "id": "activate-and-elevate-las-vegas-las-vegas-nv-2027-02",
-          "name": "ACTIVATE AND ELEVATE LAS VEGAS",
-          "city": "Las Vegas, NV",
-          "country": "United States",
-          "start_date": "2027-02-18",
-          "end_date": "2027-02-20"
-        },
-        {
-          "id": "access-mba-copenhagen-copenhagen-2027-02",
-          "name": "ACCESS MBA - COPENHAGEN",
-          "city": "Copenhagen",
-          "country": "Denmark",
-          "start_date": "2027-02-27",
-          "end_date": "2027-02-27"
-        },
-        {
-          "id": "esotika-pet-show-vercelli-vercelli-2027-02",
-          "name": "ESOTIKA PET SHOW - VERCELLI",
-          "city": "Vercelli",
-          "country": "Italy",
-          "start_date": "2027-02-27",
-          "end_date": "2027-02-28"
-        },
-        {
-          "id": "access-mba-geneva-geneve-2027-03",
-          "name": "ACCESS MBA - GENEVA",
-          "city": "Geneve",
-          "country": "Switzerland",
-          "start_date": "2027-03-01",
-          "end_date": "2027-03-01"
-        },
-        {
-          "id": "access-mba-zurich-zurich-2027-03",
-          "name": "ACCESS MBA - ZURICH",
-          "city": "Zurich",
-          "country": "Switzerland",
-          "start_date": "2027-03-02",
-          "end_date": "2027-03-02"
-        },
-        {
-          "id": "access-masters-london-london-2027-03",
-          "name": "ACCESS MASTERS - LONDON",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-03-03",
-          "end_date": "2027-03-03"
-        },
-        {
-          "id": "mein-hund-nurnberg-nuremberg-2027-03",
-          "name": "MEIN HUND - NÜRNBERG",
-          "city": "Nuremberg",
-          "country": "Germany",
-          "start_date": "2027-03-06",
-          "end_date": "2027-03-07"
-        },
-        {
-          "id": "access-masters-milan-milan-2027-03",
-          "name": "ACCESS MASTERS - MILAN",
-          "city": "Milan",
-          "country": "Italy",
-          "start_date": "2027-03-07",
-          "end_date": "2027-03-07"
-        },
-        {
-          "id": "access-masters-lisbon-lisbon-2027-03",
-          "name": "ACCESS MASTERS - LISBON",
-          "city": "Lisbon",
-          "country": "Portugal",
-          "start_date": "2027-03-08",
-          "end_date": "2027-03-08"
-        },
-        {
-          "id": "access-masters-berlin-berlin-2027-03",
-          "name": "ACCESS MASTERS - BERLIN",
-          "city": "Berlin",
-          "country": "Germany",
-          "start_date": "2027-03-10",
-          "end_date": "2027-03-10"
-        },
-        {
-          "id": "solutions-cse-metz-metz-2027-03",
-          "name": "SOLUTIONS CSE METZ",
-          "city": "Metz",
-          "country": "France",
-          "start_date": "2027-03-11",
-          "end_date": "2027-03-12"
-        },
-        {
-          "id": "access-masters-munich-munich-2027-03",
-          "name": "ACCESS MASTERS - MUNICH",
-          "city": "Munich",
-          "country": "Germany",
-          "start_date": "2027-03-14",
-          "end_date": "2027-03-14"
-        },
-        {
-          "id": "access-masters-brussels-brussels-2027-03",
-          "name": "ACCESS MASTERS - BRUSSELS",
-          "city": "Brussels",
-          "country": "Belgium",
-          "start_date": "2027-03-15",
-          "end_date": "2027-03-15"
-        },
-        {
-          "id": "solutions-cse-la-grande-motte-la-grande-motte-2027-03",
-          "name": "SOLUTIONS CSE LA GRANDE-MOTTE",
-          "city": "La Grande-Motte",
-          "country": "France",
-          "start_date": "2027-03-16",
-          "end_date": "2027-03-16"
-        },
-        {
-          "id": "access-masters-vienna-vienna-2027-03",
-          "name": "ACCESS MASTERS - VIENNA",
-          "city": "Vienna",
-          "country": "Austria",
-          "start_date": "2027-03-18",
-          "end_date": "2027-03-18"
-        },
-        {
-          "id": "retromania-in-and-8203-loveland-co-loveland-co-2027-03",
-          "name": "RETROMANIA IN &#8203;LOVELAND, CO",
-          "city": "Loveland, CO",
-          "country": "United States",
-          "start_date": "2027-03-20",
-          "end_date": "2027-03-20"
-        },
-        {
-          "id": "esotika-pet-show-ferrara-ferrara-2027-03",
-          "name": "ESOTIKA PET SHOW - FERRARA",
-          "city": "Ferrara",
-          "country": "Italy",
-          "start_date": "2027-03-20",
-          "end_date": "2027-03-21"
-        },
-        {
-          "id": "access-masters-amsterdam-amsterdam-2027-03",
-          "name": "ACCESS MASTERS - AMSTERDAM",
-          "city": "Amsterdam",
-          "country": "Netherlands",
-          "start_date": "2027-03-22",
-          "end_date": "2027-03-22"
-        },
-        {
-          "id": "solutions-cse-zooparc-de-beauval-saint-aignan-2027-03",
-          "name": "SOLUTIONS CSE ZOOPARC DE BEAUVAL",
-          "city": "Saint-Aignan",
-          "country": "France",
-          "start_date": "2027-03-23",
-          "end_date": "2027-03-23"
-        },
-        {
-          "id": "foire-internationale-de-rouen-rouen-2027-03",
-          "name": "FOIRE INTERNATIONALE DE ROUEN",
-          "city": "Rouen",
-          "country": "France",
-          "start_date": "2027-03-27",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "istanbul-jewelry-show-istanbul-2027-03",
-          "name": "Istanbul Jewelry Show",
-          "city": "Istanbul",
-          "country": "Turkey",
-          "start_date": "2027-03-31",
-          "end_date": "2027-04-03"
-        },
-        {
-          "id": "salon-des-vins-des-vignerons-independants-angers-les-ponts-de-ce-2027-04",
-          "name": "SALON DES VINS DES VIGNERONS INDÉPENDANTS - ANGERS",
-          "city": "Les Ponts-de-Cé",
-          "country": "France",
-          "start_date": "2027-04-02",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "mein-hund-monchengladbach-monchengladbach-2027-04",
-          "name": "MEIN HUND - MÖNCHENGLADBACH",
-          "city": "Mönchengladbach",
-          "country": "Germany",
-          "start_date": "2027-04-03",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "solutions-cse-mulhouse-mulhouse-2027-04",
-          "name": "SOLUTIONS CSE MULHOUSE",
-          "city": "Mulhouse",
-          "country": "France",
-          "start_date": "2027-04-06",
-          "end_date": "2027-04-06"
-        },
-        {
-          "id": "solutions-cse-clermont-ferrand-clermont-ferrand-2027-04",
-          "name": "SOLUTIONS CSE CLERMONT- FERRAND",
-          "city": "Clermont-Ferrand",
-          "country": "France",
-          "start_date": "2027-04-08",
-          "end_date": "2027-04-08"
-        },
-        {
-          "id": "solutions-cse-nice-nice-2027-04",
-          "name": "SOLUTIONS CSE NICE",
-          "city": "Nice",
-          "country": "France",
-          "start_date": "2027-04-08",
-          "end_date": "2027-04-08"
-        },
-        {
-          "id": "worldfood-ukraine-and-ingredients-ukraine-kiev-2027-04",
-          "name": "WorldFood Ukraine & Ingredients Ukraine",
-          "city": "Kiev",
-          "country": "Ukraine",
-          "start_date": "2027-04-21",
-          "end_date": "2027-04-23"
-        },
-        {
-          "id": "salon-des-vins-des-vignerons-independants-nogent-sur-marne-nogent-sur-marne-2027-04",
-          "name": "SALON DES VINS DES VIGNERONS INDÉPENDANTS - NOGENT SUR MARNE",
-          "city": "Nogent-sur-Marne",
-          "country": "France",
-          "start_date": "2027-04-23",
-          "end_date": "2027-04-25"
-        },
-        {
-          "id": "small-and-boutique-meetings-spring-santa-cruz-ca-2027-04",
-          "name": "SMALL & BOUTIQUE MEETINGS - SPRING",
-          "city": "Santa Cruz, CA",
-          "country": "United States",
-          "start_date": "2027-04-25",
-          "end_date": "2027-04-27"
-        },
-        {
-          "id": "pemd-aalborg-2027-04",
-          "name": "PEMD",
-          "city": "Aalborg",
-          "country": "Denmark",
-          "start_date": "2027-04-26",
-          "end_date": "2027-04-27"
-        },
-        {
-          "id": "truckfest-lincoln-lincoln-2027-05",
-          "name": "TRUCKFEST LINCOLN",
-          "city": "Lincoln",
-          "country": "United Kingdom",
-          "start_date": "2027-05-01",
-          "end_date": "2027-05-02"
-        },
-        {
-          "id": "mj-unpacked-atlantic-city-atlantic-city-nj-2027-05",
-          "name": "MJ Unpacked Atlantic City",
-          "city": "Atlantic City, NJ",
-          "country": "United States",
-          "start_date": "2027-05-04",
-          "end_date": "2027-05-06"
-        },
-        {
-          "id": "affordable-art-fair-london-hampstead-london-2027-05",
-          "name": "AFFORDABLE ART FAIR - LONDON, HAMPSTEAD",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-05-05",
-          "end_date": "2027-05-09"
-        },
-        {
-          "id": "solutions-cse-caen-caen-2027-05",
-          "name": "SOLUTIONS CSE CAEN",
-          "city": "Caen",
-          "country": "France",
-          "start_date": "2027-05-11",
-          "end_date": "2027-05-11"
-        },
-        {
-          "id": "solutions-cse-saint-etienne-saint-etienne-2027-05",
-          "name": "SOLUTIONS CSE SAINT-ETIENNE",
-          "city": "Saint-Étienne",
-          "country": "France",
-          "start_date": "2027-05-11",
-          "end_date": "2027-05-11"
-        },
-        {
-          "id": "solutions-cse-amiens-amiens-2027-05",
-          "name": "SOLUTIONS CSE AMIENS",
-          "city": "Amiens",
-          "country": "France",
-          "start_date": "2027-05-13",
-          "end_date": "2027-05-13"
-        },
-        {
-          "id": "solutions-cse-la-rochelle-la-rochelle-2027-05",
-          "name": "SOLUTIONS CSE LA ROCHELLE",
-          "city": "La Rochelle",
-          "country": "France",
-          "start_date": "2027-05-13",
-          "end_date": "2027-05-13"
-        },
-        {
-          "id": "solutions-cse-europa-park-rust-2027-05",
-          "name": "SOLUTIONS CSE EUROPA-PARK",
-          "city": "Rust",
-          "country": "Germany",
-          "start_date": "2027-05-13",
-          "end_date": "2027-05-14"
-        },
-        {
-          "id": "affordable-art-fair-austin-austin-tx-2027-05",
-          "name": "AFFORDABLE ART FAIR - AUSTIN",
-          "city": "Austin, TX",
-          "country": "United States",
-          "start_date": "2027-05-20",
-          "end_date": "2027-05-23"
-        },
-        {
-          "id": "solutions-cse-reims-reims-2027-05",
-          "name": "SOLUTIONS CSE REIMS",
-          "city": "Reims",
-          "country": "France",
-          "start_date": "2027-05-20",
-          "end_date": "2027-05-21"
-        },
-        {
-          "id": "truckfest-north-east-wolsingham-2027-05",
-          "name": "TRUCKFEST NORTH EAST",
-          "city": "Wolsingham",
-          "country": "United Kingdom",
-          "start_date": "2027-05-22",
-          "end_date": "2027-05-23"
-        },
-        {
-          "id": "incentive-live-usa-point-clear-al-2027-05",
-          "name": "INCENTIVE LIVE - USA",
-          "city": "Point Clear, AL",
-          "country": "United States",
-          "start_date": "2027-05-24",
-          "end_date": "2027-05-26"
-        },
-        {
-          "id": "fruit-logistica-connect-india-mumbai-2027-05",
-          "name": "Fruit Logistica Connect India",
-          "city": "Mumbai",
-          "country": "India",
-          "start_date": "2027-05-25",
-          "end_date": "2027-05-27"
-        },
-        {
-          "id": "solutions-cse-tours-tours-2027-05",
-          "name": "SOLUTIONS CSE TOURS",
-          "city": "Tours",
-          "country": "France",
-          "start_date": "2027-05-26",
-          "end_date": "2027-05-27"
-        },
-        {
-          "id": "autonomic-paris-paris-2027-06",
-          "name": "AUTONOMIC PARIS",
-          "city": "Paris",
-          "country": "France",
-          "start_date": "2027-06-01",
-          "end_date": "2027-06-03"
-        },
-        {
-          "id": "london-map-fair-london-2027-06",
-          "name": "LONDON MAP FAIR",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-06-05",
-          "end_date": "2027-06-06"
-        },
-        {
-          "id": "solutions-cse-angers-angers-2027-06",
-          "name": "SOLUTIONS CSE ANGERS",
-          "city": "Angers",
-          "country": "France",
-          "start_date": "2027-06-08",
-          "end_date": "2027-06-08"
-        },
-        {
-          "id": "solutions-cse-pairi-daiza-brugelette-2027-06",
-          "name": "SOLUTIONS CSE PAIRI DAIZA",
-          "city": "Brugelette",
-          "country": "Belgium",
-          "start_date": "2027-06-10",
-          "end_date": "2027-06-10"
-        },
-        {
-          "id": "truckfest-south-newbury-2027-06",
-          "name": "TRUCKFEST SOUTH",
-          "city": "Newbury",
-          "country": "United Kingdom",
-          "start_date": "2027-06-12",
-          "end_date": "2027-06-13"
-        },
-        {
-          "id": "mifa-annecy-2027-06",
-          "name": "MIFA",
-          "city": "Annecy",
-          "country": "France",
-          "start_date": "2027-06-15",
-          "end_date": "2027-06-18"
-        },
-        {
-          "id": "the-woodenboat-show-connecticut-norwich-ct-2027-06",
-          "name": "THE WOODENBOAT SHOW CONNECTICUT",
-          "city": "Norwich, CT",
-          "country": "United States",
-          "start_date": "2027-06-25",
-          "end_date": "2027-06-27"
-        },
-        {
-          "id": "retromania-in-dripping-springs-tx-austin-tx-2027-06",
-          "name": "RETROMANIA IN DRIPPING SPRINGS, TX",
-          "city": "Austin, TX",
-          "country": "United States",
-          "start_date": "2027-06-26",
-          "end_date": "2027-06-27"
-        },
-        {
-          "id": "surcar-europe-cannes-2027-06",
-          "name": "SURCAR EUROPE",
-          "city": "Cannes",
-          "country": "France",
-          "start_date": "2027-06-30",
-          "end_date": "2027-07-01"
-        },
-        {
-          "id": "truckfest-west-midlands-malvern-2027-07",
-          "name": "TRUCKFEST WEST MIDLANDS",
-          "city": "Malvern",
-          "country": "United Kingdom",
-          "start_date": "2027-07-03",
-          "end_date": "2027-07-04"
-        },
-        {
-          "id": "luxury-bridal-expo-chicago-marriott-naperville-chicago-il-2027-07",
-          "name": "LUXURY BRIDAL EXPO CHICAGO MARRIOTT NAPERVILLE",
-          "city": "Chicago, IL",
-          "country": "United States",
-          "start_date": "2027-07-25",
-          "end_date": "2027-07-25"
-        },
-        {
-          "id": "truckfest-scotland-edinburgh-2027-07",
-          "name": "TRUCKFEST SCOTLAND",
-          "city": "Edinburgh",
-          "country": "United Kingdom",
-          "start_date": "2027-07-31",
-          "end_date": "2027-08-01"
-        },
-        {
-          "id": "tucson-fall-gem-and-jewelry-show-tucson-az-2027-08",
-          "name": "TUCSON FALL GEM & JEWELRY SHOW",
-          "city": "Tucson, AZ",
-          "country": "United States",
-          "start_date": "2027-08-26",
-          "end_date": "2027-08-29"
-        },
-        {
-          "id": "truckfest-south-west-shepton-mallet-2027-08",
-          "name": "TRUCKFEST SOUTH WEST",
-          "city": "Shepton Mallet",
-          "country": "United Kingdom",
-          "start_date": "2027-08-28",
-          "end_date": "2027-08-29"
-        },
-        {
-          "id": "foire-europeenne-de-strasbourg-strasbourg-2027-09",
-          "name": "FOIRE EUROPEENNE DE STRASBOURG",
-          "city": "Strasbourg",
-          "country": "France",
-          "start_date": "2027-09-03",
-          "end_date": "2027-09-12"
-        },
-        {
-          "id": "growtech-middle-east-dubai-2027-09",
-          "name": "Growtech Middle East",
-          "city": "Dubai",
-          "country": "United Arab Emirates",
-          "start_date": "2027-09-07",
-          "end_date": "2027-09-08"
-        },
-        {
-          "id": "proptech-connect-europe-london-2027-09",
-          "name": "PROPTECH CONNECT - EUROPE",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-09-08",
-          "end_date": "2027-09-09"
-        },
-        {
-          "id": "truckfest-north-west-knutsford-2027-09",
-          "name": "TRUCKFEST NORTH WEST",
-          "city": "Knutsford",
-          "country": "United Kingdom",
-          "start_date": "2027-09-11",
-          "end_date": "2027-09-12"
-        },
-        {
-          "id": "american-academy-of-periodontology-aap-boston-ma-2027-09",
-          "name": "American Academy of Periodontology - AAP",
-          "city": "Boston, MA",
-          "country": "United States",
-          "start_date": "2027-09-16",
-          "end_date": "2027-09-19"
-        },
-        {
-          "id": "carrefour-europeen-du-patchwork-sainte-marie-aux-mines-2027-09",
-          "name": "CARREFOUR EUROPÉEN DU PATCHWORK",
-          "city": "Sainte-Marie-aux-Mines",
-          "country": "France",
-          "start_date": "2027-09-16",
-          "end_date": "2027-09-19"
-        },
-        {
-          "id": "fairgrounds-southern-ideal-home-show-fall-raleigh-nc-2027-09",
-          "name": "FAIRGROUNDS SOUTHERN IDEAL HOME SHOW (FALL)",
-          "city": "Raleigh, NC",
-          "country": "United States",
-          "start_date": "2027-09-17",
-          "end_date": "2027-09-19"
-        },
-        {
-          "id": "oktoberfest-munich-2027-09",
-          "name": "OKTOBERFEST",
-          "city": "Munich",
-          "country": "Germany",
-          "start_date": "2027-09-18",
-          "end_date": "2027-10-03"
-        },
-        {
-          "id": "amsterdam-map-fair-amsterdam-2027-09",
-          "name": "AMSTERDAM MAP FAIR",
-          "city": "Amsterdam",
-          "country": "Netherlands",
-          "start_date": "2027-09-18",
-          "end_date": "2027-09-18"
-        },
-        {
-          "id": "solutions-cse-paris-automne-paris-2027-09",
-          "name": "SOLUTIONS CSE PARIS AUTOMNE",
-          "city": "Paris",
-          "country": "France",
-          "start_date": "2027-09-22",
-          "end_date": "2027-09-23"
-        },
-        {
-          "id": "esotika-pet-show-massa-carrara-carrara-2027-09",
-          "name": "ESOTIKA PET SHOW - MASSA CARRARA",
-          "city": "Carrara",
-          "country": "Italy",
-          "start_date": "2027-09-25",
-          "end_date": "2027-09-26"
-        },
-        {
-          "id": "solarplaza-seminar-bess-portugal-porto-2027-09",
-          "name": "SOLARPLAZA SEMINAR BESS PORTUGAL",
-          "city": "Porto",
-          "country": "Portugal",
-          "start_date": "2027-09-29",
-          "end_date": "2027-09-29"
-        },
-        {
-          "id": "it-sa-expo-and-congress-nuremberg-2027-10",
-          "name": "IT-SA Expo & Congress",
-          "city": "Nuremberg",
-          "country": "Germany",
-          "start_date": "2027-10-05",
-          "end_date": "2027-10-07"
-        },
-        {
-          "id": "society-of-hispanic-professional-engineers-shpe-national-convention-houston-tx-2027-10",
-          "name": "Society of Hispanic Professional Engineers - SHPE National Convention",
-          "city": "Houston, TX",
-          "country": "United States",
-          "start_date": "2027-10-06",
-          "end_date": "2027-10-09"
-        },
-        {
-          "id": "itechmer-lorient-lorient-2027-10",
-          "name": "ITECHMER LORIENT",
-          "city": "Lorient",
-          "country": "France",
-          "start_date": "2027-10-06",
-          "end_date": "2027-10-08"
-        },
-        {
-          "id": "affordable-art-fair-stockholm-stockholm-2027-10",
-          "name": "AFFORDABLE ART FAIR - STOCKHOLM",
-          "city": "Stockholm",
-          "country": "Sweden",
-          "start_date": "2027-10-06",
-          "end_date": "2027-10-10"
-        },
-        {
-          "id": "american-nurses-credentialing-center-ancc-magnet-and-pathway-conference-orlando-fl-2027-10",
-          "name": "American Nurses Credentialing Center - ANCC Magnet & Pathway Conference",
-          "city": "Orlando, FL",
-          "country": "United States",
-          "start_date": "2027-10-07",
-          "end_date": "2027-10-09"
-        },
-        {
-          "id": "hyperscale-live-ksa-riyadh-2027-10",
-          "name": "Hyperscale Live KSA",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2027-10-08",
-          "end_date": "2027-10-09"
-        },
-        {
-          "id": "international-association-of-chiefs-of-police-iacp-philadelphia-pa-2027-10",
-          "name": "International Association of Chiefs of Police - IACP",
-          "city": "Philadelphia, PA",
-          "country": "United States",
-          "start_date": "2027-10-09",
-          "end_date": "2027-10-12"
-        },
-        {
-          "id": "american-public-power-association-appa-customer-connections-conference-new-orleans-la-2027-10",
-          "name": "American Public Power Association - APPA Customer Connections Conference",
-          "city": "New Orleans, LA",
-          "country": "United States",
-          "start_date": "2027-10-17",
-          "end_date": "2027-10-20"
-        },
-        {
-          "id": "functional-fabric-fair-fall-portland-or-2027-10",
-          "name": "Functional Fabric Fair Fall",
-          "city": "Portland, OR",
-          "country": "United States",
-          "start_date": "2027-10-19",
-          "end_date": "2027-10-21"
-        },
-        {
-          "id": "expo-beauty-show-ebs-mexico-mexico-city-2027-10",
-          "name": "Expo Beauty Show - EBS Mexico",
-          "city": "Mexico City",
-          "country": "Mexico",
-          "start_date": "2027-10-23",
-          "end_date": "2027-10-25"
-        },
-        {
-          "id": "expo-barber-show-mexico-city-2027-10",
-          "name": "Expo Barber Show",
-          "city": "Mexico City",
-          "country": "Mexico",
-          "start_date": "2027-10-23",
-          "end_date": "2027-10-25"
-        },
-        {
-          "id": "american-bankers-association-annual-convention-aba-cleveland-oh-2027-10",
-          "name": "American Bankers Association - Annual Convention - ABA",
-          "city": "Cleveland, OH",
-          "country": "United States",
-          "start_date": "2027-10-24",
-          "end_date": "2027-10-26"
-        },
-        {
-          "id": "cyber-security-nordic-helsinki-2027-10",
-          "name": "Cyber Security Nordic",
-          "city": "Helsinki",
-          "country": "Finland",
-          "start_date": "2027-10-25",
-          "end_date": "2027-10-26"
-        },
-        {
-          "id": "automechanika-johannesburg-johannesburg-2027-10",
-          "name": "Automechanika Johannesburg",
-          "city": "Johannesburg",
-          "country": "South Africa",
-          "start_date": "2027-10-26",
-          "end_date": "2027-10-28"
-        },
-        {
-          "id": "wte-miami-miami-fl-2027-10",
-          "name": "WTE Miami",
-          "city": "Miami, FL",
-          "country": "United States",
-          "start_date": "2027-10-26",
-          "end_date": "2027-10-27"
-        },
-        {
-          "id": "miningmetals-uzbekistan-tashkent-2027-10",
-          "name": "MiningMetals Uzbekistan",
-          "city": "Tashkent",
-          "country": "Uzbekistan",
-          "start_date": "2027-10-26",
-          "end_date": "2027-10-28"
-        },
-        {
-          "id": "small-and-boutique-meetings-fall-cedar-rapids-ia-2027-10",
-          "name": "SMALL & BOUTIQUE MEETINGS - FALL",
-          "city": "Cedar Rapids, IA",
-          "country": "United States",
-          "start_date": "2027-10-26",
-          "end_date": "2027-10-28"
-        },
-        {
-          "id": "all-energy-australia-melbourne-2027-10",
-          "name": "All-Energy Australia",
-          "city": "Melbourne",
-          "country": "Australia",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-28"
-        },
-        {
-          "id": "automotive-world-china-awc-shenzhen-2027-10",
-          "name": "Automotive World China (AWC)",
-          "city": "Shenzhen",
-          "country": "China",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-29"
-        },
-        {
-          "id": "c-touch-and-display-shenzhen-2027-10",
-          "name": "C-TOUCH & DISPLAY",
-          "city": "Shenzhen",
-          "country": "China",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-29"
-        },
-        {
-          "id": "film-and-tape-expo-shenzhen-2027-10",
-          "name": "FILM & TAPE EXPO",
-          "city": "Shenzhen",
-          "country": "China",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-29"
-        },
-        {
-          "id": "ic-packaging-fair-shenzhen-2027-10",
-          "name": "IC Packaging Fair",
-          "city": "Shenzhen",
-          "country": "China",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-29"
-        },
-        {
-          "id": "industrial-technology-world-asia-itwa-shenzhen-2027-10",
-          "name": "Industrial Technology World Asia (ITWA)",
-          "city": "Shenzhen",
-          "country": "China",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-29"
-        },
-        {
-          "id": "nepcon-asia-shenzhen-2027-10",
-          "name": "NEPCON Asia",
-          "city": "Shenzhen",
-          "country": "China",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-29"
-        },
-        {
-          "id": "s-factory-expo-shenzhen-2027-10",
-          "name": "S-Factory Expo",
-          "city": "Shenzhen",
-          "country": "China",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-29"
-        },
-        {
-          "id": "international-jewellery-tokyo-ijt-yokohama-2027-10",
-          "name": "International Jewellery Tokyo - IJT",
-          "city": "Yokohama",
-          "country": "Japan",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-29"
-        },
-        {
-          "id": "edspaces-new-orleans-la-2027-10",
-          "name": "EdSpaces",
-          "city": "New Orleans, LA",
-          "country": "United States",
-          "start_date": "2027-10-27",
-          "end_date": "2027-10-29"
-        },
-        {
-          "id": "lumbermens-merchandising-corporation-lmc-expo-philadelphia-pa-2027-11",
-          "name": "Lumbermens Merchandising Corporation - LMC Expo",
-          "city": "Philadelphia, PA",
-          "country": "United States",
-          "start_date": "2027-11-10",
-          "end_date": "2027-11-12"
-        },
-        {
-          "id": "esotika-pet-show-gonzaga-gonzaga-2027-11",
-          "name": "ESOTIKA PET SHOW - GONZAGA",
-          "city": "Gonzaga",
-          "country": "Italy",
-          "start_date": "2027-11-13",
-          "end_date": "2027-11-14"
-        },
-        {
-          "id": "oil-and-non-oil-verona-2027-11",
-          "name": "OIL & NON OIL",
-          "city": "Verona",
-          "country": "Italy",
-          "start_date": "2027-11-17",
-          "end_date": "2027-11-19"
-        },
-        {
-          "id": "autonomic-mediterranee-marseille-2027-12",
-          "name": "AUTONOMIC MEDITERRANEE",
-          "city": "Marseille",
-          "country": "France",
-          "start_date": "2027-12-01",
-          "end_date": "2027-12-02"
-        },
-        {
-          "id": "propak-cape-packaging-processing-printing-plastics-cape-town-2029-03",
-          "name": "PROPAK CAPE - Packaging, Processing, Printing, Plastics",
-          "city": "Cape Town",
-          "country": "South Africa",
-          "start_date": "2029-03-13",
-          "end_date": "2029-03-15"
-        }
-      ],
-      "removed": [
-        {
-          "id": "hyperscale-live-ksa-riyadh-2026-11",
-          "name": "Hyperscale Live KSA",
-          "city": "Riyadh",
-          "country": "Saudi Arabia",
-          "start_date": "2026-11-09",
-          "end_date": "2026-11-10"
-        },
-        {
-          "id": "access-mba-athens-athens-2026-12",
-          "name": "ACCESS MBA - ATHENS",
-          "city": "Athens",
-          "country": "Greece",
-          "start_date": "2026-12-03",
-          "end_date": "2026-12-03"
-        },
-        {
-          "id": "bridal-showcase-south-towne-expo-center-sandy-ut-2027-02",
-          "name": "BRIDAL SHOWCASE - SOUTH TOWNE EXPO CENTER",
-          "city": "Sandy, UT",
-          "country": "United States",
-          "start_date": "2027-02-13",
-          "end_date": "2027-02-13"
-        },
-        {
-          "id": "ijs-istanbul-jewelry-show-istanbul-2027-03",
-          "name": "IJS Istanbul Jewelry Show",
-          "city": "Istanbul",
-          "country": "Turkey",
-          "start_date": "2027-03-31",
-          "end_date": "2027-04-03"
-        },
-        {
-          "id": "apasl-asian-pacific-association-for-the-study-of-the-liver-sydney-2027-04",
-          "name": "APASL - Asian Pacific Association for the Study of the Liver",
-          "city": "Sydney",
-          "country": "Australia",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "sleep-and-breathing-conference-antwerp-2027-04",
-          "name": "Sleep and Breathing Conference",
-          "city": "Antwerp",
-          "country": "Belgium",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-03"
-        },
-        {
-          "id": "social-media-marketing-world-anaheim-ca-2027-04",
-          "name": "Social Media Marketing World",
-          "city": "Anaheim, CA",
-          "country": "United States",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-03"
-        },
-        {
-          "id": "anxiety-and-depression-association-of-america-adaa-atlanta-ga-2027-04",
-          "name": "Anxiety & Depression Association of America - ADAA",
-          "city": "Atlanta, GA",
-          "country": "United States",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-03"
-        },
-        {
-          "id": "midwest-political-science-association-mpsa-chicago-il-2027-04",
-          "name": "Midwest Political Science Association - MPSA",
-          "city": "Chicago, IL",
-          "country": "United States",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "national-business-education-association-nbea-omaha-ne-2027-04",
-          "name": "National Business Education Association - NBEA",
-          "city": "Omaha, NE",
-          "country": "United States",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-02"
-        },
-        {
-          "id": "florida-tow-show-orlando-fl-2027-04",
-          "name": "Florida Tow Show",
-          "city": "Orlando, FL",
-          "country": "United States",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-03"
-        },
-        {
-          "id": "southern-california-linux-expo-scale-pasadena-ca-2027-04",
-          "name": "Southern California Linux Expo - SCaLE",
-          "city": "Pasadena, CA",
-          "country": "United States",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "american-college-of-osteopathic-pediatricians-acop-spring-conference-pittsburgh-pa-2027-04",
-          "name": "American College of Osteopathic Pediatricians - ACOP Spring Conference",
-          "city": "Pittsburgh, PA",
-          "country": "United States",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "organization-of-american-historians-oah-san-francisco-ca-2027-04",
-          "name": "Organization of American Historians - OAH",
-          "city": "San Francisco, CA",
-          "country": "United States",
-          "start_date": "2027-04-01",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "ohio-state-medical-association-osma-columbus-oh-2027-04",
-          "name": "Ohio State Medical Association - OSMA",
-          "city": "Columbus, OH",
-          "country": "United States",
-          "start_date": "2027-04-02",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "uniformed-services-academy-of-family-physicians-usafp-round-rock-tx-2027-04",
-          "name": "Uniformed Services Academy of Family Physicians - USAFP",
-          "city": "Round Rock, TX",
-          "country": "United States",
-          "start_date": "2027-04-02",
-          "end_date": "2027-04-07"
-        },
-        {
-          "id": "automotive-training-expo-ate-seattle-wa-2027-04",
-          "name": "Automotive Training Expo - ATE",
-          "city": "Seattle, WA",
-          "country": "United States",
-          "start_date": "2027-04-02",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "music-teachers-national-association-mtna-st-louis-mo-2027-04",
-          "name": "Music Teachers National Association - MTNA",
-          "city": "St. Louis, MO",
-          "country": "United States",
-          "start_date": "2027-04-02",
-          "end_date": "2027-04-06"
-        },
-        {
-          "id": "beauty-vision-and-look-poznan-poznan-2027-04",
-          "name": "Beauty Vision & Look Poznan",
-          "city": "Poznan",
-          "country": "Poland",
-          "start_date": "2027-04-03",
-          "end_date": "2027-04-04"
-        },
-        {
-          "id": "saskatchewan-urban-municipalities-association-suma-saskatoon-sk-2027-04",
-          "name": "Saskatchewan Urban Municipalities Association - SUMA",
-          "city": "Saskatoon, SK",
-          "country": "Canada",
-          "start_date": "2027-04-04",
-          "end_date": "2027-04-07"
-        },
-        {
-          "id": "snack-food-association-snaxpo-charlotte-nc-2027-04",
-          "name": "Snack Food Association - SNAXPO",
-          "city": "Charlotte, NC",
-          "country": "United States",
-          "start_date": "2027-04-04",
-          "end_date": "2027-04-06"
-        },
-        {
-          "id": "north-american-association-of-uniform-manufacturers-and-distributors-naumd-dallas-tx-2027-04",
-          "name": "North American Association of Uniform Manufacturers & Distributors - NAUMD",
-          "city": "Dallas, TX",
-          "country": "United States",
-          "start_date": "2027-04-04",
-          "end_date": "2027-04-06"
-        },
-        {
-          "id": "association-for-nursing-professional-development-anpd-new-orleans-la-2027-04",
-          "name": "Association for Nursing Professional Development  - ANPD",
-          "city": "New Orleans, LA",
-          "country": "United States",
-          "start_date": "2027-04-04",
-          "end_date": "2027-04-08"
-        },
-        {
-          "id": "american-resort-development-association-arda-orlando-fl-2027-04",
-          "name": "American Resort Development Association - ARDA",
-          "city": "Orlando, FL",
-          "country": "United States",
-          "start_date": "2027-04-04",
-          "end_date": "2027-04-07"
-        },
-        {
-          "id": "watches-and-wonders-geneva-geneva-2027-04",
-          "name": "Watches & Wonders Geneva",
-          "city": "Geneva",
-          "country": "Switzerland",
-          "start_date": "2027-04-05",
-          "end_date": "2027-04-11"
-        },
-        {
-          "id": "cvent-connect-denver-co-2027-04",
-          "name": "Cvent Connect",
-          "city": "Denver, CO",
-          "country": "United States",
-          "start_date": "2027-04-05",
-          "end_date": "2027-04-08"
-        },
-        {
-          "id": "national-air-duct-cleaners-association-nadca-annual-meeting-orlando-fl-2027-04",
-          "name": "National Air Duct Cleaners Association - NADCA Annual Meeting",
-          "city": "Orlando, FL",
-          "country": "United States",
-          "start_date": "2027-04-05",
-          "end_date": "2027-04-07"
-        },
-        {
-          "id": "california-water-environment-association-cwea-palm-springs-ca-2027-04",
-          "name": "California Water Environment Association - CWEA",
-          "city": "Palm Springs, CA",
-          "country": "United States",
-          "start_date": "2027-04-05",
-          "end_date": "2027-04-08"
-        },
-        {
-          "id": "expocomer-panama-city-2027-04",
-          "name": "EXPOCOMER",
-          "city": "Panama City",
-          "country": "Panama",
-          "start_date": "2027-04-06",
-          "end_date": "2027-04-08"
-        },
-        {
-          "id": "sun-n-fun-fly-in-lakeland-fl-2027-04",
-          "name": "Sun 'n Fun Fly-In",
-          "city": "Lakeland, FL",
-          "country": "United States",
-          "start_date": "2027-04-06",
-          "end_date": "2027-04-11"
-        },
-        {
-          "id": "society-of-american-gastrointestinal-and-endoscopic-surgeons-sages-las-vegas-nv-2027-04",
-          "name": "Society of American Gastrointestinal & Endoscopic Surgeons - SAGES",
-          "city": "Las Vegas, NV",
-          "country": "United States",
-          "start_date": "2027-04-06",
-          "end_date": "2027-04-09"
-        },
-        {
-          "id": "american-spice-trade-association-annual-meeting-asta-new-orleans-la-2027-04",
-          "name": "American Spice Trade Association Annual Meeting - ASTA",
-          "city": "New Orleans, LA",
-          "country": "United States",
-          "start_date": "2027-04-06",
-          "end_date": "2027-04-08"
-        },
-        {
-          "id": "community-oncology-conference-orlando-fl-2027-04",
-          "name": "Community Oncology Conference",
-          "city": "Orlando, FL",
-          "country": "United States",
-          "start_date": "2027-04-06",
-          "end_date": "2027-04-07"
-        },
-        {
-          "id": "china-refrigeration-cr-shanghai-2027-04",
-          "name": "China Refrigeration - CR",
-          "city": "Shanghai",
-          "country": "China",
-          "start_date": "2027-04-07",
-          "end_date": "2027-04-09"
-        },
-        {
-          "id": "beautyasia-healthasia-spaasia-naturalasia-singapore-2027-04",
-          "name": "BeautyAsia / HealthAsia / SpaAsia / NaturalAsia",
-          "city": "Singapore",
-          "country": "Singapore",
-          "start_date": "2027-04-07",
-          "end_date": "2027-04-09"
-        },
-        {
-          "id": "the-american-society-of-breast-surgeons-annual-meeting-orlando-fl-2027-04",
-          "name": "The American Society of Breast Surgeons Annual Meeting",
-          "city": "Orlando, FL",
-          "country": "United States",
-          "start_date": "2027-04-07",
-          "end_date": "2027-04-11"
-        },
-        {
-          "id": "california-association-of-school-business-officials-casbo-con-sacramento-ca-2027-04",
-          "name": "California Association of School Business Officials - CASBO Con",
-          "city": "Sacramento, CA",
-          "country": "United States",
-          "start_date": "2027-04-07",
-          "end_date": "2027-04-09"
-        },
-        {
-          "id": "american-academy-of-audiology-aaa-st-louis-mo-2027-04",
-          "name": "American Academy of Audiology - AAA",
-          "city": "St. Louis, MO",
-          "country": "United States",
-          "start_date": "2027-04-07",
-          "end_date": "2027-04-10"
-        },
-        {
-          "id": "saigontex-vietnam-saigon-garment-and-accessories-machinery-expo-ho-chi-minh-city-2027-04",
-          "name": "SaigonTex - Vietnam Saigon Garment & Accessories Machinery Expo",
-          "city": "Ho Chi Minh City",
-          "country": "Vietnam",
-          "start_date": "2027-04-07",
-          "end_date": "2027-04-10"
-        },
-        {
-          "id": "krakdent-international-dental-trade-fair-krakow-2027-04",
-          "name": "KRAKDENT - International Dental Trade Fair",
-          "city": "Krakow",
-          "country": "Poland",
-          "start_date": "2027-04-08",
-          "end_date": "2027-04-10"
-        },
-        {
-          "id": "viva-fresh-produce-expo-san-antonio-tx-2027-04",
-          "name": "VIVA FRESH Produce Expo",
-          "city": "San Antonio, TX",
-          "country": "United States",
-          "start_date": "2027-04-08",
-          "end_date": "2027-04-10"
-        },
-        {
-          "id": "new-york-state-council-of-health-system-pharma-nyschp-saratoga-springs-ny-2027-04",
-          "name": "New York State Council of Health-System Pharma - NYSCHP",
-          "city": "Saratoga Springs, NY",
-          "country": "United States",
-          "start_date": "2027-04-08",
-          "end_date": "2027-04-11"
-        },
-        {
-          "id": "hortiflorexpo-ipm-shanghai-shanghai-2027-04",
-          "name": "HORTIFLOREXPO IPM SHANGHAI",
-          "city": "Shanghai",
-          "country": "China",
-          "start_date": "2027-04-09",
-          "end_date": "2027-04-11"
-        },
-        {
-          "id": "toulouse-international-fair-toulouse-2027-04",
-          "name": "Toulouse International Fair",
-          "city": "Toulouse",
-          "country": "France",
-          "start_date": "2027-04-09",
-          "end_date": "2027-04-18"
-        },
-        {
-          "id": "california-society-of-plastic-surgeons-csps-berkeley-ca-2027-04",
-          "name": "California Society of Plastic Surgeons - CSPS",
-          "city": "Berkeley, CA",
-          "country": "United States",
-          "start_date": "2027-04-09",
-          "end_date": "2027-04-11"
-        },
-        {
-          "id": "nebraska-dental-association-nda-la-vista-ne-2027-04",
-          "name": "Nebraska Dental Association - NDA",
-          "city": "La Vista, NE",
-          "country": "United States",
-          "start_date": "2027-04-09",
-          "end_date": "2027-04-09"
-        },
-        {
-          "id": "travel-and-vacation-show-ottawa-on-2027-04",
-          "name": "Travel & Vacation Show",
-          "city": "Ottawa, ON",
-          "country": "Canada",
-          "start_date": "2027-04-10",
-          "end_date": "2027-04-11"
-        },
-        {
-          "id": "association-of-fundraising-professionals-afpicon-baltimore-md-2027-04",
-          "name": "Association of Fundraising Professionals - AFPICON",
-          "city": "Baltimore, MD",
-          "country": "United States",
-          "start_date": "2027-04-11",
-          "end_date": "2027-04-13"
-        },
-        {
-          "id": "health-care-compliance-association-hcca-nashville-tn-2027-04",
-          "name": "Health Care Compliance Association - HCCA",
-          "city": "Nashville, TN",
-          "country": "United States",
-          "start_date": "2027-04-11",
-          "end_date": "2027-04-14"
-        },
-        {
-          "id": "claims-conference-and-insurance-services-expo-plrb-san-antonio-tx-2027-04",
-          "name": "Claims Conference & Insurance Services Expo - PLRB",
-          "city": "San Antonio, TX",
-          "country": "United States",
-          "start_date": "2027-04-11",
-          "end_date": "2027-04-14"
-        },
-        {
-          "id": "american-medical-group-association-amga-chicago-il-2027-04",
-          "name": "American Medical Group Association - AMGA",
-          "city": "Chicago, IL",
-          "country": "United States",
-          "start_date": "2027-04-12",
-          "end_date": "2027-04-16"
-        },
-        {
-          "id": "cinemacon-las-vegas-nv-2027-04",
-          "name": "CinemaCon",
-          "city": "Las Vegas, NV",
-          "country": "United States",
-          "start_date": "2027-04-12",
-          "end_date": "2027-04-15"
-        },
-        {
-          "id": "enterprise-data-world-san-diego-ca-2027-04",
-          "name": "Enterprise Data World",
-          "city": "San Diego, CA",
-          "country": "United States",
-          "start_date": "2027-04-12",
-          "end_date": "2027-04-16"
-        },
-        {
-          "id": "american-burn-association-annual-meeting-aba-chicago-il-2027-04",
-          "name": "American Burn Association - Annual Meeting - ABA",
-          "city": "Chicago, IL",
-          "country": "United States",
-          "start_date": "2027-04-13",
-          "end_date": "2027-04-16"
-        },
-        {
-          "id": "clia-cruise360-ft-lauderdale-fl-2027-04",
-          "name": "CLIA Cruise360",
-          "city": "Ft. Lauderdale, FL",
-          "country": "United States",
-          "start_date": "2027-04-13",
-          "end_date": "2027-04-18"
-        },
-        {
-          "id": "luxury-showplace-conference-lpg-expo-phoenix-az-2027-04",
-          "name": "Luxury Showplace Conference - LPG Expo",
-          "city": "Phoenix, AZ",
-          "country": "United States",
-          "start_date": "2027-04-13",
-          "end_date": "2027-04-15"
-        },
-        {
-          "id": "international-society-for-heart-and-lung-transplantation-ishlt-sydney-2027-04",
-          "name": "International Society for Heart & Lung Transplantation - ISHLT",
-          "city": "Sydney",
-          "country": "Australia",
-          "start_date": "2027-04-14",
-          "end_date": "2027-04-17"
-        },
-        {
-          "id": "intermold-and-japan-metal-stamping-technology-exhibition-tokyo-2027-04",
-          "name": "Intermold & Japan Metal Stamping Technology Exhibition",
-          "city": "Tokyo",
-          "country": "Japan",
-          "start_date": "2027-04-14",
-          "end_date": "2027-04-16"
-        },
-        {
-          "id": "welding-busan-korea-incheon-2027-04",
-          "name": "Welding Busan Korea",
-          "city": "Incheon",
-          "country": "South Korea",
-          "start_date": "2027-04-14",
-          "end_date": "2027-04-16"
-        },
-        {
-          "id": "the-beryl-institute-patient-experience-conference-baltimore-md-2027-04",
-          "name": "The Beryl Institute Patient Experience Conference",
-          "city": "Baltimore, MD",
-          "country": "United States",
-          "start_date": "2027-04-14",
-          "end_date": "2027-04-16"
-        },
-        {
-          "id": "north-american-steel-construction-conference-nascc-denver-co-2027-04",
-          "name": "North American Steel Construction Conference - NASCC",
-          "city": "Denver, CO",
-          "country": "United States",
-          "start_date": "2027-04-14",
-          "end_date": "2027-04-16"
-        },
-        {
-          "id": "pennsylvania-music-educators-association-pmea-erie-pa-2027-04",
-          "name": "Pennsylvania Music Educators Association - PMEA",
-          "city": "Erie, PA",
-          "country": "United States",
-          "start_date": "2027-04-14",
-          "end_date": "2027-04-17"
-        },
-        {
-          "id": "conference-on-college-composition-and-communication-cccc-milwaukee-wi-2027-04",
-          "name": "Conference on College Composition & Communication - CCCC",
-          "city": "Milwaukee, WI",
-          "country": "United States",
-          "start_date": "2027-04-14",
-          "end_date": "2027-04-17"
-        },
-        {
-          "id": "american-association-of-colleges-of-osteopathic-medicine-aacom-educating-leaders-philadelphia-pa-2027-04",
-          "name": "American Association of Colleges of Osteopathic Medicine - AACOM Educating Leaders",
-          "city": "Philadelphia, PA",
-          "country": "United States",
-          "start_date": "2027-04-14",
-          "end_date": "2027-04-16"
-        },
-        {
-          "id": "auto-experience-edmonton-ab-2027-04",
-          "name": "Auto Experience",
-          "city": "Edmonton, AB",
-          "country": "Canada",
-          "start_date": "2027-04-15",
-          "end_date": "2027-04-18"
-        },
-        {
-          "id": "kastoria-international-fur-fair-kastoria-2027-04",
-          "name": "Kastoria International Fur Fair",
-          "city": "Kastoria",
-          "country": "Greece",
-          "start_date": "2027-04-15",
-          "end_date": "2027-04-17"
-        },
-        {
-          "id": "jrc-japan-radiology-congress-yokohama-2027-04",
-          "name": "JRC - Japan Radiology Congress",
-          "city": "Yokohama",
-          "country": "Japan",
-          "start_date": "2027-04-15",
-          "end_date": "2027-04-18"
-        },
-        {
-          "id": "main-st-fort-worth-arts-festival-ft-worth-tx-2027-04",
-          "name": "MAIN ST. - Fort Worth Arts Festival",
-          "city": "Ft. Worth, TX",
-          "country": "United States",
-          "start_date": "2027-04-15",
-          "end_date": "2027-04-18"
-        },
-        {
-          "id": "new-jersey-speech-language-hearing-association-njsha-iselin-nj-2027-04",
-          "name": "New Jersey Speech-Language-Hearing Association - NJSHA",
-          "city": "Iselin, NJ",
-          "country": "United States",
-          "start_date": "2027-04-15",
-          "end_date": "2027-04-16"
-        },
-        {
-          "id": "kentucky-optometric-association-koa-lexington-ky-2027-04",
-          "name": "Kentucky Optometric Association - KOA",
-          "city": "Lexington, KY",
-          "country": "United States",
-          "start_date": "2027-04-15",
-          "end_date": "2027-04-17"
-        },
-        {
-          "id": "louisiana-orthopaedic-association-loa-annual-meeting-new-orleans-la-2027-04",
-          "name": "Louisiana Orthopaedic Association - LOA Annual Meeting",
-          "city": "New Orleans, LA",
-          "country": "United States",
-          "start_date": "2027-04-15",
-          "end_date": "2027-04-17"
-        },
-        {
-          "id": "florida-chiropractic-association-southeast-regional-convention-and-expo-ft-lauderdale-fl-2027-04",
-          "name": "Florida Chiropractic Association - Southeast Regional Convention & Expo",
-          "city": "Ft. Lauderdale, FL",
-          "country": "United States",
-          "start_date": "2027-04-16",
-          "end_date": "2027-04-17"
-        },
-        {
-          "id": "american-nephrology-nurse-s-assn-anna-nat-l-symposium-orlando-fl-2027-04",
-          "name": "American Nephrology Nurse's Assn - ANNA Nat'l Symposium",
-          "city": "Orlando, FL",
-          "country": "United States",
-          "start_date": "2027-04-17",
-          "end_date": "2027-04-21"
-        },
-        {
-          "id": "eucap-conf-on-antennas-and-propagation-dusseldorf-2027-04",
-          "name": "EuCap - Conf on Antennas & Propagation",
-          "city": "Dusseldorf",
-          "country": "Germany",
-          "start_date": "2027-04-18",
-          "end_date": "2027-04-23"
-        },
-        {
-          "id": "american-case-management-association-acma-las-vegas-nv-2027-04",
-          "name": "American Case Management Association - ACMA",
-          "city": "Las Vegas, NV",
-          "country": "United States",
-          "start_date": "2027-04-18",
-          "end_date": "2027-04-21"
-        },
-        {
-          "id": "napa-asppa-401-k-summit-nashville-tn-2027-04",
-          "name": "NAPA/ASPPA 401(k) Summit",
-          "city": "Nashville, TN",
-          "country": "United States",
-          "start_date": "2027-04-18",
-          "end_date": "2027-04-20"
-        },
-        {
-          "id": "global-business-travel-association-canada-gbta-toronto-on-2027-04",
-          "name": "Global Business Travel Association Canada - GBTA",
-          "city": "Toronto, ON",
-          "country": "Canada",
-          "start_date": "2027-04-19",
-          "end_date": "2027-04-21"
-        },
-        {
-          "id": "national-accademies-of-emergency-dispatch-navigator-dallas-tx-2027-04",
-          "name": "National Accademies of Emergency Dispatch - Navigator",
-          "city": "Dallas, TX",
-          "country": "United States",
-          "start_date": "2027-04-19",
-          "end_date": "2027-04-22"
-        },
-        {
-          "id": "heartland-travel-showcase-toledo-oh-2027-04",
-          "name": "Heartland Travel Showcase",
-          "city": "Toledo, OH",
-          "country": "United States",
-          "start_date": "2027-04-19",
-          "end_date": "2027-04-21"
-        },
-        {
-          "id": "michigan-townships-association-conference-and-expo-mta-traverse-city-mi-2027-04",
-          "name": "Michigan Townships Association Conference and Expo - MTA",
-          "city": "Traverse City, MI",
-          "country": "United States",
-          "start_date": "2027-04-19",
-          "end_date": "2027-04-22"
-        },
-        {
-          "id": "canadian-nuclear-association-cna-conference-and-trade-show-ottawa-on-2027-04",
-          "name": "Canadian Nuclear Association - CNA Conference & Trade Show",
-          "city": "Ottawa, ON",
-          "country": "Canada",
-          "start_date": "2027-04-20",
-          "end_date": "2027-04-22"
-        },
-        {
-          "id": "grocery-and-specialty-food-west-vancouver-bc-2027-04",
-          "name": "Grocery & Specialty Food West",
-          "city": "Vancouver, BC",
-          "country": "Canada",
-          "start_date": "2027-04-20",
-          "end_date": "2027-04-21"
-        },
-        {
-          "id": "rda-group-travel-expo-cologne-2027-04",
-          "name": "RDA Group Travel Expo",
-          "city": "Cologne",
-          "country": "Germany",
-          "start_date": "2027-04-20",
-          "end_date": "2027-04-21"
-        },
-        {
-          "id": "opie-optics-and-photonics-laser-expo-yokohama-2027-04",
-          "name": "OPIE - Optics & Photonics - Laser Expo",
-          "city": "Yokohama",
-          "country": "Japan",
-          "start_date": "2027-04-21",
-          "end_date": "2027-04-23"
-        },
-        {
-          "id": "world-it-show-wis-seoul-2027-04",
-          "name": "World IT Show - WIS",
-          "city": "Seoul",
-          "country": "South Korea",
-          "start_date": "2027-04-21",
-          "end_date": "2027-04-23"
-        },
-        {
-          "id": "scale-expo-and-summit-the-new-home-of-sme-xpo-london-2027-04",
-          "name": "Scale Expo & Summit - The New Home of SME XPO",
-          "city": "London",
-          "country": "United Kingdom",
-          "start_date": "2027-04-21",
-          "end_date": "2027-04-22"
-        },
-        {
-          "id": "agri-marketing-conference-and-trade-show-nama-kansas-city-mo-2027-04",
-          "name": "Agri-Marketing Conference & Trade Show - NAMA",
-          "city": "Kansas City, MO",
-          "country": "United States",
-          "start_date": "2027-04-21",
-          "end_date": "2027-04-23"
-        },
-        {
-          "id": "blech-india-mumbai-2027-04",
-          "name": "BLECH India",
-          "city": "Mumbai",
-          "country": "India",
-          "start_date": "2027-04-22",
-          "end_date": "2027-04-24"
-        },
-        {
-          "id": "middle-east-hunting-expo-dubai-2027-04",
-          "name": "Middle East Hunting Expo",
-          "city": "Dubai",
-          "country": "United Arab Emirates",
-          "start_date": "2027-04-22",
-          "end_date": "2027-04-26"
-        },
-        {
-          "id": "esi-beauty-expo-toronto-on-2027-04",
-          "name": "ESI Beauty Expo",
-          "city": "Toronto, ON",
-          "country": "Canada",
-          "start_date": "2027-04-25",
-          "end_date": "2027-04-26"
-        },
-        {
-          "id": "canadian-special-events-live-eventfest-toronto-on-2027-04",
-          "name": "Canadian Special Events Live - EventFest",
-          "city": "Toronto, ON",
-          "country": "Canada",
-          "start_date": "2027-04-26",
-          "end_date": "2027-04-28"
-        },
-        {
-          "id": "power-electronics-machines-and-drives-pemd-aalborg-2027-04",
-          "name": "Power, Electronics, Machines & Drives - PEMD",
-          "city": "Aalborg",
-          "country": "Denmark",
-          "start_date": "2027-04-26",
-          "end_date": "2027-04-27"
-        },
-        {
-          "id": "fima-financial-information-management-boston-ma-2027-04",
-          "name": "FIMA - Financial Information Management",
-          "city": "Boston, MA",
-          "country": "United States",
-          "start_date": "2027-04-26",
-          "end_date": "2027-04-27"
-        },
-        {
-          "id": "common-annual-conference-and-expo-powerup-denver-co-2027-04",
-          "name": "Common Annual Conference and Expo - POWERUp",
-          "city": "Denver, CO",
-          "country": "United States",
-          "start_date": "2027-04-26",
-          "end_date": "2027-04-29"
-        },
-        {
-          "id": "texas-jail-association-tja-annual-conference-frisco-tx-2027-04",
-          "name": "Texas Jail Association - TJA Annual Conference",
-          "city": "Frisco, TX",
-          "country": "United States",
-          "start_date": "2027-04-26",
-          "end_date": "2027-04-30"
-        },
-        {
-          "id": "petfood-forum-kansas-city-mo-2027-04",
-          "name": "Petfood Forum",
-          "city": "Kansas City, MO",
-          "country": "United States",
-          "start_date": "2027-04-26",
-          "end_date": "2027-04-28"
-        },
-        {
-          "id": "air-traffic-control-association-atca-tech-symposium-atlantic-city-nj-2027-04",
-          "name": "Air Traffic Control Association - ATCA Tech Symposium",
-          "city": "Atlantic City, NJ",
-          "country": "United States",
-          "start_date": "2027-04-27",
-          "end_date": "2027-04-29"
-        },
-        {
-          "id": "blue-line-trade-show-toronto-on-2027-04",
-          "name": "Blue Line Trade Show",
-          "city": "Toronto, ON",
-          "country": "Canada",
-          "start_date": "2027-04-28",
-          "end_date": "2027-04-28"
-        },
-        {
-          "id": "india-chemical-expo-mumbai-2027-04",
-          "name": "India Chemical Expo",
-          "city": "Mumbai",
-          "country": "India",
-          "start_date": "2027-04-28",
-          "end_date": "2027-04-29"
-        },
-        {
-          "id": "music-city-dental-conference-tennessee-dental-assn-tda-nashville-tn-2027-04",
-          "name": "Music City Dental Conference - Tennessee Dental Assn - TDA",
-          "city": "Nashville, TN",
-          "country": "United States",
-          "start_date": "2027-04-29",
-          "end_date": "2027-05-01"
-        },
-        {
-          "id": "canadian-health-food-association-expo-west-chfa-vancouver-bc-2027-04",
-          "name": "Canadian Health Food Association - Expo West - CHFA",
-          "city": "Vancouver, BC",
-          "country": "Canada",
-          "start_date": "2027-04-30",
-          "end_date": "2027-05-02"
-        },
-        {
-          "id": "world-natural-health-and-beauty-show-atlanta-ga-2027-04",
-          "name": "World Natural Health & Beauty Show",
-          "city": "Atlanta, GA",
-          "country": "United States",
-          "start_date": "2027-04-30",
-          "end_date": "2027-05-02"
-        },
-        {
-          "id": "international-anesthesia-research-society-iars-chicago-il-2027-04",
-          "name": "International Anesthesia Research Society - IARS",
-          "city": "Chicago, IL",
-          "country": "United States",
-          "start_date": "2027-04-30",
-          "end_date": "2027-05-02"
-        },
-        {
-          "id": "american-institute-of-ultrasound-in-medicine-aium-annual-convention-the-ultrasound-event-chicago-il-2027-04",
-          "name": "American Institute of Ultrasound in Medicine - AIUM Annual Convention: The Ultrasound Event",
-          "city": "Chicago, IL",
-          "country": "United States",
-          "start_date": "2027-04-30",
-          "end_date": "2027-05-03"
-        },
-        {
-          "id": "american-society-of-perianesthesia-nurses-aspan-new-orleans-la-2027-04",
-          "name": "American Society of PeriAnesthesia Nurses - ASPAN",
-          "city": "New Orleans, LA",
-          "country": "United States",
-          "start_date": "2027-04-30",
-          "end_date": "2027-05-03"
-        },
-        {
-          "id": "association-of-clinical-research-professionals-acrp-global-conference-and-exhibition-san-diego-ca-2027-04",
-          "name": "Association of Clinical Research Professionals - ACRP Global Conference & Exhibition",
-          "city": "San Diego, CA",
-          "country": "United States",
-          "start_date": "2027-04-30",
-          "end_date": "2027-05-03"
-        },
-        {
-          "id": "southern-ideal-home-show-raleigh-raleigh-nc-2027-09",
-          "name": "SOUTHERN IDEAL HOME SHOW - RALEIGH",
-          "city": "Raleigh, NC",
-          "country": "United States",
-          "start_date": "2027-09-17",
-          "end_date": "2027-09-19"
-        },
-        {
-          "id": "indo-pacific-international-maritime-exposition-sydney-2027-11",
-          "name": "INDO PACIFIC International Maritime Exposition",
-          "city": "Sydney",
-          "country": "Australia",
-          "start_date": "2027-11-02",
-          "end_date": "2027-11-04"
-        },
-        {
-          "id": "fruit-logistica-connect-india-mumbai-2028-05",
-          "name": "Fruit Logistica Connect India",
-          "city": "Mumbai",
-          "country": "India",
-          "start_date": "2028-05-25",
-          "end_date": "2028-05-28"
-        }
-      ],
-      "changed": [
-        {
-          "id": "viscom-italia-milan-2026-10",
-          "name": "VISCOM ITALIA",
-          "city": "Milan",
-          "country": "Italy",
-          "from": {
-            "start": "2026-10-28",
-            "end": "2026-10-29"
-          },
-          "to": {
-            "start": "2026-10-27",
-            "end": "2026-10-28"
-          }
-        },
-        {
-          "id": "fiera-dell-elettronica-di-consumo-bologna-bologna-2026-11",
-          "name": "FIERA DELL’ELETTRONICA DI CONSUMO - BOLOGNA",
-          "city": "Bologna",
-          "country": "Italy",
-          "from": {
-            "start": "2026-11-28",
-            "end": "2026-11-29"
-          },
-          "to": {
-            "start": "2026-11-27",
-            "end": "2026-11-29"
-          }
-        },
-        {
-          "id": "morocco-home-textile-expo-morocco-international-home-textile-expo-casablanca-2027-04",
-          "name": "MOROCCO HOME TEXTILE EXPO - Morocco International Home Textile Expo",
-          "city": "Casablanca",
-          "country": "Morocco",
-          "from": {
-            "start": "2027-04-02",
-            "end": "2027-04-04"
-          },
-          "to": {
-            "start": "2027-04-01",
-            "end": "2027-04-04"
-          }
-        },
-        {
-          "id": "morocco-leather-morocco-international-leather-and-shoes-fair-casablanca-2027-04",
-          "name": "MOROCCO LEATHER - Morocco International Leather & Shoes Fair",
-          "city": "Casablanca",
-          "country": "Morocco",
-          "from": {
-            "start": "2027-04-03",
-            "end": "2027-04-04"
-          },
-          "to": {
-            "start": "2027-04-01",
-            "end": "2027-04-04"
-          }
-        },
-        {
-          "id": "school-bus-expo-stn-east-charlotte-nc-2027-04",
-          "name": "School Bus Expo - STN East",
-          "city": "Charlotte, NC",
-          "country": "United States",
-          "from": {
-            "start": "2027-04-01",
-            "end": "2027-04-06"
-          },
-          "to": {
-            "start": "2027-04-01",
-            "end": "2027-04-05"
-          }
-        },
-        {
-          "id": "hong-kong-international-printing-and-packaging-fair-hong-kong-2027-04",
-          "name": "Hong Kong International Printing & Packaging Fair",
-          "city": "Hong Kong",
-          "country": "China",
-          "from": {
-            "start": "2027-04-27",
-            "end": "2027-04-29"
-          },
-          "to": {
-            "start": "2027-04-27",
-            "end": "2027-04-30"
-          }
-        },
-        {
-          "id": "afmass-food-expo-nairobi-2027-04",
-          "name": "AFMASS Food Expo",
-          "city": "Nairobi",
-          "country": "Kenya",
-          "from": {
-            "start": "2027-04-28",
-            "end": "2027-04-30"
-          },
-          "to": {
-            "start": "2027-04-27",
-            "end": "2027-04-30"
-          }
-        },
-        {
-          "id": "intermodal-africa-dakar-2027-04",
-          "name": "Intermodal Africa",
-          "city": "Dakar",
-          "country": "Senegal",
-          "from": {
-            "start": "2027-04-27",
-            "end": "2027-04-29"
-          },
-          "to": {
-            "start": "2027-04-28",
-            "end": "2027-04-29"
-          }
-        },
-        {
-          "id": "society-of-tribologists-and-lubrication-engineers-stle-chicago-il-2027-05",
-          "name": "Society of Tribologists and Lubrication Engineers - STLE",
-          "city": "Chicago, IL",
-          "country": "United States",
-          "from": {
-            "start": "2027-05-02",
-            "end": "2027-05-07"
-          },
-          "to": {
-            "start": "2027-05-02",
-            "end": "2027-05-06"
-          }
-        },
-        {
-          "id": "cannacon-st-paul-mn-2027-07",
-          "name": "CannaCon",
-          "city": "St. Paul, MN",
-          "country": "United States",
-          "from": {
-            "start": "2027-07-29",
-            "end": "2027-07-31"
-          },
-          "to": {
-            "start": "2027-07-30",
-            "end": "2027-07-31"
-          }
-        },
-        {
-          "id": "ny-now-new-york-international-gift-fair-new-york-ny-2027-08",
-          "name": "NY NOW - New York International Gift Fair",
-          "city": "New York, NY",
-          "country": "United States",
-          "from": {
-            "start": "2027-08-01",
-            "end": "2027-08-03"
-          },
-          "to": {
-            "start": "2027-08-08",
-            "end": "2027-08-10"
-          }
-        },
-        {
-          "id": "academy-of-criminal-justice-sciences-acjs-annual-meeting-orlando-fl-2027-03",
-          "previous_id": "academy-of-criminal-justice-sciences-acjs-annual-meeting-orlando-fl-2027-04",
-          "name": "Academy of Criminal Justice Sciences - ACJS Annual Meeting",
-          "city": "Orlando, FL",
-          "country": "United States",
-          "from": {
-            "start": "2027-04-30",
-            "end": "2027-05-03"
-          },
-          "to": {
-            "start": "2027-03-30",
-            "end": "2027-04-03"
-          }
-        },
-        {
-          "id": "american-accounting-association-aaa-global-connect-orlando-fl-2027-07",
-          "previous_id": "american-accounting-association-aaa-global-connect-orlando-fl-2027-08",
-          "name": "American Accounting Association - AAA Global Connect",
-          "city": "Orlando, FL",
-          "country": "United States",
-          "from": {
-            "start": "2027-08-02",
-            "end": "2027-08-04"
-          },
-          "to": {
-            "start": "2027-07-31",
-            "end": "2027-08-04"
-          }
-        }
-      ],
-      "counts": {
-        "added": 141,
-        "removed": 109,
-        "changed": 13,
-        "ended": 97
       }
     }
   ]
