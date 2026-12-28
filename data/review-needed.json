@@ -99,6 +99,11 @@
   ],
   "city_debris": [
     {
+      "id": "salon-habitat-et-jardin-archamps-annemasse-archamps-annemasse-2027-03",
+      "from": "Archamps  (Annemasse)",
+      "to": "Archamps (Annemasse)"
+    },
+    {
       "id": "jewellery-and-gem-asia-hong-kong-hksar-hong-kong-s-a-r-2026-06",
       "from": "HKSAR,Hong Kong, S.A.R.",
       "to": "Hong Kong"
@@ -141,238 +146,28 @@
   ],
   "newly_merged": [
     {
-      "from": "RETAIL’S BIG SHOW - NRF ANNUAL CONVENTION & EXPO",
-      "from_id": "retail-s-big-show-nrf-annual-convention-and-expo-new-york-ny-2027-01",
-      "into": "National Retail Federation - Retail's BIG Show - NRF",
-      "into_id": "national-retail-federation-retail-s-big-show-nrf-new-york-ny-2027-01"
+      "from": "SALON DE L'HABITAT ET DE L'ENVIRONNEMENT DE BOURGES",
+      "from_id": "salon-de-l-habitat-et-de-l-environnement-de-bourges-bourges-2027-01",
+      "into": "DESTINATION HABITAT - BOURGES",
+      "into_id": "destination-habitat-bourges-bourges-2027-01"
     },
     {
-      "from": "AVN - ADULT ENTERTAINMENT EXPO",
-      "from_id": "avn-adult-entertainment-expo-las-vegas-nv-2027-01",
-      "into": "AVN Show - Adult Entertainment Expo",
-      "into_id": "avn-show-adult-entertainment-expo-las-vegas-nv-2027-01"
+      "from": "SALON DE L'ETUDIANT DE PARIS",
+      "from_id": "salon-de-l-etudiant-de-paris-paris-2027-06",
+      "into": "SALON INTERNATIONAL DE L’AÉRONAUTIQUE ET DE L’ESPACE – INTERNATIONAL PARIS AIR SHOW - LE BOURGET",
+      "into_id": "salon-international-de-l-aeronautique-et-de-l-espace-international-paris-air-show-le-bourget-paris-2027-06"
     },
     {
-      "from": "SLATS - SPORTS LICENSING & TAILGATE SHOW",
-      "from_id": "slats-sports-licensing-and-tailgate-show-las-vegas-nv-2027-01",
-      "into": "Sports Licensing & Tailgate Show",
-      "into_id": "sports-licensing-and-tailgate-show-las-vegas-nv-2027-01"
+      "from": "BIS-IMMOSFEER",
+      "from_id": "bis-immosfeer-ghent-2027-10",
+      "into": "BIS, BOUW- & INTERIEURSALON",
+      "into_id": "bis-bouw-and-interieursalon-ghent-2027-10"
     },
     {
-      "from": "IMPRESSIONS EXPO - LONG BEACH",
-      "from_id": "impressions-expo-long-beach-long-beach-ca-2027-01",
-      "into": "Impressions Expo - The Imprinted Sportswear Show Long Beach",
-      "into_id": "impressions-expo-the-imprinted-sportswear-show-long-beach-long-beach-ca-2027-01"
-    },
-    {
-      "from": "THE FRANCHISE EXPO - NEW-YORK / NEW JERSEY",
-      "from_id": "the-franchise-expo-new-york-new-jersey-secaucus-nj-2027-01",
-      "into": "The National Franchise Show",
-      "into_id": "the-national-franchise-show-secaucus-nj-2027-01"
-    },
-    {
-      "from": "COSMOPROF NORTH AMERICA",
-      "from_id": "cosmoprof-north-america-miami-fl-2027-01",
-      "into": "Cosmoprof North America Miami",
-      "into_id": "cosmoprof-north-america-miami-miami-fl-2027-01"
-    },
-    {
-      "from": "TUCSON WINTER GEM & JEWELRY SHOW",
-      "from_id": "tucson-winter-gem-and-jewelry-show-tucson-az-2027-01",
-      "into": "JOGS Tucson Gem & Jewelry Show",
-      "into_id": "jogs-tucson-gem-and-jewelry-show-tucson-az-2027-01"
-    },
-    {
-      "from": "SLAS",
-      "from_id": "slas-san-diego-ca-2027-01",
-      "into": "SLAS International Conference and Exhibition - Society for Laboratory Automation & Screening",
-      "into_id": "slas-international-conference-and-exhibition-society-for-laboratory-automation-and-screening-san-diego-ca-2027-01"
-    },
-    {
-      "from": "THE FRANCHISE EXPO - DALLAS",
-      "from_id": "the-franchise-expo-dallas-dallas-tx-2027-01",
-      "into": "The National Franchise Show",
-      "into_id": "the-national-franchise-show-dallas-tx-2027-01"
-    },
-    {
-      "from": "NY NOW",
-      "from_id": "ny-now-new-york-ny-2027-01",
-      "into": "NY NOW - New York International Gift Fair",
-      "into_id": "ny-now-new-york-international-gift-fair-new-york-ny-2027-01"
-    },
-    {
-      "from": "KBIS - KITCHEN & BATH INDUSTRY SHOW",
-      "from_id": "kbis-kitchen-and-bath-industry-show-las-vegas-nv-2027-02",
-      "into": "Kitchen/Bath Industry Show & Conference - KBIS",
-      "into_id": "kitchen-bath-industry-show-and-conference-kbis-las-vegas-nv-2027-02"
-    },
-    {
-      "from": "INDIANA HOME AND GARDEN SHOW",
-      "from_id": "indiana-home-and-garden-show-indianapolis-in-2027-02",
-      "into": "Indiana Green Expo",
-      "into_id": "indiana-green-expo-indianapolis-in-2027-02"
-    },
-    {
-      "from": "INDIANA DEER, TURKEY, & WATERFOWL EXPO",
-      "from_id": "indiana-deer-turkey-and-waterfowl-expo-indianapolis-in-2027-02",
-      "into": "Indiana Green Expo",
-      "into_id": "indiana-green-expo-indianapolis-in-2027-02"
-    },
-    {
-      "from": "PLAYTIME KID'S HUB NEW YORK",
-      "from_id": "playtime-kid-s-hub-new-york-new-york-ny-2027-02",
-      "into": "Playtime New York",
-      "into_id": "playtime-new-york-new-york-ny-2027-02"
-    },
-    {
-      "from": "WPPI",
-      "from_id": "wppi-las-vegas-nv-2027-02",
-      "into": "WPPI - Wedding & Portrait Photographers Int'l",
-      "into_id": "wppi-wedding-and-portrait-photographers-int-l-las-vegas-nv-2027-02"
-    },
-    {
-      "from": "AIMEXPO - AMERICAN INTERNATIONAL MOTORCYCLE EXPO",
-      "from_id": "aimexpo-american-international-motorcycle-expo-orlando-fl-2027-03",
-      "into": "AIMExpo - American International Motocycle Expo",
-      "into_id": "aimexpo-american-international-motocycle-expo-orlando-fl-2027-03"
-    },
-    {
-      "from": "EMERALD CITY COMICON",
-      "from_id": "emerald-city-comicon-seattle-wa-2027-03",
-      "into": "Emerald City Comic Con",
-      "into_id": "emerald-city-comic-con-seattle-wa-2027-03"
-    },
-    {
-      "from": "INTERNATIONAL RESTAURANT & FOODSERVICE SHOW OF NEW YORK",
-      "from_id": "international-restaurant-and-foodservice-show-of-new-york-new-york-ny-2027-03",
-      "into": "New York Restaurant Show",
-      "into_id": "new-york-restaurant-show-new-york-ny-2027-03"
-    },
-    {
-      "from": "JEWELERS INTERNATIONAL SHOWCASE - JIS MIAMI",
-      "from_id": "jewelers-international-showcase-jis-miami-miami-fl-2027-03",
-      "into": "Jewelers International Showcase (JIS) Spring",
-      "into_id": "jewelers-international-showcase-jis-spring-miami-fl-2027-03"
-    },
-    {
-      "from": "SEAFOOD EXPO NORTH AMERICA/SEAFOOD PROCESSING NORTH AMERICA",
-      "from_id": "seafood-expo-north-america-seafood-processing-north-america-boston-ma-2027-03",
-      "into": "Seafood Expo North America & Seafood Processing North America",
-      "into_id": "seafood-expo-north-america-and-seafood-processing-north-america-boston-ma-2027-03"
-    },
-    {
-      "from": "CHANNEL PARTNERS CONFERENCE & EXPO",
-      "from_id": "channel-partners-conference-and-expo-las-vegas-nv-2027-03",
-      "into": "Channel Partners - Spring Conference & Expo",
-      "into_id": "channel-partners-spring-conference-and-expo-las-vegas-nv-2027-03"
-    },
-    {
-      "from": "IMPRESSIONS EXPO - ATLANTIC CITY",
-      "from_id": "impressions-expo-atlantic-city-atlantic-city-nj-2027-03",
-      "into": "Impressions Expo - The Imprinted Sportswear Show Atlantic City",
-      "into_id": "impressions-expo-the-imprinted-sportswear-show-atlantic-city-atlantic-city-nj-2027-03"
-    },
-    {
-      "from": "JLC LIVE NORTHWEST",
-      "from_id": "jlc-live-northwest-providence-ri-2027-03",
-      "into": "JLC LIVE Residential Construction Show - New England",
-      "into_id": "jlc-live-residential-construction-show-new-england-providence-ri-2027-03"
-    },
-    {
-      "from": "INSIDE SELF-STORAGE WORLD EXPO - ISS EXPO",
-      "from_id": "inside-self-storage-world-expo-iss-expo-las-vegas-nv-2027-03",
-      "into": "Inside Self-Storage World Expo (ISS World Expo)",
-      "into_id": "inside-self-storage-world-expo-iss-world-expo-las-vegas-nv-2027-03"
-    },
-    {
-      "from": "INTERNATIONAL SIGN EXPO",
-      "from_id": "international-sign-expo-las-vegas-nv-2027-03",
-      "into": "International Sign Expo - ISA",
-      "into_id": "international-sign-expo-isa-las-vegas-nv-2027-03"
-    },
-    {
-      "from": "THE FRANCHISE EXPO - HOUSTON",
-      "from_id": "the-franchise-expo-houston-houston-tx-2027-04",
-      "into": "The National Franchise Show",
-      "into_id": "the-national-franchise-show-houston-tx-2027-04"
-    },
-    {
-      "from": "THE FRANCHISE EXPO - ORLANDO",
-      "from_id": "the-franchise-expo-orlando-orlando-fl-2027-04",
-      "into": "The Great American Franchise Expo",
-      "into_id": "the-great-american-franchise-expo-orlando-fl-2027-04"
-    },
-    {
-      "from": "BEAUTY MACEDONIA",
-      "from_id": "beauty-macedonia-athens-2027-05",
-      "into": "BEAUTY GREECE",
-      "into_id": "beauty-greece-athens-2027-05"
-    },
-    {
-      "from": "FABTECH",
-      "from_id": "fabtech-chicago-il-2027-09",
-      "into": "FABTECH International",
-      "into_id": "fabtech-international-chicago-il-2027-09"
-    },
-    {
-      "from": "ATCE - SPE ANNUAL TECHNICAL CONFERENCE AND EXHIBITION",
-      "from_id": "atce-spe-annual-technical-conference-and-exhibition-denver-co-2027-10",
-      "into": "SPE Annual Technical Conference & Exhibition - ATCE",
-      "into_id": "spe-annual-technical-conference-and-exhibition-atce-denver-co-2027-10"
-    },
-    {
-      "from": "ZAK WORLD OF FAÇADES - USA - NEW YORK",
-      "from_id": "zak-world-of-facades-usa-new-york-new-york-ny-2027-10",
-      "into": "Vinitaly. USA",
-      "into_id": "vinitaly-usa-new-york-ny-2027-10"
-    },
-    {
-      "from": "NBAA-BACE - AVIATION CONVENTION & EXHIBITION",
-      "from_id": "nbaa-bace-aviation-convention-and-exhibition-las-vegas-nv-2027-10",
-      "into": "NBAA Business Aviation Convention & Exhibition (NBAA-BACE)",
-      "into_id": "nbaa-business-aviation-convention-and-exhibition-nbaa-bace-las-vegas-nv-2027-10"
-    },
-    {
-      "from": "THE FRANCHISE EXPO - TAMPA",
-      "from_id": "the-franchise-expo-tampa-tampa-fl-2027-10",
-      "into": "The National Franchise Show",
-      "into_id": "the-national-franchise-show-tampa-fl-2027-10"
-    },
-    {
-      "from": "FLORIDA RESTAURANT & LODGING SHOW",
-      "from_id": "florida-restaurant-and-lodging-show-orlando-fl-2027-11",
-      "into": "Florida Restaurant Show",
-      "into_id": "florida-restaurant-show-orlando-fl-2027-11"
-    },
-    {
-      "from": "AIR CARGO AMERICAS",
-      "from_id": "air-cargo-americas-miami-fl-2027-11",
-      "into": "transport logistic Americas - Air Cargo Americas",
-      "into_id": "transport-logistic-americas-air-cargo-americas-miami-fl-2027-11"
-    },
-    {
-      "from": "TRANSPORT LOGISTIC AMERICAS",
-      "from_id": "transport-logistic-americas-miami-fl-2027-11",
-      "into": "transport logistic Americas - Air Cargo Americas",
-      "into_id": "transport-logistic-americas-air-cargo-americas-miami-fl-2027-11"
-    },
-    {
-      "from": "EICMA Milan 2027",
-      "from_id": "eicma-milan-2027-milan-2027-11",
-      "into": "EICMA - ESPOSIZIONE INTERNAZIONALE DEL CICLO E MOTOCICLO",
-      "into_id": "eicma-esposizione-internazionale-del-ciclo-e-motociclo-milan-2027-11"
-    },
-    {
-      "from": "SWEDENTAL & THE ANNUAL DENTAL CONGRESS",
-      "from_id": "swedental-and-the-annual-dental-congress-stockholm-2027-11",
-      "into": "DENTAL SCANDINAVIA",
-      "into_id": "dental-scandinavia-stockholm-2027-11"
-    },
-    {
-      "from": "POWERTAGE",
-      "from_id": "powertage-zurich-2028-05",
-      "into": "Powertage - Platform for the Swiss Electricity Industry",
-      "into_id": "powertage-platform-for-the-swiss-electricity-industry-zurich-2028-05"
+      "from": "RECREATIE VAKBEURS",
+      "from_id": "recreatie-vakbeurs-hardenberg-2027-11",
+      "into": "RECREATIE NEXT LEVEL",
+      "into_id": "recreatie-next-level-hardenberg-2027-11"
     }
   ]
 }

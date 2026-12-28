@@ -1,6 +1,6 @@
 {
   "venue_id": "expostands",
-  "scraped_at": "2026-12-21T12:33:56.515Z",
+  "scraped_at": "2026-12-28T13:53:54.741Z",
   "source_url": "https://www.expoexhibitionstands.com/trade-show-calendar/",
   "events": [
     {
@@ -1106,6 +1106,30 @@
         "Automotive"
       ],
       "website": "https://www.expoexhibitionstands.com/exhibition-stands-motorbeurs-utrecht/"
+    },
+    {
+      "name": "INHORGENTA 2027 Munich",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-22",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "industry": [
+        "Retail"
+      ],
+      "website": "https://www.expoexhibitionstands.com/ish/"
+    },
+    {
+      "name": "INHORGENTA 2027",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-22",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "Trade Fair Center Messe München",
+      "industry": [
+        "Retail"
+      ],
+      "website": "https://www.expoexhibitionstands.com/inhorgenta/"
     },
     {
       "name": "Second Home Expo 2027",
